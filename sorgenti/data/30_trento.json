@@ -1,0 +1,2543 @@
+{
+ "fonte": {
+  "id": "TN",
+  "sigla": "TRENTO-2023",
+  "breve": "Comune di Trento 2023",
+  "ente": "Comune di Trento",
+  "concorso": "Assistente bibliotecario, categoria C base, 3 posti",
+  "prova": "Prova scritta dell’8 agosto 2023: 3 test da 30 quiz, tracce e domande d’orale",
+  "anno": "2023",
+  "chiave": "ufficiale: nella tabella la colonna «1° risposta corretta» indica la giusta",
+  "url": "https://www.comune.trento.it/ocmultibinary/download/21488/764001/2/1a40d6f0ac2ac1bdfeb27a56eca4fa2e.pdf/file/test_prova_scritta_prova_orale.pdf"
+ },
+ "domande": [
+  {
+   "id": "TN-2-1",
+   "f": "TN",
+   "n": 1,
+   "sez": "Test 2",
+   "t": "Secondo l’art. 60 del “Codice degli enti locali della Regione autonoma Trentino-Alto Adige” il Sindaco è competente, nell’ambito della disciplina provinciale, a coordinare gli orari degli esercizi commerciali, dei pubblici esercizi, dei servizi pubblici…",
+   "o": [
+    "sulla base degli indirizzi espressi dal Consiglio comunale",
+    "sulla base degli indirizzi espressi dalla Giunta comunale",
+    "sulla base degli indirizzi espressi dal Consiglio delle autonomie locali"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "amm"
+  },
+  {
+   "id": "TN-2-2",
+   "f": "TN",
+   "n": 2,
+   "sez": "Test 2",
+   "t": "Secondo l’art. 6 del “Codice degli enti locali della Regione autonoma Trentino-Alto Adige” i regolamenti comunali entrano in vigore:",
+   "o": [
+    "a decorrere dalla data di esecutività della delibera di approvazione",
+    "decorsi sessanta giorni dalla pubblicazione nel Bollettino ufficiale della Regione",
+    "decorsi sessanta giorni dalla pubblicazione nella Gazzetta ufficiale della Repubblica italiana"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "amm"
+  },
+  {
+   "id": "TN-2-3",
+   "f": "TN",
+   "n": 3,
+   "sez": "Test 2",
+   "t": "Secondo l’art. 102 del “Codice degli enti locali della Regione autonoma Trentino-Alto Adige” la durata del periodo di prova del personale neo assunto è determinata:",
+   "o": [
+    "dai contratti collettivi",
+    "dalla legge provinciale",
+    "dal dirigente del servizio di assegnazione"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "amm"
+  },
+  {
+   "id": "TN-2-4",
+   "f": "TN",
+   "n": 4,
+   "sez": "Test 2",
+   "t": "Ai sensi dell’art. 3 della legge della Provincia di Trento sull’attività amministrativa n. 23/1992, ove il procedimento consegua obbligatoriamente ad un’istanza, ovvero debba essere iniziato d’ufficio, l’Amministrazione:",
+   "o": [
+    "deve concluderlo mediante l’adozione di un provvedimento espresso",
+    "deve concluderlo entro massimo 60 giorni",
+    "deve concluderlo entro massimo 90 giorni"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "amm"
+  },
+  {
+   "id": "TN-2-5",
+   "f": "TN",
+   "n": 5,
+   "sez": "Test 2",
+   "t": "Ai sensi dell’art. 19 della legge della Provincia di Trento sull’attività amministrativa n. 23/1992, l’Amministrazione è tenuta a predeterminare e a pubblicare i criteri e le modalità cui l’Amministrazione stessa deve attenersi per:",
+   "o": [
+    "la concessione di sovvenzioni, di contributi, di sussidi e di ausili finanziari",
+    "l'effettuazione delle proprie spese",
+    "l’adozione di ordinanze"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "amm"
+  },
+  {
+   "id": "TN-2-6",
+   "f": "TN",
+   "n": 6,
+   "sez": "Test 2",
+   "t": "Gli incunaboli sono",
+   "o": [
+    "Libri a stampa del XV secolo",
+    "Manoscritti",
+    "Codici manoscritti musicali"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "TN-2-7",
+   "f": "TN",
+   "n": 7,
+   "sez": "Test 2",
+   "t": "Quale dei seguenti termini non si riferisce alla fabbricazione della carta?",
+   "o": [
+    "Cantonale",
+    "Filigrana",
+    "Vergella"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "TN-2-8",
+   "f": "TN",
+   "n": 8,
+   "sez": "Test 2",
+   "t": "In ambito bibliografico, che cosa si intende per “abstract”?",
+   "o": [
+    "Una sintesi del contenuto di un’opera, generalmente senza note aggiuntive d’interpretazione o critica",
+    "La recensione di un’opera",
+    "Una breve nota biografica dell’autore dell’opera"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "TN-2-9",
+   "f": "TN",
+   "n": 9,
+   "sez": "Test 2",
+   "t": "In base alle REICAT, Regole italiane di catalogazione (ICCU, 2009), individuare l’intestazione corretta per il seguente nome: Gabriele D’Annunzio",
+   "o": [
+    "D’Annunzio, Gabriele",
+    "Annunzio, Gabriele D’",
+    "Annunzio, Gabriele (D’)"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "TN-2-10",
+   "f": "TN",
+   "n": 10,
+   "sez": "Test 2",
+   "t": "Secondo le REICAT, Regole italiane di catalogazione (ICCU, 2009), nell’area della descrizione fisica, quando si usa il segno + ?",
+   "o": [
+    "Per indicare gli allegati",
+    "Per indicare le caratteristiche materiali",
+    "Per indicare la somma di più pagine numerate non consecutivamente"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "TN-2-11",
+   "f": "TN",
+   "n": 11,
+   "sez": "Test 2",
+   "t": "Secondo le REICAT, Regole italiane di catalogazione, (ICCU, 2009), cosa si intende per fonti prescritte?",
+   "o": [
+    "Le fonti che devono essere usate in maniera preferenziale",
+    "Le fonti primarie",
+    "Le fonti non più utilizzabili"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "TN-2-12",
+   "f": "TN",
+   "n": 12,
+   "sez": "Test 2",
+   "t": "Nell’ambito della CDD, Classificazione decimale Dewey, in quale classe rientra l’argomento Agricoltura?",
+   "o": [
+    "600",
+    "500",
+    "700"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "TN-2-13",
+   "f": "TN",
+   "n": 13,
+   "sez": "Test 2",
+   "t": "L’acronimo ILL sta per",
+   "o": [
+    "Inter Library Loan",
+    "Internet Library Lending",
+    "International Law Library"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "TN-2-14",
+   "f": "TN",
+   "n": 14,
+   "sez": "Test 2",
+   "t": "In Italia la bibliografia nazionale corrente è conosciuta come",
+   "o": [
+    "BNI",
+    "BOMS",
+    "ICCU"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "TN-2-15",
+   "f": "TN",
+   "n": 15,
+   "sez": "Test 2",
+   "t": "In che periodo si svolse il Concilio di Trento?",
+   "o": [
+    "Nei decenni centrali del XVI secolo",
+    "Alla fine del XV secolo",
+    "Nei primi decenni del XVII secolo"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "sto"
+  },
+  {
+   "id": "TN-2-16",
+   "f": "TN",
+   "n": 16,
+   "sez": "Test 2",
+   "t": "L'art. 101 del D.Lgs. n. 42/2004 (Codice dei beni culturali e del paesaggio) definisce l'archivio come una struttura permanente che:",
+   "o": [
+    "raccoglie, inventaria e conserva documenti originali di interesse storico e ne assicura la consultazione per finalità di studio e di ricerca",
+    "raccoglie, cataloga e conserva un insieme organizzato di libri, materiali e informazioni, comunque editi o pubblicati su qualunque supporto, e ne assicura la consultazione al fine di promuovere la lettura e lo studio",
+    "acquisisce, cataloga, conserva, ordina ed espone beni culturali per finalità di educazione e di studio"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bc"
+  },
+  {
+   "id": "TN-2-17",
+   "f": "TN",
+   "n": 17,
+   "sez": "Test 2",
+   "t": "Con il termine “reference” in biblioteca si indica il servizio di",
+   "o": [
+    "consulenza, informazione e orientamento",
+    "fornitura di risorse cartacee e elettroniche online",
+    "solo ricerca di risorse elettroniche online"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "TN-2-18",
+   "f": "TN",
+   "n": 18,
+   "sez": "Test 2",
+   "t": "Quale sigla indica l'organizzazione internazionale di riferimento per le pratiche e gli standard biblioteconomici ?",
+   "o": [
+    "IFLA",
+    "ISBD",
+    "IDMN"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "TN-2-19",
+   "f": "TN",
+   "n": 19,
+   "sez": "Test 2",
+   "t": "Al fine di favorire il coordinamento e l'integrazione del sistema bibliotecario trentino è istituito:",
+   "o": [
+    "un tavolo di confronto la cui composizione è definita dalla legge",
+    "un organismo di rappresentanza degli utenti e delle associazioni del territorio",
+    "un comitato scientifico con partecipazione di rappresentanti della Soprintendenza"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bc"
+  },
+  {
+   "id": "TN-2-20",
+   "f": "TN",
+   "n": 20,
+   "sez": "Test 2",
+   "t": "Le banche dati",
+   "o": [
+    "sono tutelate dalla Legge sul Diritto d’autore qualora per la scelta o la disposizione del materiale costituiscono una creazione intellettuale dell'autore",
+    "non sono contemplate dalla Legge sul Diritto d’autore",
+    "sono sempre tutelate dalla Legge sul Diritto d’autore"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "dap"
+  },
+  {
+   "id": "TN-2-21",
+   "f": "TN",
+   "n": 21,
+   "sez": "Test 2",
+   "t": "Il bibliotecario che effettua un prestito, trattando i dati personali dell’utente, è definito dal punto di vista della normativa sulla tutela della privacy",
+   "o": [
+    "incaricato del trattamento",
+    "responsabile del trattamento",
+    "titolare del trattamento"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "dap"
+  },
+  {
+   "id": "TN-2-22",
+   "f": "TN",
+   "n": 22,
+   "sez": "Test 2",
+   "t": "L’utente che cerca nel Catalogo Bibliografico Trentino (SBT Discovery) se uno specifico autore è presente nella sua biblioteca di riferimento deve",
+   "o": [
+    "inserire il nome dell'autore nel box di ricerca e, dopo aver ottenuto i risultati della ricerca, selezionare dal filtro “Biblioteca” la propria biblioteca di riferimento",
+    "inserire il nome dell'autore e il nome della propria biblioteca di riferimento nel box di ricerca",
+    "cliccare su “Ricerca avanzata”, inserire il nome dell'autore nel box “Autore/Creatore” e inserire il nome della biblioteca nel box relativo alla biblioteca"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "TN-2-23",
+   "f": "TN",
+   "n": 23,
+   "sez": "Test 2",
+   "t": "A Medialibraryonline aderiscono",
+   "o": [
+    "oltre 6000 biblioteche",
+    "esclusivamente le biblioteche del Trentino e dell’Alto Adige/Sudtirol",
+    "esclusivamente le biblioteche italiane che non dispongono di un patrimonio fisico"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "TN-2-24",
+   "f": "TN",
+   "n": 24,
+   "sez": "Test 2",
+   "t": "Il “Piano Marshall”",
+   "o": [
+    "prevedeva lo stanziamento di risorse economiche a favore dell’Europa dopo la seconda guerra mondiale",
+    "prevedeva la suddivisione dell’Europa fra Hitler e Stalin",
+    "era il piano di Hitler per la “soluzione finale”"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "sto"
+  },
+  {
+   "id": "TN-2-25",
+   "f": "TN",
+   "n": 25,
+   "sez": "Test 2",
+   "t": "Massimo Carlotto è uno scrittore",
+   "o": [
+    "di romanzi gialli",
+    "di fantasy",
+    "di romanzi rosa"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "sto"
+  },
+  {
+   "id": "TN-2-26",
+   "f": "TN",
+   "n": 26,
+   "sez": "Test 2",
+   "t": "Per contribuire a Wikipedia:",
+   "o": [
+    "non bisogna seguire regole fisse, ma solo attenersi ai \"5 pilastri\"",
+    "bisogna seguire le regole di redazione delle voci indicate dalla Wikimedia Foundation",
+    "bisogna seguire gli standard redazionali usati dalle normali enciclopedie"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "TN-2-27",
+   "f": "TN",
+   "n": 27,
+   "sez": "Test 2",
+   "t": "\"Quora\" è:",
+   "o": [
+    "una piattaforma dove gli utenti possono pubblicare domande e risposte su qualunque argomento",
+    "il forum di discussione dei bibliotecari statunitensi",
+    "il servizio di reference online della New York Public Library"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "TN-2-28",
+   "f": "TN",
+   "n": 28,
+   "sez": "Test 2",
+   "t": "Nel 2021 le celebrazioni su Dante Alighieri sono state particolarmente significative in quanto organizzate in occasione:",
+   "o": [
+    "dei 700 anni dalla morte di Dante Alighieri",
+    "dei 900 anni dalla pubblicazione della Divina Commedia",
+    "dei 1000 anni dalla nascita di Dante Alighieri"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "sto"
+  },
+  {
+   "id": "TN-2-29",
+   "f": "TN",
+   "n": 29,
+   "sez": "Test 2",
+   "t": "Secondo il Regolamento della Biblioteca comunale di Trento, art. 9 comma 10:",
+   "o": [
+    "i minori di 18 anni non possono consultare in lettura autonoma il materiale archivistico, manoscritto, raro o di pregio",
+    "i minori di 18 anni possono consultare in lettura autonoma il materiale archivistico, manoscritto, raro o di pregio con autorizzazione scritta di un genitore",
+    "i minori di 18 anni, ma con almeno 16 anni compiuti, possono consultare in lettura autonoma il materiale archivistico, manoscritto, raro o di pregio"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bc"
+  },
+  {
+   "id": "TN-2-30",
+   "f": "TN",
+   "n": 30,
+   "sez": "Test 2",
+   "t": "Secondo l’art. 44 comma 1 del Regolamento della Biblioteca comunale di Trento, l’Archivio del Comune di Trento:",
+   "o": [
+    "appartiene al Comune di Trento",
+    "appartiene alla Soprintendenza archivistica provinciale, che delega il Comune per la gestione",
+    "è la sezione trentina dell'Archivio di Stato"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bc"
+  },
+  {
+   "id": "TN-3-1",
+   "f": "TN",
+   "n": 1,
+   "sez": "Test 3",
+   "t": "Secondo l’art. 56 del “Codice degli enti locali della Regione autonoma Trentino-Alto Adige” il Sindaco entra in carica:",
+   "o": [
+    "dal momento della proclamazione",
+    "il giorno successivo all’elezione",
+    "una volta eletto dal Consiglio comunale"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "amm"
+  },
+  {
+   "id": "TN-3-2",
+   "f": "TN",
+   "n": 2,
+   "sez": "Test 3",
+   "t": "Secondo l’art. 4 del “Codice degli enti locali della Regione autonoma Trentino-Alto Adige” lo Statuto comunale viene deliberato, in prima seduta:",
+   "o": [
+    "dal Consiglio comunale con il voto favorevole dei due terzi dei consiglieri assegnati",
+    "dal Consiglio comunale con il voto favorevole dei due terzi dei consiglieri presenti",
+    "dal Consiglio comunale con il voto favorevole della maggioranza assoluta dei consiglieri assegnati"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "amm"
+  },
+  {
+   "id": "TN-3-3",
+   "f": "TN",
+   "n": 3,
+   "sez": "Test 3",
+   "t": "Secondo l’art. 126 del “Codice degli enti locali della Regione autonoma Trentino-Alto Adige” l’individuazione degli atti devoluti alla competenza dei dirigenti è effettuata:",
+   "o": [
+    "con deliberazione della Giunta comunale",
+    "con deliberazione del Consiglio comunale",
+    "con determinazione del Direttore generale"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "amm"
+  },
+  {
+   "id": "TN-3-4",
+   "f": "TN",
+   "n": 4,
+   "sez": "Test 3",
+   "t": "Ai sensi dell’art. 4 della legge della Provincia di Trento sull’attività amministrativa n. 23/1992, la motivazione del provvedimento amministrativo:",
+   "o": [
+    "è richiesta, salvo che per gli atti normativi e quelli a contenuto generale",
+    "è richiesta, salvo che per i provvedimenti concernenti l’organizzazione amministrativa e lo svolgimento di pubblici concorsi",
+    "è richiesta, anche per gli atti normativi e a contenuto generale"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "amm"
+  },
+  {
+   "id": "TN-3-5",
+   "f": "TN",
+   "n": 5,
+   "sez": "Test 3",
+   "t": "Secondo l’art. 25 della legge della Provincia di Trento sull’attività amministrativa n. 23/1992, l’Amministrazione provvede a dare notizia dell’avvio del procedimento mediante comunicazione personale indicante:",
+   "o": [
+    "tra l’altro, le fasi del procedimento e i tempi ad esse necessari",
+    "l’elenco dei soggetti maggiormente interessati dagli effetti del provvedimento finale",
+    "esclusivamente la struttura competente e il termine di conclusione del procedimento"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "amm"
+  },
+  {
+   "id": "TN-3-6",
+   "f": "TN",
+   "n": 6,
+   "sez": "Test 3",
+   "t": "Che cosa indica il termine cinquecentina?",
+   "o": [
+    "Un’edizione del XVI secolo",
+    "Un libro riguardante la storia del Cinquecento",
+    "Un’edizione del XV secolo"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "TN-3-7",
+   "f": "TN",
+   "n": 7,
+   "sez": "Test 3",
+   "t": "Per marca tipografica, nel libro antico, si intende",
+   "o": [
+    "Un contrassegno spesso usato da editori e tipografi",
+    "Il marchio di fabbrica della cartiera",
+    "La marca della carta usata in tipografia"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "TN-3-8",
+   "f": "TN",
+   "n": 8,
+   "sez": "Test 3",
+   "t": "Che cos’è l’occhietto o occhiello nei libri?",
+   "o": [
+    "La pagina anteposta al frontespizio recante il titolo dell’opera o della collana",
+    "L’ultima pagina stampata",
+    "La pagina che segue il frontespizio"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "TN-3-9",
+   "f": "TN",
+   "n": 9,
+   "sez": "Test 3",
+   "t": "In base alle REICAT, Regole italiane di catalogazione (ICCU, 2009), individuare l’intestazione corretta per il seguente nome: papa Giovanni Paolo II",
+   "o": [
+    "Ioannes Paulus II, papa",
+    "Giovanni Paolo II, papa",
+    "Wojtyła, Karol"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "TN-3-10",
+   "f": "TN",
+   "n": 10,
+   "sez": "Test 3",
+   "t": "Secondo le REICAT, Regole italiane di catalogazione (ICCU, 2009), nell’area del titolo e delle indicazioni di responsabilità, da quale segno è preceduto l’eventuale complemento del titolo?",
+   "o": [
+    "Dal segno :",
+    "Dal segno =",
+    "Dal segno /"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "TN-3-11",
+   "f": "TN",
+   "n": 11,
+   "sez": "Test 3",
+   "t": "Secondo le REICAT, Regole italiane di catalogazione (ICCU, 2009), cosa si intende per \"intestazione uniforme\"?",
+   "o": [
+    "L’espressione scelta per rappresentare univocamente una persona o un ente",
+    "L’espressione scelta per rappresentare univocamente un titolo",
+    "Una registrazione di autorità"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "TN-3-12",
+   "f": "TN",
+   "n": 12,
+   "sez": "Test 3",
+   "t": "Nell’ambito della CDD, Classificazione decimale Dewey, in quale classe rientra l’argomento Architettura?",
+   "o": [
+    "700",
+    "600",
+    "300"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "TN-3-13",
+   "f": "TN",
+   "n": 13,
+   "sez": "Test 3",
+   "t": "L’acronimo FRBR sta per:",
+   "o": [
+    "Functional Requirements for Bibliographic Records",
+    "Federal Requirements of Books Recording",
+    "Functional Rules of Bibliographic Records"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "TN-3-14",
+   "f": "TN",
+   "n": 14,
+   "sez": "Test 3",
+   "t": "Il codice numerico accettato universalmente, assegnato a ogni libro o edizione di libro prima che esso venga pubblicato è denominato:",
+   "o": [
+    "ISBN",
+    "ISSN",
+    "ISBD"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "TN-3-15",
+   "f": "TN",
+   "n": 15,
+   "sez": "Test 3",
+   "t": "In che periodo è stato vescovo Bernardo Cles?",
+   "o": [
+    "Nella prima metà del XVI secolo",
+    "Alla fine del XIV secolo",
+    "Nella seconda metà del XVII secolo"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "sto"
+  },
+  {
+   "id": "TN-3-16",
+   "f": "TN",
+   "n": 16,
+   "sez": "Test 3",
+   "t": "L’archivio storico è:",
+   "o": [
+    "il complesso di documenti relativi ad affari esauriti, destinati alla conservazione permanente e alla consultazione da parte del pubblico per finalità di studio o non di studio",
+    "il complesso di documenti conservati presso gli uffici usati prevalentemente per finalità pratico-amministrative, per il disbrigo degli affari in corso",
+    "il complesso di documenti relativi ad affari esauriti, non più occorrenti alla trattazione degli affari in corso, ma non ancora destinati istituzionalmente alla conservazione permanente e alla consultazione da parte del pubblico"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "arc"
+  },
+  {
+   "id": "TN-3-17",
+   "f": "TN",
+   "n": 17,
+   "sez": "Test 3",
+   "t": "Il termine OPAC indica",
+   "o": [
+    "Online Public Access Catalogue",
+    "Online Public Autorithy Control",
+    "Online Persons Anagraphic Catalogue"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "TN-3-18",
+   "f": "TN",
+   "n": 18,
+   "sez": "Test 3",
+   "t": "L’ICCU è",
+   "o": [
+    "l’istituto centrale per il catalogo unico",
+    "l’istituto per la classificazione e la catalogazione universale",
+    "l’Italian classification control in UE"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "TN-3-19",
+   "f": "TN",
+   "n": 19,
+   "sez": "Test 3",
+   "t": "Secondo la legge provinciale n. 15/2007 il Sistema Bibliotecario Trentino aderisce a",
+   "o": [
+    "SBN",
+    "OCLC",
+    "MLOL"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bc"
+  },
+  {
+   "id": "TN-3-20",
+   "f": "TN",
+   "n": 20,
+   "sez": "Test 3",
+   "t": "Gli atti ufficiali dello Stato e delle Amministrazioni pubbliche",
+   "o": [
+    "non sono tutelati dalla Legge sul Diritto d’autore",
+    "sono tutelati dalla Legge sul Diritto d’autore se adottati negli ultimi dieci anni",
+    "sono tutelati dalla Legge sul Diritto d’autore"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "dap"
+  },
+  {
+   "id": "TN-3-21",
+   "f": "TN",
+   "n": 21,
+   "sez": "Test 3",
+   "t": "Secondo la normativa sulla tutela della privacy sono dati a trattamento speciale:",
+   "o": [
+    "la confessione religiosa",
+    "il cognome e nome",
+    "la residenza"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "dap"
+  },
+  {
+   "id": "TN-3-22",
+   "f": "TN",
+   "n": 22,
+   "sez": "Test 3",
+   "t": "L’utente che cerca nel Catalogo Bibliografico Trentino (SBT Discovery) i libri su uno specifico argomento presenti nella propria biblioteca di riferimento deve",
+   "o": [
+    "inserire l’argomento nel box di ricerca e, dopo aver ottenuto i risultati della ricerca, selezionare dal filtro “Biblioteca” la propria biblioteca di riferimento",
+    "inserire l’argomento e il nome della propria biblioteca di riferimento nel box di ricerca",
+    "cliccare su “Ricerca avanzata”, inserire l’argomento nel campo denominato “Soggetto” e inserire il nome della biblioteca nel campo denominato Biblioteca"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "TN-3-23",
+   "f": "TN",
+   "n": 23,
+   "sez": "Test 3",
+   "t": "La seguente risorsa multimediale non è presente in Medialibraryonline",
+   "o": [
+    "CD-ROM",
+    "audiolibri",
+    "banche dati"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "TN-3-24",
+   "f": "TN",
+   "n": 24,
+   "sez": "Test 3",
+   "t": "Alcide De Gasperi è stato un rappresentante del/della",
+   "o": [
+    "Democrazia Cristiana",
+    "Partito Comunista italiano",
+    "Partito Liberale Italiano"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "sto"
+  },
+  {
+   "id": "TN-3-25",
+   "f": "TN",
+   "n": 25,
+   "sez": "Test 3",
+   "t": "Maurizio De Giovanni ha scritto",
+   "o": [
+    "i romanzi del ciclo I bastardi di Pizzofalcone",
+    "i romanzi con protagonista Rocco Schiavone",
+    "i romanzi della serie L’amica geniale"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "sto"
+  },
+  {
+   "id": "TN-3-26",
+   "f": "TN",
+   "n": 26,
+   "sez": "Test 3",
+   "t": "Le voci di Wikipedia possono essere scritte da:",
+   "o": [
+    "chiunque voglia contribuire",
+    "chiunque voglia contribuire, purché abbia un account registrato",
+    "chiunque voglia contribuire, purché abbia una conoscenza di base del linguaggio HTML"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "TN-3-27",
+   "f": "TN",
+   "n": 27,
+   "sez": "Test 3",
+   "t": "Un Booktoker è:",
+   "o": [
+    "un influencer o creator che dà consigli di lettura e acquisto di libri sulla piattaforma TikTok",
+    "un booktrailer ideato per la piattaforma TikTok",
+    "un progetto di ebook interattivo realizzato con i contenuti di TikTok"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "TN-3-28",
+   "f": "TN",
+   "n": 28,
+   "sez": "Test 3",
+   "t": "La notte dei pupazzi in biblioteca:",
+   "o": [
+    "è un'iniziativa di promozione della biblioteca che invita i bambini a portare i propri peluche, bambole e pupazzi e a lasciarli in biblioteca per tutta la notte",
+    "è il titolo di un famoso libro per ragazzi della collana \"Piccoli Brividi\"",
+    "è un'iniziativa di promozione in cui i bambini passano la notte in biblioteca con i loro pupazzi e giochi"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "TN-3-29",
+   "f": "TN",
+   "n": 29,
+   "sez": "Test 3",
+   "t": "Ai sensi dell’art. 49 comma 1 del Regolamento della Biblioteca comunale di Trento, i documenti dell'Archivio storico:",
+   "o": [
+    "sono liberamente consultabili, secondo le disposizioni e nei limiti stabiliti dalla normativa in vigore in materia di archivi e diritto di accesso",
+    "non sono consultabili",
+    "sono liberamente consultabili solo i documenti con meno di 40 anni"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bc"
+  },
+  {
+   "id": "TN-3-30",
+   "f": "TN",
+   "n": 30,
+   "sez": "Test 3",
+   "t": "Secondo il Regolamento della Biblioteca comunale di Trento (art. 16 comma 1) per la riproduzione di qualsiasi parte di una tesi di laurea:",
+   "o": [
+    "è necessaria l'autorizzazione scritta da parte dell'autore",
+    "non è necessaria l'autorizzazione scritta da parte dell'autore",
+    "la necessità di un'autorizzazione da parte dell'autore dipende dalle norme previste dall'Università di riferimento"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bc"
+  },
+  {
+   "id": "TN-4-1",
+   "f": "TN",
+   "n": 1,
+   "sez": "Test 4",
+   "t": "Secondo l’art. 63 del “Codice degli enti locali della Regione autonoma Trentino-Alto Adige” il voto del Consiglio comunale contrario ad una proposta del Sindaco o della Giunta:",
+   "o": [
+    "non comporta le dimissioni del Sindaco e della Giunta",
+    "comporta le dimissioni del Sindaco e della Giunta",
+    "comporta le dimissioni del Sindaco e della Giunta se il voto contrario è espresso dalla maggioranza qualificata dei 4/5 dei consiglieri componenti l’assemblea"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "amm"
+  },
+  {
+   "id": "TN-4-2",
+   "f": "TN",
+   "n": 2,
+   "sez": "Test 4",
+   "t": "Secondo l’art. 4 del “Codice degli enti locali della Regione autonoma Trentino-Alto Adige” può essere richiesto referendum confermativo delle modifiche apportate allo Statuto:",
+   "o": [
+    "entro i trenta giorni di affissione, purché le modifiche non derivino da adeguamenti imposti dalla legge",
+    "entro sessanta giorni dalla pubblicazione nel bollettino ufficiale della regione, purché le modifiche non derivino da adeguamenti imposti dalla legge",
+    "entro i sessanta giorni di affissione, purché le modifiche non riguardino la materia delle imposte e dei tributi"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "amm"
+  },
+  {
+   "id": "TN-4-3",
+   "f": "TN",
+   "n": 3,
+   "sez": "Test 4",
+   "t": "Si ha responsabilità amministrativa (erariale) del dipendente:",
+   "o": [
+    "quando l’inosservanza dolosa o gravemente colposa degli obblighi di servizio comporti un danno patrimoniale all’Amministrazione",
+    "quando l’inosservanza dolosa degli obblighi di servizio comporti un danno all’Amministrazione; non si ha invece in caso di sola colpa",
+    "non si applica ai dipendenti, riguarda i soli amministratori"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "amm"
+  },
+  {
+   "id": "TN-4-4",
+   "f": "TN",
+   "n": 4,
+   "sez": "Test 4",
+   "t": "Ai sensi dell’art. 6 della legge della Provincia di Trento sull’attività amministrativa n. 23/1992, nel caso in cui non sia stato individuato il responsabile dell’istruttoria del procedimento amministrativo:",
+   "o": [
+    "l'istruttoria stessa fa capo al responsabile della struttura competente",
+    "il responsabile dell’istruttoria viene successivamente individuato a seguito di apposita istanza di parte",
+    "l’istruttoria stessa fa capo al direttore generale dell’ente"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "amm"
+  },
+  {
+   "id": "TN-4-5",
+   "f": "TN",
+   "n": 5,
+   "sez": "Test 4",
+   "t": "Secondo l’art. 25 della legge della Provincia di Trento sull’attività amministrativa n. 23/1992, qualora per il numero dei destinatari la comunicazione personale d’avvio del procedimento non sia possibile o risulti particolarmente gravosa:",
+   "o": [
+    "si provvede a rendere noti gli elementi propri della comunicazione mediante forme di pubblicità idonee, di volta in volta stabilite dall’Amministrazione procedente",
+    "si provvede a rendere noti gli elementi propri della comunicazione mediante pubblicazione su giornale locale",
+    "si provvede a rendere noti gli elementi propri della comunicazione mediante pubblicazione sul Bollettino ufficiale della Regione"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "amm"
+  },
+  {
+   "id": "TN-4-6",
+   "f": "TN",
+   "n": 6,
+   "sez": "Test 4",
+   "t": "Una seicentina è un’edizione del",
+   "o": [
+    "XVII secolo",
+    "XVI secolo",
+    "XVIII secolo"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "TN-4-7",
+   "f": "TN",
+   "n": 7,
+   "sez": "Test 4",
+   "t": "Come è definito il contrassegno spesso usato da editori e tipografi antichi?",
+   "o": [
+    "Marca tipografica",
+    "Imprimatur",
+    "Filigrana"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "TN-4-8",
+   "f": "TN",
+   "n": 8,
+   "sez": "Test 4",
+   "t": "La tavola incisa che precede il frontespizio molto comune nel libro dei secoli XVII e XVIII è detta",
+   "o": [
+    "Antiporta",
+    "Foglio di guardia",
+    "Fregio"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "TN-4-9",
+   "f": "TN",
+   "n": 9,
+   "sez": "Test 4",
+   "t": "In base alle REICAT, Regole italiane di catalogazione (ICCU, 2009), individuare l’intestazione corretta per il seguente nome: Marco Tullio Cicerone",
+   "o": [
+    "Cicero, Marcus Tullius",
+    "Cicerone",
+    "Tullius Cicero, Marcus"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "TN-4-10",
+   "f": "TN",
+   "n": 10,
+   "sez": "Test 4",
+   "t": "Secondo le REICAT, Regole italiane di catalogazione (ICCU, 2009), le indicazioni di eventuale materiale allegato alla pubblicazione vanno date",
+   "o": [
+    "nell’area della descrizione fisica",
+    "nell’area della pubblicazione, produzione e distribuzione",
+    "nell’area dell’edizione"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "TN-4-11",
+   "f": "TN",
+   "n": 11,
+   "sez": "Test 4",
+   "t": "Secondo le REICAT, Regole italiane di catalogazione (ICCU, 2009), cosa si intende per \"pubblicazione\"?",
+   "o": [
+    "Ogni documento destinato all'uso pubblico e fruibile mediante la lettura, l'ascolto, la visione o il tatto, prodotto o riprodotto in più esemplari",
+    "La specifica forma intellettuale o artistica che un'opera ha assunto in una sua particolare realizzazione",
+    "Una creazione intellettuale o artistica rappresentata da un testo, o da un'altra forma di espressione"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "TN-4-12",
+   "f": "TN",
+   "n": 12,
+   "sez": "Test 4",
+   "t": "Nell’ambito della CDD, Classificazione decimale Dewey, in quale classe rientra l’argomento Medicina?",
+   "o": [
+    "600",
+    "500",
+    "700"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "TN-4-13",
+   "f": "TN",
+   "n": 13,
+   "sez": "Test 4",
+   "t": "Cosa si intende per SBN?",
+   "o": [
+    "Servizio bibliotecario nazionale",
+    "Serial Bibliographic Number",
+    "System of books national"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "TN-4-14",
+   "f": "TN",
+   "n": 14,
+   "sez": "Test 4",
+   "t": "Che cosa si intende per deposito legale?",
+   "o": [
+    "L’obbligo, rivolto agli editori, produttori, o comunque ai soggetti responsabili di una pubblicazione, di depositarne un certo numero di copie nelle biblioteche e/o istituzioni designate, per finalità culturali",
+    "L’insieme dei documenti, a stampa o su altro supporto, che costituiscono la sezione giuridica della biblioteca",
+    "La consegna alla biblioteca di alcuni esemplari degli studi operati dagli utenti su materiali della biblioteca"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bc"
+  },
+  {
+   "id": "TN-4-15",
+   "f": "TN",
+   "n": 15,
+   "sez": "Test 4",
+   "t": "A quale periodo risale la secolarizzazione del Principato vescovile di Trento?",
+   "o": [
+    "All’inizio del XIX secolo",
+    "Alla fine del XIX secolo",
+    "Alla metà del XVII secolo"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "sto"
+  },
+  {
+   "id": "TN-4-16",
+   "f": "TN",
+   "n": 16,
+   "sez": "Test 4",
+   "t": "L’archivio di deposito è:",
+   "o": [
+    "il complesso di documenti relativi ad affari esauriti, non più occorrenti alla trattazione degli affari in corso, ma non ancora destinati istituzionalmente alla conservazione permanente e alla consultazione da parte del pubblico",
+    "il complesso di documenti conservati presso gli uffici usati prevalentemente per finalità pratico-amministrative, per il disbrigo degli affari in corso",
+    "il complesso di documenti relativi ad affari esauriti, destinati alla conservazione permanente e alla consultazione da parte del pubblico per finalità di studio o non di studio"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "arc"
+  },
+  {
+   "id": "TN-4-17",
+   "f": "TN",
+   "n": 17,
+   "sez": "Test 4",
+   "t": "Il termine SMUSI in biblioteconomia indica",
+   "o": [
+    "i cinque parametri per identificare i documenti librari o multimediali pronti per lo scarto",
+    "un metodo di valutazione delle raccolte bibliografiche ai fini dell’acquisizione in base alla mission della biblioteca",
+    "una tecnica per l’organizzazione delle raccolte sullo scaffale"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "TN-4-18",
+   "f": "TN",
+   "n": 18,
+   "sez": "Test 4",
+   "t": "In quale documento di rilevanza biblioteconomica si trova questa frase? “La biblioteca pubblica, porta d’accesso locale alla conoscenza, crea i presupposti di base per l’apprendimento permanente, l’autonomia nel processo decisionale e lo sviluppo culturale dell’individuo e dei gruppi sociali“",
+   "o": [
+    "Manifesto IFLA-UNESCO delle biblioteche pubbliche 2022",
+    "The five laws of Library science di Shiyali Ramamrita Ranganathan",
+    "Decreto legislativo 22 gennaio 2004, n. 42, noto come Codice dei beni culturali e del paesaggio o Codice Urbani"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "TN-4-19",
+   "f": "TN",
+   "n": 19,
+   "sez": "Test 4",
+   "t": "Il Catalogo bibliografico trentino è stato istituito nel",
+   "o": [
+    "1981",
+    "1973",
+    "1976"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "TN-4-20",
+   "f": "TN",
+   "n": 20,
+   "sez": "Test 4",
+   "t": "La Legge sul Diritto d’autore",
+   "o": [
+    "tutela l’autore anche se si presenta con uno pseudonimo o un nome d'arte, che sia notoriamente conosciuto come equivalente al nome vero",
+    "non tutela l’autore che si presenta solo con uno pseudonimo o un nome d’arte se pure notoriamente conosciuto",
+    "non tutela l’autore che si presenta solo con un nome in sigla se pure notoriamente conosciuto"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "dap"
+  },
+  {
+   "id": "TN-4-21",
+   "f": "TN",
+   "n": 21,
+   "sez": "Test 4",
+   "t": "L’utente del servizio di biblioteca, dal punto di vista della normativa sulla tutela della privacy, è definito",
+   "o": [
+    "l’interessato",
+    "il titolare",
+    "il responsabile"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "dap"
+  },
+  {
+   "id": "TN-4-22",
+   "f": "TN",
+   "n": 22,
+   "sez": "Test 4",
+   "t": "L’utente che cerca nel Catalogo Bibliografico Trentino (SBT Discovery) la “Divina Commedia” tradotta in inglese",
+   "o": [
+    "può scrivere nel box di ricerca “divina commedia” e poi filtrare i risultati della ricerca in base alla Lingua, inglese",
+    "deve sapere come è stato tradotto il titolo in inglese",
+    "non ha possibilità di trovarla"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "TN-4-23",
+   "f": "TN",
+   "n": 23,
+   "sez": "Test 4",
+   "t": "Il prestito di un ebook in Medialibraryonline",
+   "o": [
+    "non è rinnovabile",
+    "si rinnova automaticamente alla scadenza",
+    "ha una durata che l’utente può personalizzare"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "TN-4-24",
+   "f": "TN",
+   "n": 24,
+   "sez": "Test 4",
+   "t": "Francisco Franco è stato un dittatore in",
+   "o": [
+    "Spagna",
+    "Portogallo",
+    "Argentina"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "sto"
+  },
+  {
+   "id": "TN-4-25",
+   "f": "TN",
+   "n": 25,
+   "sez": "Test 4",
+   "t": "Il romanzo “Le otto montagne” è stato scritto da",
+   "o": [
+    "Paolo Cognetti",
+    "Mauro Corona",
+    "Paolo Rumiz"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "sto"
+  },
+  {
+   "id": "TN-4-26",
+   "f": "TN",
+   "n": 26,
+   "sez": "Test 4",
+   "t": "Wikisource è:",
+   "o": [
+    "una biblioteca digitale",
+    "una piattaforma online che raccoglie citazioni letterarie",
+    "una piattaforma online che raccoglie testimonianze delle prime forme di scrittura"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "TN-4-27",
+   "f": "TN",
+   "n": 27,
+   "sez": "Test 4",
+   "t": "Internet Archive è:",
+   "o": [
+    "una biblioteca digitale con contenuti ad accesso aperto",
+    "la piattaforma degli archivi digitali del governo USA",
+    "il database di Google"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "TN-4-28",
+   "f": "TN",
+   "n": 28,
+   "sez": "Test 4",
+   "t": "Il maggio dei libri è una campagna di promozione della lettura organizzata:",
+   "o": [
+    "dal CEPELL",
+    "dall'Ufficio per il Sistema Bibliotecario Trentino",
+    "dal Salone del Libro di Torino"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "TN-4-29",
+   "f": "TN",
+   "n": 29,
+   "sez": "Test 4",
+   "t": "Il Regolamento della Biblioteca comunale di Trento (art. 13 comma 11):",
+   "o": [
+    "non prevede limitazioni al numero di documenti che possono essere dati in prestito interbibliotecario provinciale al medesimo istituto",
+    "non prevede limitazioni al numero di documenti che possono essere dati in prestito interbibliotecario nazionale al medesimo istituto",
+    "prevede la limitazione al numero massimo di 20 documenti che possono essere dati in prestito interbibliotecario al medesimo istituto"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bc"
+  },
+  {
+   "id": "TN-4-30",
+   "f": "TN",
+   "n": 30,
+   "sez": "Test 4",
+   "t": "Ai sensi dell’art. 42, comma 3 del Regolamento della Biblioteca comunale di Trento, lo scarto di documenti inventariati è sottoposto all'autorizzazione:",
+   "o": [
+    "della Giunta comunale",
+    "del Consiglio di biblioteca",
+    "del Consiglio comunale"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bc"
+  }
+ ],
+ "aperte": [
+  {
+   "id": "TN-T-1",
+   "f": "TN",
+   "n": 1,
+   "sez": "Prova scritta, tracce 1-3",
+   "t": "Sviluppare in modo sintetico e in termini concreti il seguente tema: strategie e modalità di trasformazione di un servizio bibliotecario di base tradizionale, centrato sul prestito di libri cartacei e la disponibilità di spazi e raccolte per la lettura e lo studio, verso un servizio di “biblioteca di comunità”, in un territorio periferico del Comune di Trento di circa 3000 abitanti, con riferimento a spazi, patrimonio, servizi, partnership, strumenti di partecipazione e inclusione, modalità di coinvolgimento dell’utenza reale, virtuale e potenziale.",
+   "m": "bib"
+  },
+  {
+   "id": "TN-T1-2",
+   "f": "TN",
+   "n": 2,
+   "sez": "Prova scritta, traccia 1",
+   "t": "Collegare i dati presenti nella prima colonna con le definizioni della seconda colonna (es. 1) - L)).\n1) 9788897320098\n2) Grandini, Obes\n3) Ciclismo - Canada - Diari e memorie\n4) : Canada Alaska Siberia\n5) 2011\n6) Spiritolibero; 1\n7) Nel grande nord in bicicletta\n8) 175 p. : fot. b/n, c. geogr. ; 22 cm\n9) / Obes Grandini\n10) : Tresogni,\n11) 917.1\nDefinizioni: A) Titolo principale · B) Complemento del titolo · C) Indicazione di responsabilità · D) Soggetto · E) Numero di classificazione · F) Nome dell’editore, distributore, libraio, etc. · G) Area della descrizione fisica · H) Area della collezione · I) Responsabilità principale · L) Area dei numeri identificativi · M) Data di pubblicazione",
+   "m": "bib"
+  },
+  {
+   "id": "TN-T1-3",
+   "f": "TN",
+   "n": 3,
+   "sez": "Prova scritta, traccia 1",
+   "t": "Un utente interessato all'Islanda si rivolge alla biblioteca per chiedere documentazione su questo Paese. Come il bibliotecario organizza la ricerca?",
+   "m": "bib"
+  },
+  {
+   "id": "TN-T2-2",
+   "f": "TN",
+   "n": 2,
+   "sez": "Prova scritta, traccia 2",
+   "t": "Collegare i dati presenti nella prima colonna con le definizioni della seconda colonna (es. 1) - L)).\n1) 9788854604209\n2) Mercante, Vincenzo\n3) Bibbia V.T. - Tobia\n4) : saggio spirituale\n5) 2008\n6) Frontiere dello spirito ; 1\n7) Il viaggio come vita\n8) 156 p. ; 20 cm\n9) / Vincenzo Mercante\n10) : Ibiskos,\n11) 222.\nDefinizioni: A) Titolo principale · B) Complemento del titolo · C) Indicazione di responsabilità · D) Soggetto · E) Numero di classificazione · F) Nome dell’editore, distributore, libraio, etc. · G) Area della descrizione fisica · H) Area della collezione · I) Responsabilità principale · L) Area dei numeri identificativi · M) Data di pubblicazione",
+   "m": "bib"
+  },
+  {
+   "id": "TN-T2-3",
+   "f": "TN",
+   "n": 3,
+   "sez": "Prova scritta, traccia 2",
+   "t": "Quali sono i dati relativi ai propri servizi che la biblioteca di pubblica lettura ha senso rilevi e controlli per monitorare e migliorare la qualità dei servizi stessi?",
+   "m": "bib"
+  },
+  {
+   "id": "TN-T3-2",
+   "f": "TN",
+   "n": 2,
+   "sez": "Prova scritta, traccia 3",
+   "t": "Collegare i dati presenti nella prima colonna con le definizioni della seconda colonna (es. 1) - L)).\n1) 9788830723351\n2) Radcliffe, Timothy\n3) Via Crucis - Meditazioni\n4) : con Gesù sul cammino della salvezza\n5) 2016\n6) Frontiere dello spirito ; 1\n7) La via della debolezza\n8) 59 p. ; 19 cm\n9) / Timothy Radcliffe\n10) : EMI,\n11) 232.96\nDefinizioni: A) Titolo principale · B) Complemento del titolo · C) Indicazione di responsabilità · D) Soggetto · E) Numero di classificazione · F) Nome dell’editore, distributore, libraio, etc. · G) Area della descrizione fisica · H) Area della collezione · I) Responsabilità principale · L) Area dei numeri identificativi · M) Data di pubblicazione",
+   "m": "bib"
+  },
+  {
+   "id": "TN-T3-3",
+   "f": "TN",
+   "n": 3,
+   "sez": "Prova scritta, traccia 3",
+   "t": "Quali tipi di risorse può offrire attualmente la biblioteca di pubblica lettura alla propria utenza?",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S1-1",
+   "f": "TN",
+   "n": 1,
+   "sez": "Orale, scatola 1",
+   "t": "Cosa si intende per deposito legale?",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S1-2",
+   "f": "TN",
+   "n": 2,
+   "sez": "Orale, scatola 1",
+   "t": "La circolazione dei libri: prestito e consultazione",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S1-3",
+   "f": "TN",
+   "n": 3,
+   "sez": "Orale, scatola 1",
+   "t": "I diversi tipi di prestito",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S1-4",
+   "f": "TN",
+   "n": 4,
+   "sez": "Orale, scatola 1",
+   "t": "Cosa si intende per servizio di reference?",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S1-5",
+   "f": "TN",
+   "n": 5,
+   "sez": "Orale, scatola 1",
+   "t": "La formazione delle raccolte: canali di acquisizione",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S1-6",
+   "f": "TN",
+   "n": 6,
+   "sez": "Orale, scatola 1",
+   "t": "Il circuito del libro nella biblioteca di pubblica lettura",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S1-7",
+   "f": "TN",
+   "n": 7,
+   "sez": "Orale, scatola 1",
+   "t": "Cosa vuol dire “La biblioteca è un organismo che cresce”, con esempi concreti?",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S1-8",
+   "f": "TN",
+   "n": 8,
+   "sez": "Orale, scatola 1",
+   "t": "Cosa vuol dire “accesso” e “possesso” rispetto al ruolo delle biblioteche nell’offerta all’utenza di contenuti informativi?",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S1-9",
+   "f": "TN",
+   "n": 9,
+   "sez": "Orale, scatola 1",
+   "t": "Come è organizzato il servizio di prestito nella biblioteca di pubblica lettura?",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S1-10",
+   "f": "TN",
+   "n": 10,
+   "sez": "Orale, scatola 1",
+   "t": "Cos’è il prestito interbibliotecario? Cosa significano le espressioni “ILL”, “Document delivery” e “PID”?",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S1-11",
+   "f": "TN",
+   "n": 11,
+   "sez": "Orale, scatola 1",
+   "t": "Un utente le chiede un libro posseduto dalla sua biblioteca, ma in prestito. Cosa risponde a questo utente?",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S1-12",
+   "f": "TN",
+   "n": 12,
+   "sez": "Orale, scatola 1",
+   "t": "Lei è un bibliotecario al banco del prestito. Le viene restituito un libro che ha evidentemente subito qualche danno. Come si comporta?",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S1-13",
+   "f": "TN",
+   "n": 13,
+   "sez": "Orale, scatola 1",
+   "t": "Cos’è il Self-check? Per quali altre funzioni viene utilizzata la tecnologia RFID in biblioteca?",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S1-14",
+   "f": "TN",
+   "n": 14,
+   "sez": "Orale, scatola 1",
+   "t": "Quali dati utente è importante rilevare ai fini del servizio di prestito? ",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S1-15",
+   "f": "TN",
+   "n": 15,
+   "sez": "Orale, scatola 1",
+   "t": "Un utente le richiede un libro che non trova nella sua biblioteca. Come si comporta?",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S1-16",
+   "f": "TN",
+   "n": 16,
+   "sez": "Orale, scatola 1",
+   "t": "Se un utente interessato ad un certo libro che è in prestito, chiede al bibliotecario chi è l’utente che ha in prestito il libro che a lui interessa, come si deve comportare il bibliotecario?",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S1-17",
+   "f": "TN",
+   "n": 17,
+   "sez": "Orale, scatola 1",
+   "t": "Sulla sua mail istituzionale riceve una richiesta dalla Public library di Boston per il prestito di un libro posseduto dalla sua biblioteca. Come si comporta a fronte di questa richiesta?",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S1-18",
+   "f": "TN",
+   "n": 18,
+   "sez": "Orale, scatola 1",
+   "t": "Quali sono le principali manifestazioni dedicate ai libri cui un bibliotecario potrebbe partecipare per tenersi aggiornato?",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S1-19",
+   "f": "TN",
+   "n": 19,
+   "sez": "Orale, scatola 1",
+   "t": "Quali sono le principali riviste di ambito biblioteconomico con le quali un bibliotecario si può tenere aggiornato?",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S1-20",
+   "f": "TN",
+   "n": 20,
+   "sez": "Orale, scatola 1",
+   "t": "Come si informa il bibliotecario sulle novità librarie?",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S1-21",
+   "f": "TN",
+   "n": 21,
+   "sez": "Orale, scatola 1",
+   "t": "Quali sono le principali istituzioni/associazioni italiane di riferimento per le biblioteche?",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S1-22",
+   "f": "TN",
+   "n": 22,
+   "sez": "Orale, scatola 1",
+   "t": "Qual è la principale banca dati bibliografica italiana per la letteratura giovanile? Come è organizzata? Quali i suoi servizi?",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S1-23",
+   "f": "TN",
+   "n": 23,
+   "sez": "Orale, scatola 1",
+   "t": "Cosa si intende per biblioteca tripartita? ",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S1-24",
+   "f": "TN",
+   "n": 24,
+   "sez": "Orale, scatola 1",
+   "t": "Un’espressione ormai desueta definiva “iter del libro” le fasi del passaggio del libro dalla libreria allo scaffale della biblioteca. Quali sono queste fasi?",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S1-25",
+   "f": "TN",
+   "n": 25,
+   "sez": "Orale, scatola 1",
+   "t": "Cos’è il controllo di inventario?",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S1-26",
+   "f": "TN",
+   "n": 26,
+   "sez": "Orale, scatola 1",
+   "t": "Cos’è l’emeroteca?",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S1-27",
+   "f": "TN",
+   "n": 27,
+   "sez": "Orale, scatola 1",
+   "t": "Cos’è il Sistema bibliotecario trentino? Come una biblioteca ne può far parte?",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S1-28",
+   "f": "TN",
+   "n": 28,
+   "sez": "Orale, scatola 1",
+   "t": "Come è tutelata la privacy dell’utente nel Sistema bibliotecario trentino?",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S1-29",
+   "f": "TN",
+   "n": 29,
+   "sez": "Orale, scatola 1",
+   "t": "Chi è “titolare” dei dati personali degli utenti del Sistema Bibliotecario Trentino?",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S1-30",
+   "f": "TN",
+   "n": 30,
+   "sez": "Orale, scatola 1",
+   "t": "Quale biblioteca in Trentino è sede del deposito legale? Come si devono comportare le biblioteche del territorio nei confronti di questa biblioteca?",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S1-31",
+   "f": "TN",
+   "n": 31,
+   "sez": "Orale, scatola 1",
+   "t": "Come è regolamentato il diritto d’autore in Italia?",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S1-32",
+   "f": "TN",
+   "n": 32,
+   "sez": "Orale, scatola 1",
+   "t": "Quali biblioteche possono avvalersi del Catalogo Bibliografico Trentino?",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S1-33",
+   "f": "TN",
+   "n": 33,
+   "sez": "Orale, scatola 1",
+   "t": "Quali sono i servizi che tipicamente caratterizzano i sistemi bibliotecari?",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S1-34",
+   "f": "TN",
+   "n": 34,
+   "sez": "Orale, scatola 1",
+   "t": "Quali tipologie di biblioteche esistono nel Sistema bibliotecario Trentino?",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S1-35",
+   "f": "TN",
+   "n": 35,
+   "sez": "Orale, scatola 1",
+   "t": "Come è organizzata la carta dei servizi della biblioteca? ",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S2-1",
+   "f": "TN",
+   "n": 1,
+   "sez": "Orale, scatola 2",
+   "t": "Come si costruisce la segnatura di collocazione di un libro della biblioteca?",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S2-2",
+   "f": "TN",
+   "n": 2,
+   "sez": "Orale, scatola 2",
+   "t": "La collocazione delle raccolte: scaffale aperto e deposito",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S2-3",
+   "f": "TN",
+   "n": 3,
+   "sez": "Orale, scatola 2",
+   "t": "La Carta delle collezioni",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S2-4",
+   "f": "TN",
+   "n": 4,
+   "sez": "Orale, scatola 2",
+   "t": "La revisione delle raccolte in biblioteca",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S2-5",
+   "f": "TN",
+   "n": 5,
+   "sez": "Orale, scatola 2",
+   "t": "La catalogazione partecipata",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S2-6",
+   "f": "TN",
+   "n": 6,
+   "sez": "Orale, scatola 2",
+   "t": "Catalogazione: descrizione bibliografica",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S2-7",
+   "f": "TN",
+   "n": 7,
+   "sez": "Orale, scatola 2",
+   "t": "ISBD edizione consolidata",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S2-8",
+   "f": "TN",
+   "n": 8,
+   "sez": "Orale, scatola 2",
+   "t": "La descrizione bibliografica nelle REICAT",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S2-9",
+   "f": "TN",
+   "n": 9,
+   "sez": "Orale, scatola 2",
+   "t": "REICAT: struttura e principali caratteristiche",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S2-10",
+   "f": "TN",
+   "n": 10,
+   "sez": "Orale, scatola 2",
+   "t": "Che cosa si intende per authority control?",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S2-11",
+   "f": "TN",
+   "n": 11,
+   "sez": "Orale, scatola 2",
+   "t": "Che cosa si intende per soggettazione di una risorsa?",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S2-12",
+   "f": "TN",
+   "n": 12,
+   "sez": "Orale, scatola 2",
+   "t": "La Classificazione decimale Dewey: principali caratteristiche",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S2-13",
+   "f": "TN",
+   "n": 13,
+   "sez": "Orale, scatola 2",
+   "t": "Inventario in archivio, inventario in biblioteca",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S2-14",
+   "f": "TN",
+   "n": 14,
+   "sez": "Orale, scatola 2",
+   "t": "Le tre età dell’archivio",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S2-15",
+   "f": "TN",
+   "n": 15,
+   "sez": "Orale, scatola 2",
+   "t": "Quale tipo di archivio in genere viene associato alla biblioteca per la fruizione pubblica?",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S2-16",
+   "f": "TN",
+   "n": 16,
+   "sez": "Orale, scatola 2",
+   "t": "Che cosa si intende per conservazione in ambito librario?",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S2-17",
+   "f": "TN",
+   "n": 17,
+   "sez": "Orale, scatola 2",
+   "t": "Sezioni di conservazione: tipologie documentarie",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S2-18",
+   "f": "TN",
+   "n": 18,
+   "sez": "Orale, scatola 2",
+   "t": "Cosa si intende per libro antico?",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S2-19",
+   "f": "TN",
+   "n": 19,
+   "sez": "Orale, scatola 2",
+   "t": "I primi libri a stampa",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S2-20",
+   "f": "TN",
+   "n": 20,
+   "sez": "Orale, scatola 2",
+   "t": "L’invenzione della stampa",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S2-21",
+   "f": "TN",
+   "n": 21,
+   "sez": "Orale, scatola 2",
+   "t": "Le forme del libro nel corso della storia",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S2-22",
+   "f": "TN",
+   "n": 22,
+   "sez": "Orale, scatola 2",
+   "t": "Come viene utilizzato / A cosa serve il barcode in biblioteca?",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S2-23",
+   "f": "TN",
+   "n": 23,
+   "sez": "Orale, scatola 2",
+   "t": "Cosa risponde ad un utente che le chiede una rivista in arabo? ",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S2-24",
+   "f": "TN",
+   "n": 24,
+   "sez": "Orale, scatola 2",
+   "t": "Cosa sono MARC21 e UNIMARC?",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S2-25",
+   "f": "TN",
+   "n": 25,
+   "sez": "Orale, scatola 2",
+   "t": "Su quale “oggetto” bibliografico è basata la registrazione bibliografica? Sull’opera, sull’espressione, sulla manifestazione o sull’ esemplare?",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S2-26",
+   "f": "TN",
+   "n": 26,
+   "sez": "Orale, scatola 2",
+   "t": "Quali sono i dati di esemplare che si rilevano nella catalogazione bibliografica?",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S2-27",
+   "f": "TN",
+   "n": 27,
+   "sez": "Orale, scatola 2",
+   "t": "Come vengono gestiti i multimedia (DVD, CD-ROM, CD musicali, audiolibri) in biblioteca?",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S2-28",
+   "f": "TN",
+   "n": 28,
+   "sez": "Orale, scatola 2",
+   "t": "Come vengono gestiti i periodici nella biblioteca di pubblica lettura?",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S2-29",
+   "f": "TN",
+   "n": 29,
+   "sez": "Orale, scatola 2",
+   "t": "Cos’è un Discovery tool, e un OPAC e un Metaopac?",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S2-30",
+   "f": "TN",
+   "n": 30,
+   "sez": "Orale, scatola 2",
+   "t": "Le risorse elettroniche in che modo entrano a far parte delle risorse messe a disposizione dalle biblioteche per la propria utenza?",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S2-31",
+   "f": "TN",
+   "n": 31,
+   "sez": "Orale, scatola 2",
+   "t": "Cos’è l’information literacy?",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S2-32",
+   "f": "TN",
+   "n": 32,
+   "sez": "Orale, scatola 2",
+   "t": "Cos’è MediaLibraryOnline? Che tipo di risorse vi si trovano? Con quali condizioni d’uso?",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S2-33",
+   "f": "TN",
+   "n": 33,
+   "sez": "Orale, scatola 2",
+   "t": "Quali sono le logiche implicite nelle strategie di ricerca di un moderno catalogo elettronico? ",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S2-34",
+   "f": "TN",
+   "n": 34,
+   "sez": "Orale, scatola 2",
+   "t": "Cos’è il WorldCat di OCLC?",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S2-35",
+   "f": "TN",
+   "n": 35,
+   "sez": "Orale, scatola 2",
+   "t": "Cos’è SBN?",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S3-1",
+   "f": "TN",
+   "n": 1,
+   "sez": "Orale, scatola 3",
+   "t": "Internet Archive: descrizione e caratteristiche principali del progetto",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S3-2",
+   "f": "TN",
+   "n": 2,
+   "sez": "Orale, scatola 3",
+   "t": "Europeana: descrizione e caratteristiche principali del progetto",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S3-3",
+   "f": "TN",
+   "n": 3,
+   "sez": "Orale, scatola 3",
+   "t": "La Biblioteca Digitale Trentina: descrizione e caratteristiche principali del progetto",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S3-4",
+   "f": "TN",
+   "n": 4,
+   "sez": "Orale, scatola 3",
+   "t": "Citare 2 esempi di biblioteche digitali di ambito nazionale o internazionale e indicarne le principali peculiarità",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S3-5",
+   "f": "TN",
+   "n": 5,
+   "sez": "Orale, scatola 3",
+   "t": "Per quale motivo la maggior parte degli ebook disponibili su MLOL non si possono scaricare sul dispositivo Kindle? ",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S3-6",
+   "f": "TN",
+   "n": 6,
+   "sez": "Orale, scatola 3",
+   "t": "Google e Wikipedia: due diversi modelli di organizzazione della conoscenza",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S3-7",
+   "f": "TN",
+   "n": 7,
+   "sez": "Orale, scatola 3",
+   "t": "In che modo è possibile valutare l’affidabilità dei contenuti di Wikipedia?",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S3-8",
+   "f": "TN",
+   "n": 8,
+   "sez": "Orale, scatola 3",
+   "t": "Un/a utente sta cercando immagini digitali liberamente riutilizzabili per il suo blog. Come il/la bibliotecario/a organizza la ricerca?",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S3-9",
+   "f": "TN",
+   "n": 9,
+   "sez": "Orale, scatola 3",
+   "t": "I giovani di Fridays for Future chiedono la collaborazione della biblioteca di Trento per l'organizzazione di un'iniziativa. Come risponde la biblioteca?",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S3-10",
+   "f": "TN",
+   "n": 10,
+   "sez": "Orale, scatola 3",
+   "t": "Descrivere 3 iniziative di diffusione nazionale e/o provinciale di promozione della lettura",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S3-11",
+   "f": "TN",
+   "n": 11,
+   "sez": "Orale, scatola 3",
+   "t": "Cosa sono i Patti per la lettura e chi sono i soggetti che aderiscono?",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S3-12",
+   "f": "TN",
+   "n": 12,
+   "sez": "Orale, scatola 3",
+   "t": "Che cos'è il CEPELL e quali sono le principali iniziative che promuove? ",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S3-13",
+   "f": "TN",
+   "n": 13,
+   "sez": "Orale, scatola 3",
+   "t": "La biblioteca pubblica chiude per lavori di ristrutturazione per sei mesi. Come comunica questa informazione al pubblico e quali servizi può offrire per restare attiva anche durante la chiusura?",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S3-14",
+   "f": "TN",
+   "n": 14,
+   "sez": "Orale, scatola 3",
+   "t": "La biblioteca decide di aderire a MediaLibraryOnLine. Come promuove l’iniziativa?",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S3-15",
+   "f": "TN",
+   "n": 15,
+   "sez": "Orale, scatola 3",
+   "t": "Cosa si intende per “neet”? Cosa può fare la biblioteca per attirare questo pubblico?",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S3-16",
+   "f": "TN",
+   "n": 16,
+   "sez": "Orale, scatola 3",
+   "t": "Cos’è l’agenda ONU 2030? quali obiettivi possono coinvolgere la biblioteca?",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S3-17",
+   "f": "TN",
+   "n": 17,
+   "sez": "Orale, scatola 3",
+   "t": "Come la biblioteca può rispondere ai problemi di povertà culturale/educativa della popolazione?",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S3-18",
+   "f": "TN",
+   "n": 18,
+   "sez": "Orale, scatola 3",
+   "t": "Che cos'è la ludopatia?",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S3-19",
+   "f": "TN",
+   "n": 19,
+   "sez": "Orale, scatola 3",
+   "t": "Indicare e descrivere diverse tipologie di pubblicazione a stampa che fanno prevalentemente uso di immagini",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S3-20",
+   "f": "TN",
+   "n": 20,
+   "sez": "Orale, scatola 3",
+   "t": "Cosa sono i Silent Book e come possono essere proposti in biblioteca ",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S3-21",
+   "f": "TN",
+   "n": 21,
+   "sez": "Orale, scatola 3",
+   "t": "La graphic novel come genere letterario per i temi non-fiction",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S3-22",
+   "f": "TN",
+   "n": 22,
+   "sez": "Orale, scatola 3",
+   "t": "Chi è e quali sono i temi principali dei libri di Annie Ernaux, premio Nobel per la letteratura 2022?",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S3-23",
+   "f": "TN",
+   "n": 23,
+   "sez": "Orale, scatola 3",
+   "t": "Chi è e quali sono i temi principali e il genere letterario dei libri di Alice Munro, premio Nobel per la letteratura 2013?",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S3-24",
+   "f": "TN",
+   "n": 24,
+   "sez": "Orale, scatola 3",
+   "t": "Chi è Michela Murgia e quali sono i temi principali dei suoi libri?",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S3-25",
+   "f": "TN",
+   "n": 25,
+   "sez": "Orale, scatola 3",
+   "t": "Chi è Nicola Lagioia?",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S3-26",
+   "f": "TN",
+   "n": 26,
+   "sez": "Orale, scatola 3",
+   "t": "Chi è Marino Sinibaldi?",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S3-27",
+   "f": "TN",
+   "n": 27,
+   "sez": "Orale, scatola 3",
+   "t": "Beppe Fenoglio e Casare Pavese: cosa li accomuna? Cosa li differenzia?",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S3-28",
+   "f": "TN",
+   "n": 28,
+   "sez": "Orale, scatola 3",
+   "t": "Conosce Giorgio Scerbanenko? In alternativa, Quali sono i maggiori giallisti italiani? ",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S3-29",
+   "f": "TN",
+   "n": 29,
+   "sez": "Orale, scatola 3",
+   "t": "Un’utente le chiede dei romanzi “rosa”. Cosa le consiglia?",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S3-30",
+   "f": "TN",
+   "n": 30,
+   "sez": "Orale, scatola 3",
+   "t": "Quali sono le case editrici che più pubblicano opere per ragazzi?",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S3-31",
+   "f": "TN",
+   "n": 31,
+   "sez": "Orale, scatola 3",
+   "t": "Quali personaggi dei libri per i bambini conosce?",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S3-32",
+   "f": "TN",
+   "n": 32,
+   "sez": "Orale, scatola 3",
+   "t": "Attraverso quali attività la Biblioteca può promuovere e valorizzare la storia locale?",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S3-33",
+   "f": "TN",
+   "n": 33,
+   "sez": "Orale, scatola 3",
+   "t": "Quali testi indicherebbe per tracciare un percorso bibliografico essenziale sulla storia trentina?",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S3-34",
+   "f": "TN",
+   "n": 34,
+   "sez": "Orale, scatola 3",
+   "t": "Quali tipologie di documenti presenti in biblioteca possono costituire delle fonti importanti per lo studio e la conoscenza della storia locale?",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S3-35",
+   "f": "TN",
+   "n": 35,
+   "sez": "Orale, scatola 3",
+   "t": "Bernardo Cles ",
+   "m": "bib"
+  },
+  {
+   "id": "TN-S4-1",
+   "f": "TN",
+   "n": 1,
+   "sez": "Orale, scatola 4",
+   "t": "Le attribuzioni del Consiglio comunale",
+   "m": "amm"
+  },
+  {
+   "id": "TN-S4-2",
+   "f": "TN",
+   "n": 2,
+   "sez": "Orale, scatola 4",
+   "t": "Le attribuzioni della Giunta comunale",
+   "m": "amm"
+  },
+  {
+   "id": "TN-S4-3",
+   "f": "TN",
+   "n": 3,
+   "sez": "Orale, scatola 4",
+   "t": "Le attribuzioni del Sindaco",
+   "m": "amm"
+  },
+  {
+   "id": "TN-S4-4",
+   "f": "TN",
+   "n": 4,
+   "sez": "Orale, scatola 4",
+   "t": "Lo Statuto comunale",
+   "m": "amm"
+  },
+  {
+   "id": "TN-S4-5",
+   "f": "TN",
+   "n": 5,
+   "sez": "Orale, scatola 4",
+   "t": "Il difensore civico",
+   "m": "amm"
+  },
+  {
+   "id": "TN-S4-6",
+   "f": "TN",
+   "n": 6,
+   "sez": "Orale, scatola 4",
+   "t": "Le responsabilità dei pubblici dipendenti",
+   "m": "amm"
+  },
+  {
+   "id": "TN-S4-7",
+   "f": "TN",
+   "n": 7,
+   "sez": "Orale, scatola 4",
+   "t": "La responsabilità disciplinare",
+   "m": "amm"
+  },
+  {
+   "id": "TN-S4-8",
+   "f": "TN",
+   "n": 8,
+   "sez": "Orale, scatola 4",
+   "t": "Il codice di comportamento",
+   "m": "amm"
+  },
+  {
+   "id": "TN-S4-9",
+   "f": "TN",
+   "n": 9,
+   "sez": "Orale, scatola 4",
+   "t": "Cause di estinzione del rapporto di lavoro",
+   "m": "amm"
+  },
+  {
+   "id": "TN-S4-10",
+   "f": "TN",
+   "n": 10,
+   "sez": "Orale, scatola 4",
+   "t": "Diritti del pubblico dipendente",
+   "m": "amm"
+  },
+  {
+   "id": "TN-S4-11",
+   "f": "TN",
+   "n": 11,
+   "sez": "Orale, scatola 4",
+   "t": "Doveri del pubblico dipendente",
+   "m": "amm"
+  },
+  {
+   "id": "TN-S4-12",
+   "f": "TN",
+   "n": 12,
+   "sez": "Orale, scatola 4",
+   "t": "Il dovere di astensione del dipendente comunale",
+   "m": "amm"
+  },
+  {
+   "id": "TN-S4-13",
+   "f": "TN",
+   "n": 13,
+   "sez": "Orale, scatola 4",
+   "t": "I regolamenti comunali",
+   "m": "amm"
+  },
+  {
+   "id": "TN-S4-14",
+   "f": "TN",
+   "n": 14,
+   "sez": "Orale, scatola 4",
+   "t": "La motivazione del provvedimento amministrativo",
+   "m": "amm"
+  },
+  {
+   "id": "TN-S4-15",
+   "f": "TN",
+   "n": 15,
+   "sez": "Orale, scatola 4",
+   "t": "La partecipazione al procedimento amministrativo",
+   "m": "amm"
+  },
+  {
+   "id": "TN-S4-16",
+   "f": "TN",
+   "n": 16,
+   "sez": "Orale, scatola 4",
+   "t": "La comunicazione di avvio del procedimento",
+   "m": "amm"
+  },
+  {
+   "id": "TN-S4-17",
+   "f": "TN",
+   "n": 17,
+   "sez": "Orale, scatola 4",
+   "t": "Il responsabile del procedimento amministrativo",
+   "m": "amm"
+  },
+  {
+   "id": "TN-S4-18",
+   "f": "TN",
+   "n": 18,
+   "sez": "Orale, scatola 4",
+   "t": "Il termine del procedimento amministrativo",
+   "m": "amm"
+  },
+  {
+   "id": "TN-S4-19",
+   "f": "TN",
+   "n": 19,
+   "sez": "Orale, scatola 4",
+   "t": "La responsabilità erariale",
+   "m": "amm"
+  },
+  {
+   "id": "TN-S4-20",
+   "f": "TN",
+   "n": 20,
+   "sez": "Orale, scatola 4",
+   "t": "La responsabilità contabile",
+   "m": "amm"
+  },
+  {
+   "id": "TN-S4-21",
+   "f": "TN",
+   "n": 21,
+   "sez": "Orale, scatola 4",
+   "t": "Il decentramento comunale",
+   "m": "amm"
+  },
+  {
+   "id": "TN-S4-22",
+   "f": "TN",
+   "n": 22,
+   "sez": "Orale, scatola 4",
+   "t": "Le convenzioni quali forma collaborativa intercomunale ",
+   "m": "amm"
+  },
+  {
+   "id": "TN-S4-23",
+   "f": "TN",
+   "n": 23,
+   "sez": "Orale, scatola 4",
+   "t": "Attribuzioni del Sindaco nei servizi di competenza statale",
+   "m": "amm"
+  },
+  {
+   "id": "TN-S4-24",
+   "f": "TN",
+   "n": 24,
+   "sez": "Orale, scatola 4",
+   "t": "Attribuzione temporanea di mansioni superiori",
+   "m": "amm"
+  },
+  {
+   "id": "TN-S4-25",
+   "f": "TN",
+   "n": 25,
+   "sez": "Orale, scatola 4",
+   "t": "Compiti del responsabile del procedimento e rapporto con il dirigente",
+   "m": "amm"
+  },
+  {
+   "id": "TN-S4-26",
+   "f": "TN",
+   "n": 26,
+   "sez": "Orale, scatola 4",
+   "t": "Comunicazione motivi ostativi all’accoglimento di una istanza",
+   "m": "amm"
+  },
+  {
+   "id": "TN-S4-27",
+   "f": "TN",
+   "n": 27,
+   "sez": "Orale, scatola 4",
+   "t": "Un dipendente che rivela dati personali trattati per ragioni d’ufficio in quali responsabilità può incorrere?",
+   "m": "amm"
+  },
+  {
+   "id": "TN-S4-28",
+   "f": "TN",
+   "n": 28,
+   "sez": "Orale, scatola 4",
+   "t": "Un dipendente che si fa timbrare da un collega il cartellino che attesta la presenza in servizio che cosa rischia?",
+   "m": "amm"
+  },
+  {
+   "id": "TN-S4-29",
+   "f": "TN",
+   "n": 29,
+   "sez": "Orale, scatola 4",
+   "t": "Un dipendente può accettare o chiedere regali o altre utilità?",
+   "m": "amm"
+  },
+  {
+   "id": "TN-S4-30",
+   "f": "TN",
+   "n": 30,
+   "sez": "Orale, scatola 4",
+   "t": "In che responsabilità incorre un dipendete che si appropria delle somme incassate per conto dell’amministrazione?",
+   "m": "amm"
+  },
+  {
+   "id": "TN-S4-31",
+   "f": "TN",
+   "n": 31,
+   "sez": "Orale, scatola 4",
+   "t": "Cosa si intende per mobilità verticale nel rapporto di lavoro con un comune trentino?",
+   "m": "amm"
+  },
+  {
+   "id": "TN-S4-32",
+   "f": "TN",
+   "n": 32,
+   "sez": "Orale, scatola 4",
+   "t": "Il diritto di accesso ai documenti amministrativi",
+   "m": "amm"
+  },
+  {
+   "id": "TN-S4-33",
+   "f": "TN",
+   "n": 33,
+   "sez": "Orale, scatola 4",
+   "t": "La figura del Direttore generale nei comuni trentini",
+   "m": "amm"
+  },
+  {
+   "id": "TN-S4-34",
+   "f": "TN",
+   "n": 34,
+   "sez": "Orale, scatola 4",
+   "t": "La discrezionalità amministrativa e la discrezionalità tecnica",
+   "m": "amm"
+  },
+  {
+   "id": "TN-S4-35",
+   "f": "TN",
+   "n": 35,
+   "sez": "Orale, scatola 4",
+   "t": "Le funzioni dei comuni trentini",
+   "m": "amm"
+  }
+ ]
+}

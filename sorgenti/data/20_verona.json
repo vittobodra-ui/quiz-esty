@@ -1,0 +1,941 @@
+{
+ "fonte": {
+  "id": "VR",
+  "sigla": "UNIVR-2024",
+  "breve": "Univ. Verona 2024",
+  "ente": "Università di Verona",
+  "concorso": "Collaboratore del settore biblioteche, 2 posti (cod. 2024CTA005)",
+  "prova": "Prova scritta, parte A a quiz (3 tracce)",
+  "anno": "2024",
+  "chiave": "ufficiale: il documento indica che la risposta corretta è sempre la A",
+  "url": "https://docs.univr.it/documenti/Concorso/avvisi/avvisi931244.pdf"
+ },
+ "domande": [
+  {
+   "id": "VR-1-1",
+   "f": "VR",
+   "n": 1,
+   "sez": "Prova 1",
+   "t": "Scopus è",
+   "o": [
+    "Una banca dati citazionale con strumenti per la valutazione della ricerca scientifica",
+    "Un discovery tool per le biblioteche accademiche",
+    "Un gestionale utilizzato dalle biblioteche accademiche per l'analisi e la misurazione dei prestiti effettuati"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "VR-1-2",
+   "f": "VR",
+   "n": 2,
+   "sez": "Prova 1",
+   "t": "Secondo l’ISBD, nell'Area dell’edizione, ciascuna formulazione parallela di edizione è preceduta da",
+   "o": [
+    "Spazio segno di uguale spazio",
+    "Spazio due punti spazio",
+    "Spazio barra diagonale spazio"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "VR-1-3",
+   "f": "VR",
+   "n": 3,
+   "sez": "Prova 1",
+   "t": "Qual è la banca dati di riferimento per conoscere le policy degli editori nel campo dell’Open Access?",
+   "o": [
+    "Sherpa-Romeo",
+    "Zenodo",
+    "Nilde"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "VR-1-4",
+   "f": "VR",
+   "n": 4,
+   "sez": "Prova 1",
+   "t": "A quarterly journal is published",
+   "o": [
+    "Four times a year, at intervals of three months",
+    "Four times a month",
+    "Three times a year, at intervals of four months"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "VR-1-5",
+   "f": "VR",
+   "n": 5,
+   "sez": "Prova 1",
+   "t": "Che cosa si intende per letteratura grigia?",
+   "o": [
+    "Opere prodotte da istituzioni, enti o società per uso interno e limitata diffusione, non disponibili attraverso i normali canali commerciali",
+    "Tesi di laurea e di dottorato, dissertazioni accedemiche e scientifiche",
+    "Tesi di laurea magistrale e di dottorato, working papers"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "VR-1-6",
+   "f": "VR",
+   "n": 6,
+   "sez": "Prova 1",
+   "t": "Integrated Library Systems sono",
+   "o": [
+    "Software che consentono di gestire il patrimonio librario, i prestiti, gli ordini e la ricerca",
+    "Software che consentono di gestire le prenotazioni dell'utenza per l'accesso alle sale studio delle biblioteche",
+    "Software che consentono di gestire il servizio di reference e fotoriproduzione nelle biblioteche"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "VR-1-7",
+   "f": "VR",
+   "n": 7,
+   "sez": "Prova 1",
+   "t": "In quale disciplina rientra l'Impact Factor?",
+   "o": [
+    "Bibliometria",
+    "Bibliografia",
+    "Archivistica"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "VR-1-8",
+   "f": "VR",
+   "n": 8,
+   "sez": "Prova 1",
+   "t": "DOAB stands for",
+   "o": [
+    "Directory of Open Access Books",
+    "Digital Open Access Books",
+    "Directory of Online Access Books"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "VR-1-9",
+   "f": "VR",
+   "n": 9,
+   "sez": "Prova 1",
+   "t": "Quando una biblioteca richiede la copia riprodotta di un articolo ad un'altra biblioteca effettua",
+   "o": [
+    "Un document delivery",
+    "Un servizio previsto dalla norma di legge sul diritto di autore",
+    "Un prestito interbibliotecario"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "VR-1-10",
+   "f": "VR",
+   "n": 10,
+   "sez": "Prova 1",
+   "t": "I contratti trasformativi sono clausole integrative con gli editori che consentono",
+   "o": [
+    "Di pubblicare un certo numero di articoli senza costi aggiuntivi a carico degli autori",
+    "Di accedere al contenuto digitale per i titoli dei periodici posseduti dalle biblioteche in formato cartaceo senza costi aggiuntivi",
+    "Di stipulare contratti pluriennali con gli editori per l’abbonamento istituzionale a riviste senza costi aggiuntivi"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "VR-1-11",
+   "f": "VR",
+   "n": 11,
+   "sez": "Prova 1",
+   "t": "Quale tra le seguenti affermazioni su Leganto è corretta",
+   "o": [
+    "Le liste dei testi in programma d'esame comprendono i dati bibliografici e le informazioni sulla disponibilità per l’accesso ai documenti cartacei ed elettronici presenti nel patrimonio delle biblioteche",
+    "Le liste dei testi in programma d'esame comprendono solo i dati bibliografici sulla disponibilità dei documenti presenti nel patrimonio delle biblioteche",
+    "Le liste dei testi in programma d'esame comprendono solo le informazioni per l’accesso ai documenti elettronici presenti nel patrimonio delle biblioteche"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "VR-1-12",
+   "f": "VR",
+   "n": 12,
+   "sez": "Prova 1",
+   "t": "Cosa è il Dublin Core?",
+   "o": [
+    "Un sistema di metadati ai fini della descrizione di qualsiasi tipo di materiale, comprese pagine web e immagini",
+    "Un software per la gestione delle risorse elettroniche e digitali",
+    "Una dichiarazione internazionale sull'accesso aperto alla conoscenza (Open Access)"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "VR-1-13",
+   "f": "VR",
+   "n": 13,
+   "sez": "Prova 1",
+   "t": "Quale tra le seguenti affermazioni sulla prenotazione di un libro per il prestito presso l’Ateneo di Verona è corretta",
+   "o": [
+    "La procedura è integrata in Universe, previa identificazione, gestita in maniera autonoma dall’utenza e disponibile tutti i giorni della settimana",
+    "La procedura è integrata in Universe e disponibile tutti i giorni della settimana",
+    "La procedura è integrata in Alma, e gestita in maniera autonoma dall’utenza e disponibile tutti i giorni della settimana"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "VR-1-14",
+   "f": "VR",
+   "n": 14,
+   "sez": "Prova 1",
+   "t": "What does DRM mean?",
+   "o": [
+    "Digital Rights Management",
+    "Digital Record Management",
+    "Digital Reproduction Management"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "VR-1-15",
+   "f": "VR",
+   "n": 15,
+   "sez": "Prova 1",
+   "t": "Quali sono i Valori organizzativi del personale dirigente e tecnico amministrativo dell’Ateneo di Verona?",
+   "o": [
+    "Cura del servizio, Apertura al cambiamento, Collaborazione, Responsabilità individuale, Approccio proattivo e costruttivo",
+    "Cura del servizio, Collaborazione, Responsabilità individuale, Consolidamento delle logiche di consuetudine",
+    "Cura del servizio, Responsabilità individuale, Apertura al cambiamento, Consolidamento dei processi lavorativi di routine"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "VR-1-16",
+   "f": "VR",
+   "n": 16,
+   "sez": "Prova 1",
+   "t": "Il blocco 7 di Unimarc è dedicato a",
+   "o": [
+    "Responsabilità intellettuale",
+    "Legami fra registrazioni",
+    "Note, suddivise sulla base della funzione e della tipologia"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "VR-1-17",
+   "f": "VR",
+   "n": 17,
+   "sez": "Prova 1",
+   "t": "Che cosa si trova in ACNP?",
+   "o": [
+    "I periodici italiani e stranieri posseduti dalle biblioteche italiane",
+    "Il repertorio dei periodici italiani, attivi e cessati",
+    "Le regole italiane per la catalogazione dei periodici"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "VR-1-18",
+   "f": "VR",
+   "n": 18,
+   "sez": "Prova 1",
+   "t": "Autenticandosi in Universe, il discovery tool di Ateneo, l’utenza può",
+   "o": [
+    "Monitorare e gestire la propria situazione dei prestiti",
+    "Ottenere un numero maggiore di libri in prestito",
+    "Consultare le risorse elettroniche da casa senza l’utilizzo di VPN"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "VR-1-19",
+   "f": "VR",
+   "n": 19,
+   "sez": "Prova 1",
+   "t": "Secondo la legislazione italiana, un'opera entra in regime di pubblico dominio",
+   "o": [
+    "Dopo 70 anni dalla morte dell'autore",
+    "Dopo 70 anni dalla sua pubblicazione",
+    "Dopo 70 anni dalla morte dell'editore"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "dap"
+  },
+  {
+   "id": "VR-1-20",
+   "f": "VR",
+   "n": 20,
+   "sez": "Prova 1",
+   "t": "La carta dei servizi del Sistema bibliotecario descrive",
+   "o": [
+    "I valori, la missione, i servizi, i fattori di qualità delle biblioteche",
+    "Gli elenchi del posseduto bibliografico sia cartaceo sia elettronico reso disponibile dalle biblioteche",
+    "Gli elenchi del posseduto bibliografico cartaceo reso disponibile dalle biblioteche"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "VR-2-1",
+   "f": "VR",
+   "n": 1,
+   "sez": "Prova 2",
+   "t": "Web of Science è",
+   "o": [
+    "Una banca dati citazionale con strumenti per la valutazione della ricerca scientifica",
+    "L'archivio istituzionale Open Access che raccoglie, conserva e rende visibile la produzione scientifica dell'Università",
+    "Una banca dati con contenuti multimediali specifici per le scienze"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "VR-2-2",
+   "f": "VR",
+   "n": 2,
+   "sez": "Prova 2",
+   "t": "Secondo la Carta dei Servizi, il Servizio di prestiti erogato dal Sistema Bibliotecario dell’Università di Verona è rivolto a",
+   "o": [
+    "Tutta la comunità accademica e utenza esterna",
+    "Tutta la comunità accademica",
+    "Corpo accedemico, comunità studentesca, ricercatori e ricercatrici"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "VR-2-3",
+   "f": "VR",
+   "n": 3,
+   "sez": "Prova 2",
+   "t": "Secondo l’ISBD, nell'Area del titolo e della formulazione di responsabilità, la prima formulazione di responsabilità che segue un titolo è preceduta da",
+   "o": [
+    "Spazio barra diagonale spazio",
+    "Spazio due punti spazio",
+    "Spazio punto spazio"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "VR-2-4",
+   "f": "VR",
+   "n": 4,
+   "sez": "Prova 2",
+   "t": "Zenodo è",
+   "o": [
+    "Un archivio open access che consente anche l'auto archiviazione delle pubblicazioni e dei dati da parte di ricercatrici e ricercatori",
+    "Un software open access per archiviare, gestire e citare i riferimenti bibliografici",
+    "Un software gestionale per le attività di prestito del materiale bibliografico all’interno delle biblioteche accademiche"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "VR-2-5",
+   "f": "VR",
+   "n": 5,
+   "sez": "Prova 2",
+   "t": "An article which has been peer reviewed but before being type-set by the publisher is a",
+   "o": [
+    "Post-print",
+    "Version of record",
+    "Pre-print"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "VR-2-6",
+   "f": "VR",
+   "n": 6,
+   "sez": "Prova 2",
+   "t": "La fotocopiatura per intero di un’opera sotto copyright pubblicata di recente è possibile solo",
+   "o": [
+    "Nella misura del 15% dell’opera",
+    "Previa autorizzazione",
+    "Se per motivi di studio personale"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "dap"
+  },
+  {
+   "id": "VR-2-7",
+   "f": "VR",
+   "n": 7,
+   "sez": "Prova 2",
+   "t": "Library Management Systems sono",
+   "o": [
+    "Software, spesso costituiti da pacchetti di moduli diversi, corrispondenti alle diverse funzioni di gestione dei servizi di una biblioteca",
+    "Software che consentono di gestire le prenotazioni dell'utenza per l'accesso alle sale studio delle biblioteche",
+    "Software che consentono di gestire il servizio di reference e fotoriproduzione nelle biblioteche"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "VR-2-8",
+   "f": "VR",
+   "n": 8,
+   "sez": "Prova 2",
+   "t": "Tra le seguenti, la licenza CC meno restrittva é",
+   "o": [
+    "CC BY",
+    "CC BY NC",
+    "CC BY SA"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "dap"
+  },
+  {
+   "id": "VR-2-9",
+   "f": "VR",
+   "n": 9,
+   "sez": "Prova 2",
+   "t": "DOAJ stands for",
+   "o": [
+    "Directory of Open Access Journals",
+    "Digital Open Access Journals",
+    "Digital Open Abstract Journals"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "VR-2-10",
+   "f": "VR",
+   "n": 10,
+   "sez": "Prova 2",
+   "t": "La pubblicazione in Green Open Access è una",
+   "o": [
+    "Modalità di auto archiviazione da parte dell’autore di copia digitale di una pubblicazione in un archivio istituzionale ad accesso aperto",
+    "Modalità di pubblicazione su riviste o collane peer reviewed ad accesso aperto, sia in forma gratuita sia con il pagamento da parte dell’autore di un contributo economico",
+    "Modalità di pubblicazione da parte dell’autore di articoli in archivi digitali di editori scientifici accreditati"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "VR-2-11",
+   "f": "VR",
+   "n": 11,
+   "sez": "Prova 2",
+   "t": "Quale tra le seguenti affermazioni sulla prenotazione di un libro per il prestito presso l’Ateneo di Verona è corretta",
+   "o": [
+    "Sono prenotabili sia copie già in prestito sia copie disponibili a scaffale",
+    "Sono prenotabili solo le copie già in prestito",
+    "Sono prenotabili solo i libri prestabili per 20 giorni disponibili a scaffale"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "VR-2-12",
+   "f": "VR",
+   "n": 12,
+   "sez": "Prova 2",
+   "t": "Unimarc è",
+   "o": [
+    "Un formato standard per favorire la circolazione dei dati bibliografici, per condividerli, scambiarli o derivarli",
+    "Un insieme di regole per rendere universalmente e facilmente disponibili, in una forma accettabile in ambito internazionale, i dati bibliografici relativi a tutti i tipi di risorse pubblicati in ogni paese",
+    "Un archivio collettivo nazionale che contiene le descrizioni bibliografiche delle pubblicazioni periodiche possedute da biblioteche"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "VR-2-13",
+   "f": "VR",
+   "n": 13,
+   "sez": "Prova 2",
+   "t": "Qual è una caratteristica dell'Institutional Research Information System adottato nell'Ateneo di Verona?",
+   "o": [
+    "Funzionalità “Open Archive” che consente ai prodotti inseriti all’interno del sistema di essere ricercabili attraverso i più diffusi motori di ricerca",
+    "Recupero delle informazioni bibliografiche integrando sia le risorse cartacee sia quelle digitali in abbonamento presso l'Ateneo di Verona",
+    "Recupero delle informazioni bibliografiche integrate con il database delle risorse digitale e elettroniche"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "VR-2-14",
+   "f": "VR",
+   "n": 14,
+   "sez": "Prova 2",
+   "t": "What does FAIR data mean?",
+   "o": [
+    "Findable Accessible Interoperable Reusable",
+    "Findable Accessible Interlibrary Record",
+    "Findable Accessible Internet Resources"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "VR-2-15",
+   "f": "VR",
+   "n": 15,
+   "sez": "Prova 2",
+   "t": "Quando un articolo è stato oggetto di revisione paritaria?",
+   "o": [
+    "Quando è stato valutato criticamente da parte di specialisti aventi competenze analoghe a quelle di chi ha prodotto l'opera",
+    "Quando è stato valutato dal comitato redazionale della rivista che lo pubblica",
+    "Quando è stato valutato da parte dei co-autori"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "VR-2-16",
+   "f": "VR",
+   "n": 16,
+   "sez": "Prova 2",
+   "t": "Quale tra i seguenti rientra nei cinque Valori organizzativi del personale dirigente e tecnico amministrativo dell’Ateneo di Verona?",
+   "o": [
+    "Approccio proattivo e costruttivo",
+    "Consolidamento delle logiche di consuetudine",
+    "Consolidamento dei processi lavorativi di routine, anche se meno efficaci"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "VR-2-17",
+   "f": "VR",
+   "n": 17,
+   "sez": "Prova 2",
+   "t": "Secondo lo standard ISBD, l’Area della pubblicazione, produzione, distribuzione, etc. è",
+   "o": [
+    "La numero 4",
+    "La numero 2",
+    "La numero 5"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "VR-2-18",
+   "f": "VR",
+   "n": 18,
+   "sez": "Prova 2",
+   "t": "Come si chiama lo strumento in uso presso l'Ateneo di Verona per creare, gestire e utilizzare le bibliografie degli insegnamenti?",
+   "o": [
+    "Leganto",
+    "Affluences",
+    "Alma"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "VR-2-19",
+   "f": "VR",
+   "n": 19,
+   "sez": "Prova 2",
+   "t": "È possibile l'accesso da remoto alle risorse elettroniche sottoscritte dall'Università di Verona?",
+   "o": [
+    "Sì, tramite VPN",
+    "No, l'accesso è esclusivamente dalla rete dell'Università",
+    "Si, previa autenticazione in Universe"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "VR-2-20",
+   "f": "VR",
+   "n": 20,
+   "sez": "Prova 2",
+   "t": "Quale di queste non è una funzione tipica di Universe, il discovery tool dell'Ateneo?",
+   "o": [
+    "Gestire la catalogazione di ogni tipo di risorsa, sia cartacea sia digitale del Sistema bibliotecario",
+    "Consentire la possibilità di ottenere informazioni tramite un'unica maschera di ricerca",
+    "Consentire il recupero di informazioni bibliografiche sia sulle risorse cartacee sia su quelle elettroniche e digitali messe a disposizione dal Sistema bibliotecario"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "VR-3-1",
+   "f": "VR",
+   "n": 1,
+   "sez": "Prova 3",
+   "t": "DOAJ è",
+   "o": [
+    "Una banca dati di riviste scientifiche peer reviewed ad accesso aperto",
+    "Un sistema di metadati per la descrizone delle risorse digitali",
+    "Una piattaforma di e-book multidisciplinari ad accesso aperto"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "VR-3-2",
+   "f": "VR",
+   "n": 2,
+   "sez": "Prova 3",
+   "t": "Il GDPR disciplina",
+   "o": [
+    "La protezione dei dati personali",
+    "La protezione dei metadati archivistici",
+    "La protezione dei dati catalografici"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "dap"
+  },
+  {
+   "id": "VR-3-3",
+   "f": "VR",
+   "n": 3,
+   "sez": "Prova 3",
+   "t": "Secondo la Carta dei Servizi, i Servizi interbibliotecari dell’Università di Verona procurano all’utenza",
+   "o": [
+    "Documenti bibliografici in prestito o in riproduzione concessi da biblioteche ed enti culturali italiani e stranieri",
+    "Documenti bibliografici in prestito concessi da biblioteche ed enti culturali italiani",
+    "Documenti bibliografici solo in riproduzione concessi da biblioteche ed enti culturali italiani e stranieri"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "VR-3-4",
+   "f": "VR",
+   "n": 4,
+   "sez": "Prova 3",
+   "t": "Secondo l’ISBD, nell'area della serie e delle risorse monografiche multiparte, la prima formulazione di responsabilità è preceduta da",
+   "o": [
+    "Spazio barra diagonale spazio",
+    "Spazio due punti spazio",
+    "Spazio punto spazio"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "VR-3-5",
+   "f": "VR",
+   "n": 5,
+   "sez": "Prova 3",
+   "t": "An article that has not yet undergone peer review is a",
+   "o": [
+    "Pre-print",
+    "Post-print",
+    "Published version"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "VR-3-6",
+   "f": "VR",
+   "n": 6,
+   "sez": "Prova 3",
+   "t": "La bibliometria è",
+   "o": [
+    "Un insieme di metodi matematici e statistici per analizzare l’impatto e la distribuzione delle pubblicazioni all’interno della comunità scientifica",
+    "Un metodo qualitativo per la valutazione della ricerca bibliografica in ambito accademico",
+    "Un metodo quantitativo per valutare l'efficacia e l'efficienza dei servizi bibliotecari in ambito accademico"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "VR-3-7",
+   "f": "VR",
+   "n": 7,
+   "sez": "Prova 3",
+   "t": "Qual è una caratteristica dell'Institutional Research Information System adottato nell'Ateneo di Verona?",
+   "o": [
+    "Integrazione con il database di policy editoriali Sherpa/RoMEO per assistere i/le docenti durante l’upload dei fulltext e la scelta delle regole di accesso",
+    "Recupero delle informazioni bibliografiche integrando sia le risorse cartacee sia quelle digitali messe a disposizione dall'Ateneo di Verona",
+    "Recupero delle informazioni bibliografiche integrate con il database delle risorse digitale e elettroniche"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "VR-3-8",
+   "f": "VR",
+   "n": 8,
+   "sez": "Prova 3",
+   "t": "Che cosa s'intende per peer review?",
+   "o": [
+    "Procedura di valutazione e di selezione degli articoli o dei progetti di ricerca effettuata da specialisti del settore per verificarne l'idoneità alla pubblicazione o al finanziamento",
+    "Procedura di valutazione e selezione delle fonti bibliografiche ai fini della stesura di revisioni",
+    "Procedura di revisione della bibliografia di un contributo scientifico"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "VR-3-9",
+   "f": "VR",
+   "n": 9,
+   "sez": "Prova 3",
+   "t": "OPAC stands for",
+   "o": [
+    "Online Public Access Catalog",
+    "Online Public Archive Catalog",
+    "Open Public Access Catalog"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "VR-3-10",
+   "f": "VR",
+   "n": 10,
+   "sez": "Prova 3",
+   "t": "La pubblicazione in Gold Open Access è una",
+   "o": [
+    "Modalità di pubblicazione su riviste o collane peer reviewed ad accesso aperto, sia in forma gratuita sia con il pagamento di un contributo economico",
+    "Modalità di auto archiviazione da parte dell’autore di copia digitale di una pubblicazione in un archivio istituzionale ad accesso aperto",
+    "Modalità di pubblicazione da parte dell’autore di articoli in archivi digitali di editori scientifici accreditati"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "VR-3-11",
+   "f": "VR",
+   "n": 11,
+   "sez": "Prova 3",
+   "t": "Per Licenza aperta si intende",
+   "o": [
+    "Un particolare tipo di licenza che si applica a un’opera per garantirne la libertà di utilizzo, di studio, di modifica o di condivisione",
+    "Un particolare tipo di licenza che si applica a un’opera monografica per garantirne la libertà di utilizzo o di condivisione",
+    "Un particolare tipo di licenza che si applica a un’opera per garantirne la libertà di studio o di modifica"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "dap"
+  },
+  {
+   "id": "VR-3-12",
+   "f": "VR",
+   "n": 12,
+   "sez": "Prova 3",
+   "t": "Marc 21 è",
+   "o": [
+    "Un formato per la rappresentazione e lo scambio dell'informazione bibliografica, per il trattamento e la diffusione dei dati",
+    "Un software per la catalogiazione derivata delle risorse elettroniche e digital",
+    "Un insieme di regole catalografiche per la descrizione dei documenti bibliografici"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "VR-3-13",
+   "f": "VR",
+   "n": 13,
+   "sez": "Prova 3",
+   "t": "La fotocopiatura per intero di un libro sotto copyright pubblicato recentemente è possibile solo",
+   "o": [
+    "Nella misura del 15% dell’opera",
+    "Se per motivi di studio personale",
+    "Previa autorizzazione"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "dap"
+  },
+  {
+   "id": "VR-3-14",
+   "f": "VR",
+   "n": 14,
+   "sez": "Prova 3",
+   "t": "What is a DOI?",
+   "o": [
+    "An international standard that allows, with an alphanumeric code, the durable and unique identification of a digital object",
+    "An international numeric code that uniquely identifies a serial or monographic publication",
+    "An international numeric code that uniquely identifies a serial publication"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "VR-3-15",
+   "f": "VR",
+   "n": 15,
+   "sez": "Prova 3",
+   "t": "Chicago style, APA, MLA sono",
+   "o": [
+    "Stili di citazione bibliografica",
+    "Stili di descrizione catalografica",
+    "Standard di traslitterazione in caratteri latini"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "VR-3-16",
+   "f": "VR",
+   "n": 16,
+   "sez": "Prova 3",
+   "t": "Per quale ragione la Cura del servizio rientra nei Valori organizzativi del personale dirigente e tecnico amministrativo dell’Università di Verona?",
+   "o": [
+    "Perché la soddisfazione dell’utenza rientra nella missione dell’Ateneo",
+    "Perché è previsto da una norma di legge",
+    "Perché rientra nei processi lavorativi di routine"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "VR-3-17",
+   "f": "VR",
+   "n": 17,
+   "sez": "Prova 3",
+   "t": "Il blocco 2 di UNIMARC è dedicato a",
+   "o": [
+    "Descrizione, secondo quanto previsto dallo standard ISBD",
+    "Responsabilità intellettuale",
+    "Analisi semantica"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "VR-3-18",
+   "f": "VR",
+   "n": 18,
+   "sez": "Prova 3",
+   "t": "Nelle biblioteche dell’Ateneo di Verona la consultazione delle riviste cartacee è consentita a",
+   "o": [
+    "Utenza istituzionale e esterna",
+    "Utenza istituzionale",
+    "Corpo accademico e comunità studentesca"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "VR-3-19",
+   "f": "VR",
+   "n": 19,
+   "sez": "Prova 3",
+   "t": "Una rivista la cui periodicità dichiarata è \"quarterly\" esce",
+   "o": [
+    "Ogni tre mesi",
+    "Quattro volte in un mese",
+    "Ogni quattro mesi"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "VR-3-20",
+   "f": "VR",
+   "n": 20,
+   "sez": "Prova 3",
+   "t": "Universe, il dicovery tool in uso presso l’Ateneo di Verona contiene",
+   "o": [
+    "Documenti cartacei, risorse elettroniche e digitali in abbonamento all'Università di Verona o gratuite e i risultati di IRIS, il Catalogo dei prodotti della ricerca dell'Università di Verona",
+    "Documenti cartacei, risorse elettroniche e digitali in abbonamento all'Università di Verona",
+    "Risorse elettroniche e digitali e i risultati di IRIS, il Catalogo dei prodotti della ricerca dell'Università di Verona"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  }
+ ],
+ "aperte": [
+  {
+   "id": "VR-B1",
+   "f": "VR",
+   "n": 1,
+   "sez": "Prova 1, parte B",
+   "t": "Il/la candidato/a illustri, anche con casi pratici, il ruolo delle biblioteche accademiche per sviluppare percorsi di information literacy su risorse elettroniche e servizi correlati destinati alle diverse tipologie di utenza.",
+   "m": "bib"
+  },
+  {
+   "id": "VR-B2",
+   "f": "VR",
+   "n": 1,
+   "sez": "Prova 2, parte B",
+   "t": "Il/la candidato/a illustri, anche con casi pratici, il servizio di reference sulle risorse bibliografiche elettroniche a supporto delle attività didattiche e di ricerca in ambito accademico.",
+   "m": "bib"
+  },
+  {
+   "id": "VR-B3",
+   "f": "VR",
+   "n": 1,
+   "sez": "Prova 3, parte B",
+   "t": "Il/la candidato/a illustri, anche con casi pratici, il supporto delle biblioteche accademiche a favore della Comunità scientifica per le pubblicazioni in Open access.",
+   "m": "bib"
+  }
+ ]
+}

@@ -1,0 +1,655 @@
+{
+ "fonte": {
+  "id": "BSU",
+  "sigla": "UNIBS-2026",
+  "breve": "Univ. Brescia 2026",
+  "ente": "Università di Brescia",
+  "concorso": "Area dei Collaboratori, settore biblioteche, 1 posto",
+  "prova": "Prova preselettiva",
+  "anno": "2026",
+  "chiave": "ufficiale: risposte esatte evidenziate in giallo nel documento",
+  "url": "https://www.unibs.it/sites/default/files/2026-09/Prova%20Preselettiva%20ESATTE.pdf"
+ },
+ "domande": [
+  {
+   "id": "BSU-1",
+   "f": "BSU",
+   "n": 1,
+   "sez": null,
+   "t": "Che cos'è il Manifesto IFLA UNESCO delle biblioteche pubbliche?",
+   "o": [
+    "È una raccomandazione adottata dal Consiglio dell'Unione Europea",
+    "È la Carta dei Servizi delle biblioteche IFLA",
+    "È il documento di indirizzo, rivolto alle istituzioni nazionali, sulle missioni delle biblioteche pubbliche e di invito al loro sviluppo",
+    "È il poster infografico guida sull'identificazione delle fake news"
+   ],
+   "r": 2,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "BSU-2",
+   "f": "BSU",
+   "n": 2,
+   "sez": null,
+   "t": "Quali organi governano il Sistema Bibliotecario dell'Università di Brescia?",
+   "o": [
+    "Il Consiglio Scientifico e il Presidente SBA",
+    "Il Consiglio di Amministrazione e il Presidente SBA",
+    "Il Responsabile SBA assieme alla Segreteria Amministrativa",
+    "Il Coordinamento Tecnico e il Consiglio Scientifico"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "BSU-3",
+   "f": "BSU",
+   "n": 3,
+   "sez": null,
+   "t": "Che cos'è un prestito interbibliotecario?",
+   "o": [
+    "Il prestito di un documento della propria collezione che una biblioteca registra e invia direttamente ad un utente di un'altra biblioteca",
+    "Il dono di una copia in esubero di un documento della propria collezione che una biblioteca invia ad un'altra biblioteca",
+    "Il prestito di un documento della propria collezione che una biblioteca registra e invia ad un'altra biblioteca",
+    "La fornitura della copia di un articolo scientifico della propria collezione che una biblioteca registra e invia direttamente ad un utente di un'altra biblioteca"
+   ],
+   "r": 2,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "BSU-4",
+   "f": "BSU",
+   "n": 4,
+   "sez": null,
+   "t": "Perché il formato EPUB è ideale per la lettura di ebook su un dispositivo eReader dedicato?",
+   "o": [
+    "È un adattamento del formato pdf pensato appositamente per gli ebook",
+    "È un formato adattivo che mantiene l'impaginazione in base alle dimensioni dello schermo e le impostazioni del lettore su, ad es., la grandezza del carattere",
+    "È un formato proprietario ed obbligatorio che i produttori di dispositivi eReader devono adottare",
+    "È un formato fisso che mantiene l'impaginazione in base alle dimensioni dello schermo e le impostazioni del lettore su, ad es., la grandezza del carattere"
+   ],
+   "r": 1,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "BSU-5",
+   "f": "BSU",
+   "n": 5,
+   "sez": null,
+   "t": "Un utente esterno può accedere ai servizi delle biblioteche dell'Università di Brescia?",
+   "o": [
+    "Sì, limitatamente alle modalità indicate dal Regolamento",
+    "Sì, senza alcuna restrizione",
+    "No, tranne per i figli dei docenti",
+    "No, in nessun caso"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "BSU-6",
+   "f": "BSU",
+   "n": 6,
+   "sez": null,
+   "t": "Cos'è la Carta dei Servizi del Sistema Bibliotecario?",
+   "o": [
+    "È il nuovo nome dato al Regolamento delle biblioteche",
+    "Il documento in cui vengono dichiarati servizi, prestazioni e modalità di controllo e reclamo, assieme all'impegno preso verso gli utenti, finalizzato a garantire loro il diritto al miglior servizio ottenibile",
+    "Il documento che determina il regolamento del funzionamento dello SBA",
+    "Il regolamento di tutti i servizi agli studenti dell'Università di Brescia"
+   ],
+   "r": 1,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "BSU-7",
+   "f": "BSU",
+   "n": 7,
+   "sez": null,
+   "t": "Cosa significa collocazione a scaffale aperto?",
+   "o": [
+    "Nessuna biblioteca utilizza questo sistema, tipico delle librerie",
+    "Collocazione di materiale posseduto dalla biblioteca fisicamente accessibile solo ai bibliotecari",
+    "Collocazione di materiale posseduto dalla biblioteca in deposito su scaffali senza sportelli",
+    "Collocazione di materiale posseduto dalla biblioteca fisicamente accessibile direttamente agli utenti"
+   ],
+   "r": 3,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "BSU-8",
+   "f": "BSU",
+   "n": 8,
+   "sez": null,
+   "t": "Cos'è una banca dati bibliografica online?",
+   "o": [
+    "Un database di record bibliografici interrogabile tramite un'interfaccia di ricerca utilizzando una postazione informatica",
+    "Un agente di intelligenza artificiale in grado di produrre una bibliografia tematica",
+    "Il catalogo dei libri della biblioteca su Internet",
+    "Il catalogo in rete delle bibliografie dei testi consigliati dai docenti per i loro corsi di laurea"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "BSU-9",
+   "f": "BSU",
+   "n": 9,
+   "sez": null,
+   "t": "Di che si occupa AIB?",
+   "o": [
+    "Rappresenta le biblioteche e la professione di bibliotecario in Italia",
+    "Rappresenta le biblioteche nei servizi interbibliotecari",
+    "Si occupa di formazione professionale di bibliotecari nella sua veste di azienda privata",
+    "Si occupa di organizzare i concorsi per accedere alla professione"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "BSU-10",
+   "f": "BSU",
+   "n": 10,
+   "sez": null,
+   "t": "In che ambito viene principalmente utilizzata la definizione Open Access?",
+   "o": [
+    "Nell'ambito delle licenze software",
+    "Nell'ambito delle banche dati bibliografiche",
+    "Nell'ambito degli accessi alle biblioteche",
+    "Nell'ambito della pubblicazione scientifica"
+   ],
+   "r": 3,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "BSU-11",
+   "f": "BSU",
+   "n": 11,
+   "sez": null,
+   "t": "Che cos'è un Discovery Tool?",
+   "o": [
+    "Una piattaforma centralizzata di scoperta delle risorse messe a disposizione dalle biblioteche; si compone di un OPAC e di un catalogo per titoli delle risorse elettroniche",
+    "Un software per la generazione automatizzata di bibliografie",
+    "Una banca dati bibliografica online",
+    "Una piattaforma centralizzata di scoperta delle risorse messe a disposizione dalle biblioteche; si compone di un'interfaccia di ricerca che interroga una knowledge base di metadati che provengono da fonti anche diverse, e da un link resolver"
+   ],
+   "r": 3,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "BSU-12",
+   "f": "BSU",
+   "n": 12,
+   "sez": null,
+   "t": "Che cos'è un Link Resolver?",
+   "o": [
+    "Un software in grado di recepire metadati bibliografici in formato standard, verificare se la risorsa richiesta è posseduta dalla biblioteca e, se disponibile, indirizzarvi direttamente l'utente",
+    "Un software in grado di recepire parole chiave e operatori booleani di una ricerca in formato standard e interrogare automaticamente un OPAC",
+    "Un software per la generazione automatizzata di bibliografie",
+    "Un software in grado di verificare eventuali link morti di un sito web"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "BSU-13",
+   "f": "BSU",
+   "n": 13,
+   "sez": null,
+   "t": "Perché le lettere PA dell'acronimo OPAC sono importanti?",
+   "o": [
+    "Perché dichiarano la natura dei contenuti del catalogo",
+    "Perché dichiarano la natura di accesso pubblico, libero ed indiscriminato al catalogo",
+    "Perché dichiarano che i documenti nel catalogo possono essere presi in prestito",
+    "Perché dichiarano la natura di strumento della pubblica amministrazione"
+   ],
+   "r": 1,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "BSU-14",
+   "f": "BSU",
+   "n": 14,
+   "sez": null,
+   "t": "La Classificazione Decimale Dewey",
+   "o": [
+    "È un sistema di indicizzazione per soggetto",
+    "È utilizzata esclusivamente nelle biblioteche statunitensi",
+    "È composta di 999 classi principali",
+    "È composta di 10 classi principali"
+   ],
+   "r": 3,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "BSU-15",
+   "f": "BSU",
+   "n": 15,
+   "sez": null,
+   "t": "Il Presidente del Sistema Bibliotecario dell'Università di Brescia",
+   "o": [
+    "È il Direttore Generale",
+    "È il Rettore",
+    "È il delegato del Rettore per le biblioteche",
+    "È un bibliotecario"
+   ],
+   "r": 2,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "BSU-16",
+   "f": "BSU",
+   "n": 16,
+   "sez": null,
+   "t": "La fornitura documenti, detta anche Document Delivery",
+   "o": [
+    "È un servizio di reperimento di documentazione amministrativa a supporto della carriera universitaria",
+    "È un servizio di stampa e copia di articoli scientifici o parti di libro del patrimonio della biblioteca",
+    "È un servizio di reperimento di articoli scientifici nel patrimonio della biblioteca riservato alla compilazione della tesi di laurea",
+    "È un servizio di reperimento di articoli scientifici o parti di libro non presenti nel patrimonio della biblioteca richiedente"
+   ],
+   "r": 3,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "BSU-17",
+   "f": "BSU",
+   "n": 17,
+   "sez": null,
+   "t": "Cosa identifica un numero ISBN?",
+   "o": [
+    "Uno specifico periodico in tutte le sue edizioni",
+    "Uno specifico periodico in una sua specifica edizione",
+    "Uno specifico libro in tutte le sue edizioni",
+    "Uno specifico libro in una sua specifica edizione o veste editoriale"
+   ],
+   "r": 3,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "BSU-18",
+   "f": "BSU",
+   "n": 18,
+   "sez": null,
+   "t": "Cos'è un DOI?",
+   "o": [
+    "Un identificativo univoco di un oggetto digitale",
+    "Un sistema di indicizzazione di oggetti digitali",
+    "Un identificativo univoco di un editore scientifico",
+    "Un link a un articolo scientifico in formato digitale"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "BSU-19",
+   "f": "BSU",
+   "n": 19,
+   "sez": null,
+   "t": "Che cos'è la bibliografia di un articolo scientifico?",
+   "o": [
+    "Un elenco delle diverse versioni uscite di quell'articolo",
+    "Un elenco delle fonti che citano l'articolo in questione, sempre in ordine cronologico ascendente",
+    "Un elenco dei libri pubblicati dagli autori dell'articolo, sempre in ordine alfabetico ascendente",
+    "Un elenco di fonti a supporto dei concetti espressi ordinato in base ai criteri dello stile citazionale adottato"
+   ],
+   "r": 3,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "BSU-20",
+   "f": "BSU",
+   "n": 20,
+   "sez": null,
+   "t": "Quale di questi aspetti caratterizza un servizio di Reference Digitale?",
+   "o": [
+    "La disponibilità di un calendario automatizzato per prendere un appuntamento",
+    "La possibilità di smistare le richieste ricevute al bibliotecario dello staff più competente sull'argomento",
+    "È un servizio dedicato esclusivamente alla consulenza sulle risorse elettroniche",
+    "Un agente di intelligenza artificiale in grado di produrre una bibliografia tematica"
+   ],
+   "r": 1,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "BSU-21",
+   "f": "BSU",
+   "n": 21,
+   "sez": null,
+   "t": "SBN è coordinato",
+   "o": [
+    "da ICCU",
+    "da AIB",
+    "dallo SBA",
+    "da IFLA"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "BSU-22",
+   "f": "BSU",
+   "n": 22,
+   "sez": null,
+   "t": "Qual è lo scopo di ACNP?",
+   "o": [
+    "Offrire un catalogo centralizzato e nazionale delle monografie",
+    "Offrire un catalogo decentralizzato e locale delle monografie",
+    "Offrire un catalogo decentralizzato e locale dei periodici",
+    "Offrire un catalogo centralizzato e nazionale dei periodici"
+   ],
+   "r": 3,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "BSU-23",
+   "f": "BSU",
+   "n": 23,
+   "sez": null,
+   "t": "Il Sistema Bibliotecario dell'Università di Brescia è un servizio a pieno supporto della Terza Missione. Cosa si intende con Terza Missione?",
+   "o": [
+    "Attività di Didattica e Ricerca",
+    "Attività di Open Access e Pubblicazione Scientifica",
+    "Attività del Terzo Settore",
+    "Attività di Impegno sociale per il territorio"
+   ],
+   "r": 3,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "BSU-24",
+   "f": "BSU",
+   "n": 24,
+   "sez": null,
+   "t": "Cos'è la catalogazione partecipata?",
+   "o": [
+    "Modalità di lavoro in un catalogo collettivo basata su riunioni periodiche di coordinamento e allineamento dello staff",
+    "Modalità di lavoro in un catalogo collettivo a cui enti esterni possono chiedere di partecipare per portare ulteriori competenze",
+    "Modalità di lavoro in un catalogo collettivo basata su sessioni periodiche di lavoro condiviso",
+    "Modalità di lavoro in un catalogo collettivo basata sul principio di condivisione, controllo e intervento di tutti i catalogatori che partecipano"
+   ],
+   "r": 3,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "BSU-25",
+   "f": "BSU",
+   "n": 25,
+   "sez": null,
+   "t": "Come identifico in maniera univoca, in fase di catalogazione, una copia di un documento?",
+   "o": [
+    "Assegnando il numero di inventario",
+    "Con l'identificativo progressivo BID",
+    "Riutilizzando l'ISBN fornito dall'editore",
+    "Assegnando il numero di collocazione a scaffale"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "BSU-26",
+   "f": "BSU",
+   "n": 26,
+   "sez": null,
+   "t": "Quale tra queste risorse è tipicamente presente in una piattaforma digitale di contenuti sottoscritta da una biblioteca accademica?",
+   "o": [
+    "Registrazione di una lezione",
+    "Articolo scientifico",
+    "Scansione dei testi consigliati per un corso",
+    "Appunti forniti dal docente a lezione"
+   ],
+   "r": 1,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "BSU-27",
+   "f": "BSU",
+   "n": 27,
+   "sez": null,
+   "t": "È possibile prestare una risorsa digitale allo stesso modo di un libro?",
+   "o": [
+    "No, non esiste nessun editore disposto a fornire contenuti in solo prestito",
+    "Sì, ad es. tramite un sistema di protezione digitale che mette una scadenza all'accesso al file",
+    "Sì, ma esclusivamente a contenuti in formato PDF",
+    "No, le risorse digitali sono per loro natura libere"
+   ],
+   "r": 1,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "BSU-28",
+   "f": "BSU",
+   "n": 28,
+   "sez": null,
+   "t": "Quale tra questi viene considerato \"servizio al pubblico\" in una biblioteca accademica?",
+   "o": [
+    "Consulenza bibliografica",
+    "Copertinatura libri",
+    "Acquisizione risorse",
+    "Catalogazione semantica"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "BSU-29",
+   "f": "BSU",
+   "n": 29,
+   "sez": null,
+   "t": "Il Sistema Bibliotecario dell'Università di Brescia opera secondo il Sistema di Gestione per la Qualità (SGQ) dell'Ateneo, e per certi processi",
+   "o": [
+    "è certificato ISO 11300",
+    "è certificato ISO 9001",
+    "è certificato ISO 16349",
+    "è certificato ISO 11620"
+   ],
+   "r": 1,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "BSU-30",
+   "f": "BSU",
+   "n": 30,
+   "sez": null,
+   "t": "Nell'ambito del servizio di prestito di una biblioteca, cosa si intende per richiesta di prestito?",
+   "o": [
+    "Una modalità per farsi riservare un libro, disponibile al momento della richiesta, e poterlo ritirare all'interno di una finestra temporale prefissata",
+    "Una modalità per prenotare un libro, non disponibile al momento della richiesta, e poterlo ritirare all'interno di una finestra temporale prefissata",
+    "Una modalità per chiedere alla biblioteca se possiede un determinato libro e se sia disponibile per il prestito",
+    "Una modalità per prenotare un libro, non disponibile al momento della richiesta, e forzare la scadenza del prestito della persona che lo ha al momento in prestito"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "BSU-31",
+   "f": "BSU",
+   "n": 31,
+   "sez": null,
+   "t": "A cosa servono le licenze Creative Commons?",
+   "o": [
+    "A proteggere materiale altrimenti di Pubblico Dominio",
+    "A liberare diritti di utilizzo su materiale protetto dal Copyright nei soli Stati Uniti d'America",
+    "A definire ulteriori limiti sui diritti di utilizzo di una pubblicazione, oltre a quelli previsti da Diritto d'autore o Copyright",
+    "A liberare diritti di utilizzo su materiale protetto secondo il Diritto d'autore o il Copyright"
+   ],
+   "r": 3,
+   "k": "u",
+   "m": "dap"
+  },
+  {
+   "id": "BSU-32",
+   "f": "BSU",
+   "n": 32,
+   "sez": null,
+   "t": "Quale protocollo standard informatico permette l'import di dati da un OPAC a un Discovery Tool?",
+   "o": [
+    "UNIMARC",
+    "OAI-PMH",
+    "OpenURL",
+    "Dublin Core"
+   ],
+   "r": 1,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "BSU-33",
+   "f": "BSU",
+   "n": 33,
+   "sez": null,
+   "t": "Quale tra questi non è tra gli scopi di un numero di inventario associato ad un libro?",
+   "o": [
+    "Gestione della movimentazione",
+    "Registrazione del prestito",
+    "Associazione alla fattura di acquisto",
+    "Identificare l'edizione"
+   ],
+   "r": 3,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "BSU-34",
+   "f": "BSU",
+   "n": 34,
+   "sez": null,
+   "t": "Nell'ambito del servizio di prestito di una biblioteca, cosa si intende per proroga?",
+   "o": [
+    "L'estensione dei diritti di accesso alle risorse elettroniche della biblioteca",
+    "L'estensione della data di scadenza del prestito, per una durata stabilita dal regolamento",
+    "L'estensione della data di tolleranza ritardo su un prestito scaduto, per una durata stabilita dal regolamento",
+    "L'estensione dei diritti di iscrizione alla biblioteca"
+   ],
+   "r": 1,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "BSU-35",
+   "f": "BSU",
+   "n": 35,
+   "sez": null,
+   "t": "Nell'ambito del servizio di prestito di una biblioteca, cosa si intende per sollecito?",
+   "o": [
+    "Una comunicazione inviata ad un editore in ritardo nel fornire l'accesso ad una risorsa elettronica",
+    "Una comunicazione inviata ad un fornitore in ritardo sulla consegna di libri",
+    "Una comunicazione inviata ad un utente che invita a restituire un documento scaduto",
+    "Una comunicazione inviata dal Responsabile ad uno dei bibliotecari del suo staff in ritardo per il cambio turno"
+   ],
+   "r": 2,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "BSU-36",
+   "f": "BSU",
+   "n": 36,
+   "sez": null,
+   "t": "Cosa si intende per catalogazione semantica?",
+   "o": [
+    "Soggettazione",
+    "Classificazione",
+    "Creazione di un abstract",
+    "Soggettazione e classificazione"
+   ],
+   "r": 3,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "BSU-37",
+   "f": "BSU",
+   "n": 37,
+   "sez": null,
+   "t": "Cosa sono le REICAT?",
+   "o": [
+    "Le regole italiane di soggettazione secondo il Nuovo Soggettario",
+    "Le regole italiane di catalogazione",
+    "Le regole italiane di applicazione della Classificazione Decimale Dewey",
+    "Le regole italiane di assegnazione dei numeri di inventario"
+   ],
+   "r": 1,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "BSU-38",
+   "f": "BSU",
+   "n": 38,
+   "sez": null,
+   "t": "OPAC SBN è",
+   "o": [
+    "Il gestionale utilizzato da tutte le biblioteche afferenti al Servizio Bibliotecario Nazionale",
+    "Il catalogo delle biblioteche che aderiscono al Servizio Bibliotecario Nazionale",
+    "L'ente che gestisce il Servizio Bibliotecario Nazionale",
+    "L'Istituto Centrale che gestisce il Servizio Bibliotecario Nazionale"
+   ],
+   "r": 1,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "BSU-39",
+   "f": "BSU",
+   "n": 39,
+   "sez": null,
+   "t": "A cosa serve la ricerca avanzata nel catalogo delle biblioteche?",
+   "o": [
+    "È una funzione apposita per cercare gli ebook",
+    "È una funzione apposita per cercare i testi d'esame indicati dai docenti",
+    "A impostare una ricerca utilizzando diversi campi di interrogazione",
+    "A reperire esclusivamente testi di livello specialistico avanzato"
+   ],
+   "r": 2,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "BSU-40",
+   "f": "BSU",
+   "n": 40,
+   "sez": null,
+   "t": "Nel Sistema Bibliotecario dell'Università di Brescia, le regole per il prestito sono uguali per tutti gli utenti?",
+   "o": [
+    "Sì",
+    "No, solo gli utenti esterni hanno maggiori restrizioni",
+    "No",
+    "Sì, ma solo per tutti gli utenti interni"
+   ],
+   "r": 2,
+   "k": "u",
+   "m": "bib"
+  }
+ ]
+}

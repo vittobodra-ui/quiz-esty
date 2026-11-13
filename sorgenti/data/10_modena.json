@@ -1,0 +1,466 @@
+{
+ "fonte": {
+  "id": "MO",
+  "sigla": "MODENA-PRE",
+  "breve": "Comune di Modena",
+  "ente": "Comune di Modena",
+  "concorso": "Istruttore direttivo culturale, posizione Istruttore direttivo bibliotecario, 2 posti",
+  "prova": "Prova preselettiva",
+  "anno": "",
+  "chiave": "ufficiale: nel documento la colonna «risposta 1 (esatta)» indica la giusta",
+  "url": "https://comune.modena.it/amministrazione/documenti-e-dati/bandi-e-avvisi-pubblici/bandi-di-concorso/bandi-e-avvisi-di-selezione/istruttore-direttivo-culturale-bibliotecario/prova-preselettiva-e-criteri-di-valutazione/@@download/file_principale"
+ },
+ "domande": [
+  {
+   "id": "MO-1",
+   "f": "MO",
+   "n": 1,
+   "sez": null,
+   "t": "Soggetto: forma accettata per Vittorio Emanuele II di Savoia:",
+   "o": [
+    "Vittorio Emanuele <re d’Italia ; 2.>",
+    "Vittorio Emanuele II <re d’Italia>",
+    "Vittorio Emanuele II : di Savoia"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "MO-2",
+   "f": "MO",
+   "n": 2,
+   "sez": null,
+   "t": "Intestazione autore: forma accettata per Vittorio Emanuele II di Savoia:",
+   "o": [
+    "Vittorio Emanuele II <re d’Italia>",
+    "Vittorio Emanuele II : di Savoia",
+    "Vittorio Emanuele 2. : di Savoia"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "MO-3",
+   "f": "MO",
+   "n": 3,
+   "sez": null,
+   "t": "La xilografia è:",
+   "o": [
+    "una tecnica di stampa con matrici lignee incise a rilievo",
+    "una tecnica di stampa con matrici in rame incise a sbalzo",
+    "una tecnica di stampa con matrici in metalli vari (rame, zinco, ecc.) incise in incavo"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "MO-4",
+   "f": "MO",
+   "n": 4,
+   "sez": null,
+   "t": "Nell’ambito di una rete di biblioteche, come si definisce il metodo per cui ogni biblioteca contribuisce alla costruzione del catalogo unico, le cui descrizioni bibliografiche sono create dalla prima biblioteca che acquisisce quel documento?",
+   "o": [
+    "catalogazione partecipata",
+    "catalogazione centralizzata",
+    "catalogazione cooperativa"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "MO-5",
+   "f": "MO",
+   "n": 5,
+   "sez": null,
+   "t": "Cos’è un inbook?",
+   "o": [
+    "un libro illustrato con testo scritto integralmente in simboli",
+    "un libro illustrato per promuovere l’integrazione interculturale",
+    "un ebook in inglese"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "MO-6",
+   "f": "MO",
+   "n": 6,
+   "sez": null,
+   "t": "In biblioteconomia con tête- bêche si intende:",
+   "o": [
+    "una forma di legatura con due testi in posizione inversa l’uno rispetto all’altro",
+    "un testo stampato con impaginazione a due o più colonne",
+    "le lettere e/o simboli e/o numeri, di solito inseriti a piè di pagina sul primo recto e su alcuni recto successivi delle carte di ciascun fascicolo di una risorsa monografica antica, che si utilizzavano per assicurare che questi venissero stampati, piegati e legati correttamente"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "MO-7",
+   "f": "MO",
+   "n": 7,
+   "sez": null,
+   "t": "ISRC è un acronimo per International Standard Recording Code, il codice standard internazionale per l'identificazione univoca delle:",
+   "o": [
+    "registrazioni sonore e videoregistrazioni musicali",
+    "registrazioni sonore",
+    "videoregistrazioni musicali"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "MO-8",
+   "f": "MO",
+   "n": 8,
+   "sez": null,
+   "t": "SMUSI è un acronimo che:",
+   "o": [
+    "riepiloga i 5 parametri utilizzati per lo scarto librario",
+    "riassume i 5 indicatori del metodo Conspectus per valutare la consistenza delle raccolte",
+    "nel sistema di classificazione a faccette indica l’ordine di citazione delle faccette nella formazione di una notazione che deve esprimere un dato soggetto"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "MO-9",
+   "f": "MO",
+   "n": 9,
+   "sez": null,
+   "t": "Nell’ambito della Classificazione Decimale Dewey, in quale divisione rientra un saggio su Michelangelo pittore?",
+   "o": [
+    "750",
+    "720",
+    "730"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "MO-10",
+   "f": "MO",
+   "n": 10,
+   "sez": null,
+   "t": "Quale, tra le seguenti classificazioni Dewey, ha la maggiore copertura semantica?",
+   "o": [
+    "945.5",
+    "945.55",
+    "945.551"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "MO-11",
+   "f": "MO",
+   "n": 11,
+   "sez": null,
+   "t": "In ambito catalografico, con il termine “thesaurus” si indica:",
+   "o": [
+    "un vocabolario di termini controllati (descrittori)",
+    "un repertorio bibliografico universale",
+    "un dizionario enciclopedico"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "MO-12",
+   "f": "MO",
+   "n": 12,
+   "sez": null,
+   "t": "Con utente attivo si intende l’utente che in un determinato arco temporale:",
+   "o": [
+    "ha registrato almeno un prestito",
+    "si è iscritto alla biblioteca",
+    "ha prestato attività di volontariato in biblioteca"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "MO-13",
+   "f": "MO",
+   "n": 13,
+   "sez": null,
+   "t": "L’edizione consolidata dello standard ISBD prescrive una punteggiatura specifica per ciascuna area descrittiva. Quale delle seguenti descrizioni relative all’Area 1 è corretta?",
+   "o": [
+    "Titolo proprio: Complemento del titolo / Prima formulazione di responsabilità; Seconda formulazione di responsabilità",
+    "Titolo proprio = Complemento del titolo. Prima formulazione di responsabilità; Seconda formulazione di responsabilità",
+    "Titolo proprio: Complemento del titolo / Prima formulazione di responsabilità / Seconda formulazione di responsabilità"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "MO-14",
+   "f": "MO",
+   "n": 14,
+   "sez": null,
+   "t": "Cos'è il PID?",
+   "o": [
+    "un acronimo per Prestito Interbibliotecario Digitale, il servizio che permette la circolazione e lo scambio di ebook fra tutte le biblioteche aderenti a MediaLibraryOnLine",
+    "un acronimo per Proporzionale-Integrale-Derivativo, il sistema in retroazione negativa impiegato nei sistemi di controllo automatico in SBN",
+    "un acronimo per Punti Impresa Digitale, una iniziativa delle Camere di Commercio e di Unioncamere a supporto delle imprese che intendono accreditarsi su Consip"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "MO-15",
+   "f": "MO",
+   "n": 15,
+   "sez": null,
+   "t": "In base all’edizione consolidata dello standard ISBD le fonti d’informazione prescritte sono le fonti da cui si desumono le informazioni per ciascun elemento o per ciascuna area della descrizione bibliografica. Quale delle seguenti affermazioni è corretta?",
+   "o": [
+    "le informazioni desunte al di fuori delle fonti prescritte per ciascuna area si racchiudono entro parentesi quadre",
+    "le informazioni desunte al di fuori delle fonti prescritte per ciascuna area si racchiudono entro parentesi tonde",
+    "le informazioni desunte al di fuori delle fonti prescritte per ciascuna area si racchiudono entro una doppia parentesi tonda che non viene chiusa"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "MO-16",
+   "f": "MO",
+   "n": 16,
+   "sez": null,
+   "t": "In ambito catalografico, per convenzione, con Libro Antico si intendono le opere pubblicate fino al:",
+   "o": [
+    "1830",
+    "1500",
+    "1650"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "MO-17",
+   "f": "MO",
+   "n": 17,
+   "sez": null,
+   "t": "Cos'è un inventario topografico?",
+   "o": [
+    "l'inventario generale nel quale sono elencati tutti documenti posseduti dalla biblioteca in ordine di collocazione",
+    "l'inventario generale nel quale sono elencati tutti documenti posseduti dalla biblioteca in ordine di accesso",
+    "l'inventario generale dei beni mobili della biblioteca"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "MO-18",
+   "f": "MO",
+   "n": 18,
+   "sez": null,
+   "t": "In ambito biblioteconomico quale indicatore di output si utilizza per verificare il tasso d’uso e la qualità delle raccolte di una biblioteca?",
+   "o": [
+    "indice di circolazione",
+    "indice di prestito",
+    "indice di impatto"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bib"
+  },
+  {
+   "id": "MO-19",
+   "f": "MO",
+   "n": 19,
+   "sez": null,
+   "t": "La L. n. 106/2004 “Norme relative al deposito legale dei documenti di interesse culturale destinati all’uso pubblico” prevede il deposito obbligatorio di varie categorie di documenti con l'obiettivo di costituire l’archivio nazionale e regionale della produzione editoriale. Quali sono gli istituti depositari per l’Archivio nazionale?",
+   "o": [
+    "la Biblioteca Nazionale Centrale di Roma, la Biblioteca Nazionale Centrale di Firenze, l’Istituto Nazionale per la Grafica, la Cineteca Nazionale, l’Istituto Centrale per i Beni Sonori ed Audiovisivi",
+    "la Biblioteca Nazionale Centrale di Roma, la Biblioteca Nazionale Centrale di Firenze, l’Archivio Centrale dello Stato",
+    "la Biblioteca Nazionale Centrale di Roma, la Biblioteca Nazionale Centrale di Firenze"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bc"
+  },
+  {
+   "id": "MO-20",
+   "f": "MO",
+   "n": 20,
+   "sez": null,
+   "t": "Ai sensi dell’art. 21 del D. Lgs. n. 42/2004 ss.mm.ii., lo smembramento di collezioni, serie e raccolte è un intervento:",
+   "o": [
+    "subordinato ad autorizzazione del Ministero",
+    "sempre vietato",
+    "vietato solo per le biblioteche statali"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bc"
+  },
+  {
+   "id": "MO-21",
+   "f": "MO",
+   "n": 21,
+   "sez": null,
+   "t": "Ai sensi dell’art. 10 del D. Lgs. n. 42/2004 ss.mm.ii., le funzioni di tutela dei beni culturali sono attribuite:",
+   "o": [
+    "al Ministero della cultura",
+    "alle Regioni",
+    "alle Province"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bc"
+  },
+  {
+   "id": "MO-22",
+   "f": "MO",
+   "n": 22,
+   "sez": null,
+   "t": "La L.R. n. 18/2000 ss.mm.ii. prevede la possibilità di affidare servizi alle organizzazioni di volontariato?",
+   "o": [
+    "sì, ma solo servizi aggiuntivi rispetto a quelli assicurati dall'ordinaria gestione degli istituti culturali",
+    "sì, senza alcuna clausola o indicazione specifica",
+    "no, mai"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "bc"
+  },
+  {
+   "id": "MO-23",
+   "f": "MO",
+   "n": 23,
+   "sez": null,
+   "t": "In base alla L. n. 633/1941 ss.mm.ii. “Legge sul diritto d’autore”, è consentito fotocopiare un volume o un fascicolo di periodico per uso personale?",
+   "o": [
+    "sì, fino a un massimo del 15%",
+    "no, mai",
+    "sì, fino a un massimo del 10%"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "dap"
+  },
+  {
+   "id": "MO-24",
+   "f": "MO",
+   "n": 24,
+   "sez": null,
+   "t": "In base alla L. n. 633/1941 ss.mm.ii. “Legge sul diritto d’autore”, la durata dei diritti di utilizzazione economica di un’opera dell’ingegno creata con il contributo indistinguibile e inscindibile di più autori, nonché di quelle drammatico-musicali, coreografiche e pantomimiche, si determina:",
+   "o": [
+    "sulla vita del coautore che muore per ultimo",
+    "sulla vita del coautore che muore per primo",
+    "sulla data di prima pubblicazione dell’opera"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "dap"
+  },
+  {
+   "id": "MO-25",
+   "f": "MO",
+   "n": 25,
+   "sez": null,
+   "t": "Ai sensi del D. Lgs. n. 267/2000 ss.mm.ii., la stipulazione dei contratti:",
+   "o": [
+    "è funzione e responsabilità dei dirigenti",
+    "è compito del Sindaco",
+    "avviene previa dliberazione della Giunta"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "amm"
+  },
+  {
+   "id": "MO-26",
+   "f": "MO",
+   "n": 26,
+   "sez": null,
+   "t": "In base al D. Lgs. n. 267/2000 ss.mm.ii., con quale atto viene approvato il Regolamento di una biblioteca comunale?",
+   "o": [
+    "con deliberazione di Consiglio comunale",
+    "con deliberazione di Giunta comunale",
+    "con determinazione del Dirigente di Settore"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "amm"
+  },
+  {
+   "id": "MO-27",
+   "f": "MO",
+   "n": 27,
+   "sez": null,
+   "t": "Ai sensi del D. Lgs. 267/2000, le variazioni di bilancio:",
+   "o": [
+    "sono di competenza del Consiglio, ma possono essere adottate dalla Giunta in via d’urgenza, salvo ratifica, a pena di decadenza, da parte del Consiglio stesso entro i successivi 60 giorni",
+    "sono di esclusiva competenza dell’organo consiliare",
+    "sono approvate dal Consiglio con la maggioranza qualificata dei due terzi dei consiglieri assegnati"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "amm"
+  },
+  {
+   "id": "MO-28",
+   "f": "MO",
+   "n": 28,
+   "sez": null,
+   "t": "Ai sensi dell'art. 12 del Regolamento UE n. 679/2016 - Regolamento Generale Protezione Dati (GDPR), il Titolare del trattamento, al momento della raccolta dei dati, deve fornire all'interessato alcune informazioni. Quali delle seguenti non sono necessarie?",
+   "o": [
+    "identità e dati personali del titolare",
+    "periodo di conservazione dei dati personali oppure, se non è possibile, i criteri utilizzati per determinare tale periodo",
+    "dati di contatto del responsabile della protezione dati"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "dap"
+  },
+  {
+   "id": "MO-29",
+   "f": "MO",
+   "n": 29,
+   "sez": null,
+   "t": "L'affidamento diretto di un appalto pubblico:",
+   "o": [
+    "è sempre ammesso per appalti fino a 40.000 euro",
+    "necessita di una delibera di approvazione della Giunta Comunale",
+    "è ammesso esclusivamente per affidamenti effettuati tramite il mercato elettronico di Consip spa"
+   ],
+   "r": 0,
+   "k": "u",
+   "nota": "Risposta valida col vecchio Codice dei contratti (d.lgs. 50/2016). Con il d.lgs. 36/2023 l’affidamento diretto arriva a 140.000 € per servizi e forniture e 150.000 € per i lavori.",
+   "m": "amm"
+  },
+  {
+   "id": "MO-30",
+   "f": "MO",
+   "n": 30,
+   "sez": null,
+   "t": "Negli appalti pubblici il MEPA è:",
+   "o": [
+    "una piattaforma che consente alla PA di effettuare ordini direttamente da cataloghi pubblicati da operatori economici abilitati, limitatamente ad affidamenti sottosoglia",
+    "un sistema elettronico utilizzabile esclusivamente per approvvigionamenti di beni standard da selezionare sulla base del prezzo più basso, per acquisti sottosoglia",
+    "è una piattaforma aperta a qualunque operatore economico che voglia presentare offerta in risposta a un bando o avviso pubblicato sul profilo del committente nella sezione “Amministrazione trasparente”"
+   ],
+   "r": 0,
+   "k": "u",
+   "m": "amm"
+  }
+ ]
+}
