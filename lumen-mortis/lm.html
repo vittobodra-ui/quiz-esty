@@ -131,7 +131,7 @@ html.mob,html.mob body{height:100%;overflow:hidden;background:#000;overscroll-be
 @media (orientation:portrait){html.mob .hud,html.mob .under,html.mob #pauseb,html.mob #kickb,html.mob #bandb{display:none!important}html.mob #rot{display:flex;position:fixed;inset:0;z-index:200;background:#0b0709;color:#e9dcc4;align-items:center;justify-content:center;flex-direction:column;text-align:center;padding:30px;font-size:18px;gap:14px}}
 #rot .ph{width:46px;height:78px;border:3px solid #c49b4b;border-radius:8px;animation:rotp 2.2s ease-in-out infinite}
 @keyframes rotp{0%,30%{transform:rotate(0)}60%,100%{transform:rotate(-90deg)}}
-.mob #ov .card{max-height:94dvh;overflow:auto;font-size:14px}
+.mob #ov .card{max-height:94dvh;overflow:auto;font-size:14px}.mob #ov:not([hidden]){z-index:60}
 .mob #ov .card h2{font-size:22px}
 </style>
 <script>window.MOB=matchMedia("(pointer:coarse)").matches||/mobile/.test(location.hash);if(window.MOB)document.documentElement.classList.add("mob")</script>
@@ -2658,6 +2658,12 @@ if(b.dataset.take){const t=b.dataset.take;if(t.startsWith('pro_')){hideOv();fitP
 if(b.dataset.forge)forgeChoose(b.dataset.forge);
 if(b.dataset.ch!==undefined)choose(+b.dataset.ch)});
 
+
+/* smartphone: ogni schermata deve stare nello schermo senza scorrere */
+function fitOv(){const c=ov.querySelector('.card');if(!c||ov.hidden)return;if(!document.documentElement.classList.contains('mob')){c.style.zoom='';return}
+ c.style.zoom=1;c.style.maxHeight='none';c.style.overflow='visible';const H=innerHeight*.96,Wd=innerWidth*.98,h=c.scrollHeight,w=c.offsetWidth;let z=Math.min(1,H/h,Wd/w);
+ if(z<.5){z=.5;c.style.maxHeight=(H/z)+'px';c.style.overflow='auto'}c.style.zoom=z.toFixed(3)}
+{let fq=0;const sch=()=>{if(!fq){fq=1;requestAnimationFrame(()=>{fq=0;fitOv()})}};new MutationObserver(sch).observe(ov,{childList:true,subtree:true,attributes:true,attributeFilter:['hidden','class']});addEventListener('resize',sch);addEventListener('orientationchange',()=>setTimeout(fitOv,300))}
 /* ---------- controller (gamepad) ---------- */
 let PLOOK=null;let VIB=true;try{VIB=localStorage.getItem('lmVib')!=='0'}catch(e){}
 function rumble(weak,strong,ms){if(!VIB||!navigator.getGamepads)return;for(const g of navigator.getGamepads()){if(!g||!g.connected)continue;const a=g.vibrationActuator;try{if(a&&a.playEffect)a.playEffect('dual-rumble',{startDelay:0,duration:ms,weakMagnitude:Math.min(1,weak),strongMagnitude:Math.min(1,strong)}).catch(()=>{});else if(g.hapticActuators&&g.hapticActuators[0])g.hapticActuators[0].pulse(Math.max(weak,strong),ms)}catch(e){}break}}

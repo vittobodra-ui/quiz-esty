@@ -24,7 +24,7 @@ canvas#c{width:100%;height:100%;display:block;image-rendering:pixelated;image-re
 #banner small{display:block;font-family:'VT323',monospace;font-size:.4em;color:var(--gold)}
 #boss{position:absolute;top:10%;left:20%;right:20%;display:none;text-align:center;font-size:clamp(13px,2vw,22px);text-shadow:0 2px 0 #000}
 #boss .bar{height:.6em}
-#ov{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:radial-gradient(#140a0ee6,#050306f2);z-index:5}
+#ov{position:absolute;inset:0;overflow:hidden;display:flex;align-items:center;justify-content:center;background:radial-gradient(#140a0ee6,#050306f2);z-index:5}
 #ov[hidden]{display:none}
 .card{max-width:min(92%,640px);text-align:center;padding:1.2em 1.4em;border:1px solid #6b5022;background:#0e080bee}
 .card h1{font-family:'Jacquard 24','UnifrakturMaguntia','Old English Text MT',Georgia,serif;font-weight:400;font-size:clamp(40px,8vw,84px);line-height:1;color:#e9dcc4;text-shadow:0 0 22px #a3121c}
@@ -411,6 +411,10 @@ function pause(){G.paused=true;ov(`<div class="card"><h2>Pausa</h2><p>Piano ${G.
 function die(src){G.dead=true;rumble(1,1,600);document.exitPointerLock&&document.exitPointerLock();setTimeout(()=>ov(`<div class="card"><h2>Sei morto</h2><p>Ucciso da ${src||'il buio'} al piano ${G.floor}, ${th().n}.</p><p>Nemici abbattuti: ${G.kills}</p><button class="btn" data-a="again">Riprova</button><button class="btn" data-a="menu">Menu</button></div>`),900)}
 function victory(){G.paused=true;document.exitPointerLock&&document.exitPointerLock();ov(`<div class="card"><h2>La Carne tace</h2><p>Il Coacervo è caduto. Sei uscito dall'ultima botola con ${G.kills} nemici alle spalle.</p><button class="btn" data-a="menu">Concludi la discesa</button></div>`)}
 
+
+/* ogni schermata deve stare nello schermo senza scorrere */
+function fitOv(){const o=$('#ov'),c=o.querySelector('.card');if(!c||o.hidden)return;c.style.zoom=1;const H=o.clientHeight*.96,Wd=o.clientWidth*.98;const z=Math.max(.45,Math.min(1,H/c.scrollHeight,Wd/c.offsetWidth));c.style.zoom=z.toFixed(3)}
+{let fq=0;const sch=()=>{if(!fq){fq=1;requestAnimationFrame(()=>{fq=0;fitOv()})}};new MutationObserver(sch).observe($('#ov'),{childList:true,subtree:true,attributes:true,attributeFilter:['hidden']});addEventListener('resize',sch)}
 /* ---------------- loop ---------------- */
 let last=performance.now();
 let perfAcc=0,perfN=0;function frame(now){const raw=(now-last)/1000;const dt=Math.min(.05,raw);last=now;if(G&&G.map&&$('#ov').hidden&&!G.paused){perfAcc+=raw;perfN++;if(perfN>=90){const avg=perfAcc/perfN;perfAcc=0;perfN=0;if(avg>1/40&&RES<RESL.length-1)setRes(RES+1)}}if(G&&!G.paused&&$('#ov').hidden&&!window.__PAUSE){if(!G.dead)update(dt);else G.t+=dt}if(G&&G.map)render();else{cx.fillStyle='#07050a';cx.fillRect(0,0,SW,SH)}requestAnimationFrame(frame)}

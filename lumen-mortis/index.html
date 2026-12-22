@@ -36,7 +36,7 @@ a.g span{display:block;font-size:clamp(13px,2.6vh,16px);color:#cdbfa6;margin-top
 {const st=document.getElementById('st'),how=document.getElementById('how');
 const standalone=matchMedia('(display-mode: fullscreen)').matches||matchMedia('(display-mode: standalone)').matches;
 if(!standalone)how.textContent='Per averlo come app: menu di Chrome (⋮) → "Aggiungi a schermata Home" o "Installa app".';
-async function check(){try{const files=await (await fetch('files.json')).json();const c=await caches.open('lumen-v2');let n=0;for(const f of files)if(await c.match(f))n++;
+async function check(){try{const files=await (await fetch('files.json')).json();const c=await caches.open('lumen-v3');let n=0;for(const f of files)if(await c.match(f))n++;
  if(n>=files.length){st.textContent='✓ Pronto per giocare offline';return}st.textContent='Download per l\'uso offline: '+Math.round(100*n/files.length)+'%';setTimeout(check,1000)}catch(e){st.textContent=''}}
 if('serviceWorker'in navigator&&(location.protocol==='https:'||location.hostname==='localhost')){navigator.serviceWorker.register('sw.js').then(()=>check()).catch(()=>{st.textContent=''})}
 /* controller: frecce/levetta scelgono, A/B aprono */
