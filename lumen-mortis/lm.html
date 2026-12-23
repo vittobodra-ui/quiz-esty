@@ -272,7 +272,7 @@ let AC=null,NB=null;
 const VOL={sfx:100,mus:40};try{Object.assign(VOL,JSON.parse(localStorage.getItem('ossarioVol')||'{}'))}catch(e){}
 let SG=null;function sfxOut(){if(!SG){SG=AC.createGain();SG.connect(AC.destination)}SG.gain.value=VOL.sfx/100;return SG}
 function saveVol(){try{localStorage.setItem('ossarioVol',JSON.stringify(VOL))}catch(e){}}
-const MSETS={def:['art/musica1.mp3','art/musica2.mp3'],cim:['art/cimitero1.mp3','art/cimitero2.mp3'],car:['art/carne1.mp3','art/carne2.mp3'],for:['art/fornace1.mp3','art/fornace2.mp3'],abi:['art/abisso1.mp3','art/abisso2.mp3'],fst:['art/foresta1.mp3','art/foresta2.mp3']};const musKey=()=>{if(!S||!S.floor||S.dead)return'def';const t=thIdx();return t===1?'cim':t===2?'car':t===3?'for':t===4?'abi':t===5?'fst':'def'};
+const MSETS={def:['art/musica1.mp3','art/musica2.mp3'],cim:['art/cimitero1.mp3','art/cimitero2.mp3'],car:['art/carne1.mp3','art/carne2.mp3'],for:['art/fornace1.mp3','art/fornace2.mp3'],abi:['art/abisso1.mp3','art/abisso2.mp3'],fst:['art/foresta1.mp3','art/foresta2.mp3'],bot:['art/bottega.mp3','art/bottega.mp3']};const musKey=()=>{if(!S)return'bot';if(!S.floor||S.dead)return'def';const t=thIdx();return t===1?'cim':t===2?'car':t===3?'for':t===4?'abi':t===5?'fst':'def'};
 const MUS={key:'def',src:MSETS.def,els:null,c:0,x:null,old:[],get vol(){return VOL.mus/100*.42},on:true,lv:0};
 try{MUS.on=localStorage.getItem('ossarioMusica')!=='0'}catch(e){}
 function musicSwitch(k){MUS.key=k;MUS.src=MSETS[k];if(MUS.els){for(const a of MUS.els)if(!a.paused)MUS.old.push({a,v:a.volume})}MUS.els=null;MUS.x=null;MUS.c=Math.random()<.5?0:1;MUS.els=musEls(MUS.src);MUS.lv=0}
