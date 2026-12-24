@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="it">
-<head><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#07050a"><link rel="icon" href="icon192.png"><script>if("serviceWorker"in navigator&&(location.protocol==="https:"||location.hostname==="localhost"))navigator.serviceWorker.register("sw.js").catch(()=>{})</script>
+<head><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#07050a"><link rel="icon" href="icon192.png"><script>if("serviceWorker"in navigator&&(location.protocol==="https:"||location.hostname==="localhost"))navigator.serviceWorker.register("sw.js").catch(()=>{});if("serviceWorker"in navigator)navigator.serviceWorker.addEventListener("controllerchange",()=>{let busy=false;try{busy=!!S}catch(e){}if(!window.__rl&&!busy){window.__rl=1;location.reload()}})</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Lumen Mortis</title>

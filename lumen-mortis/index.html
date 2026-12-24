@@ -35,9 +35,9 @@ a.g span{display:block;font-size:clamp(13px,2.6vh,16px);color:#cdbfa6;margin-top
 {const st=document.getElementById('st'),how=document.getElementById('how');
 const standalone=matchMedia('(display-mode: fullscreen)').matches||matchMedia('(display-mode: standalone)').matches;
 if(!standalone)how.textContent='Per averlo come app: menu di Chrome (⋮) → "Aggiungi a schermata Home" o "Installa app".';
-async function check(){try{const files=await (await fetch('files.json')).json();const c=await caches.open('lumen-v10');let n=0;for(const f of files)if(await c.match(f))n++;
+async function check(){try{const files=await (await fetch('files.json')).json();const c=await caches.open('lumen-v11');let n=0;for(const f of files)if(await c.match(f))n++;
  if(n>=files.length){st.textContent='✓ Pronto per giocare offline';return}st.textContent='Download per l\'uso offline: '+Math.round(100*n/files.length)+'%';setTimeout(check,1000)}catch(e){st.textContent=''}}
-if('serviceWorker'in navigator&&(location.protocol==='https:'||location.hostname==='localhost')){navigator.serviceWorker.register('sw.js').then(()=>check()).catch(()=>{st.textContent=''})}
+if('serviceWorker'in navigator&&(location.protocol==='https:'||location.hostname==='localhost')){navigator.serviceWorker.addEventListener('controllerchange',()=>{if(!window.__rl){window.__rl=1;location.reload()}});navigator.serviceWorker.register('sw.js').then(()=>check()).catch(()=>{st.textContent=''})}
 /* controller: frecce/levetta scelgono, A/B aprono */
 let sel=0,prev=[],navT=0;const links=[...document.querySelectorAll('a.g')];
 function loop(){requestAnimationFrame(loop);const g=[...(navigator.getGamepads?navigator.getGamepads():[])].find(x=>x&&x.connected);if(!g)return;const b=i=>g.buttons[i]&&g.buttons[i].pressed;const x=(b(15)?1:0)-(b(14)?1:0)||(Math.abs(g.axes[0])>.6?Math.sign(g.axes[0]):0)||((b(13)?1:0)-(b(12)?1:0));const now=performance.now();if(x&&now>navT){sel=(sel+x+links.length)%links.length;links[sel].focus();navT=now+300}if(!x)navT=0;if((b(0)&&!prev[0])||(b(1)&&!prev[1]))links[sel].click();prev=g.buttons.map(q=>q.pressed)}
