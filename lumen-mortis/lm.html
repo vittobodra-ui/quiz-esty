@@ -1893,7 +1893,7 @@ function orcCorpse(e){if(!ORC.width)return;const R=ORM[e.t+'_'+orcDir(e)],dc=S.r
 const KICK_CD=1.4;
 function kick(mode){if(!S||S.dead||S.paused||!ov.hidden)return;if(!((P.kickCd||0)>0))rumble(.2,.35,70);if((P.kickCd||0)>0){if(!P.kickWarn){P.kickWarn=.6;fx(P.x,P.y-18,'…','#8a8290')}return}
 const legs=['gs','gd'].filter(alive).length;if(!legs){log('Senza gambe non puoi tirare calci.','crit');P.kickCd=1;return}
-const m=move(),mv=m&&(m[0]||m[1]);let a=P.lookA??-Math.PI/2;if(mode==='aim'){const q=PLOOK?[PLOOK.dx,PLOOK.dy]:PAD.aim;a=Math.atan2(q[1],q[0])}else if(mode==='move'&&mv)a=Math.atan2(m[1],m[0]);else if(mouse.active&&!touch.m){const[wx,wy]=mWorld();a=Math.atan2(wy-(P.y-2),wx-P.x)}else if(mv)a=Math.atan2(m[1],m[0]);else{const q=aim();if(q)a=Math.atan2(q[1],q[0])}
+const m=move(),mv=m&&(m[0]||m[1]);let a=P.lookA??-Math.PI/2;if(mode==='aim'){const q=PLOOK?[PLOOK.dx,PLOOK.dy]:PAD.aim;a=Math.atan2(q[1],q[0])}else if(mode==='taim'){const q=touch.a&&(touch.a.dx||touch.a.dy)?[touch.a.dx,touch.a.dy]:(P.ax||P.ay)?[P.ax,P.ay]:null;if(q)a=Math.atan2(q[1],q[0])}else if(mode==='move'&&mv)a=Math.atan2(m[1],m[0]);else if(mouse.active&&!touch.m){const[wx,wy]=mWorld();a=Math.atan2(wy-(P.y-2),wx-P.x)}else if(mv)a=Math.atan2(m[1],m[0]);else{const q=aim();if(q)a=Math.atan2(q[1],q[0])}
 P.kick=.2;P.kickT=0;P.kickA=a;P.kickHit=0;P.kickAt=S.t;P.fed=0;P.kickCd=KICK_CD*(legs===1?1.5:1)*(S.kickCdMul||1);P.inv=Math.max(P.inv,.22);
 tone(180,90,.08,'square',.05);noise(.06,.08,900);puff(P.x,P.y+4,5,'#8a8078',20)}
 const canFeast=()=>P.fame<40||P.san<30;
@@ -2580,7 +2580,7 @@ let tdT=0;function frame(now){const dt=Math.min(.05,(now-last)/1000);last=now;if
 
 /* ---------- overlay ---------- */
 const ov=$('#ov');
-$('#kickb').addEventListener('pointerdown',e=>{e.stopPropagation();e.preventDefault();kick()});
+$('#kickb').addEventListener('pointerdown',e=>{e.stopPropagation();e.preventDefault();kick('taim')});
 $('#bandb').addEventListener('pointerdown',e=>{e.stopPropagation();e.preventDefault();bandage()});
 let joyUsed=false;function joyShow(s,x,y,kx,ky){const j=$(s==='m'?'#joyL':'#joyR');if(!j)return;if(!joyUsed){joyUsed=true;for(const q of document.querySelectorAll('.joy'))q.classList.remove('hint')}j.classList.add('on');j.style.left=x+'px';j.style.top=y+'px';j.firstChild.style.transform=`translate(${kx}px,${ky}px)`}
 function joyHide(s){const j=$(s==='m'?'#joyL':'#joyR');if(j){j.classList.remove('on');j.firstChild.style.transform=''}}
@@ -2746,7 +2746,7 @@ const fr=$('#frame');
 {const pb=$('#pauseb');pb.addEventListener('pointerdown',e=>e.stopPropagation());pb.addEventListener('click',e=>{e.stopPropagation();audio();if(S&&!S.paused)togglePause();else if(S&&S.paused&&ov.querySelector('[data-act=resume]'))hideOv()})}
 {const upd=e=>{const rc=cv.getBoundingClientRect();mouse.sx=(e.clientX-rc.left)/rc.width*VW;mouse.sy=(e.clientY-rc.top)/rc.height*VH};
 fr.addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;upd(e);mouse.active=true});
-fr.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse'||!ov.hidden)return;audio();upd(e);mouse.active=true;if(e.button===0)mouse.down=true;else if(e.button===2){e.preventDefault();kick('aim')}});
+fr.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse'||!ov.hidden)return;audio();upd(e);mouse.active=true;if(e.button===0)mouse.down=true;else if(e.button===2){e.preventDefault();kick()}});
 addEventListener('pointerup',e=>{if(e.pointerType==='mouse'&&e.button===0)mouse.down=false});
 fr.addEventListener('contextmenu',e=>e.preventDefault());
 addEventListener('blur',()=>{mouse.down=false});
