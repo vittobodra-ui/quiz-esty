@@ -247,3 +247,10 @@ Tutto solo estetico (blocco `IL MONDO REAGISCE` in `lm.html`): niente danni, rum
 - **Arredi** (`atlas.png`, `speciali.png`): colori e luce del piano in cui stanno. Gli ostacoli scuri restano più scuri del pavimento.
 - **Il barile** è un'unica immagine: il mimico nascosto usa la stessa, non separarle.
 - **Schizzi e frammenti** (`mrSplat`): mai quadrati pieni.
+
+## 10. Armi
+
+- Disegnate dal codice (`gunArt`), non da un file: `weapons.png` contiene ormai solo la fiammata in uso.
+- Ogni pezzo montato si vede: canna (forma), tamburo (al centro), munizioni (fiala luminosa e bocca colorata), congegno (sopra o sul fianco). I sette telai hanno una sagoma propria e mostrano gli stessi pezzi.
+- Colori delle munizioni (`GLIQ`): arancio incendiari, osso ossa, rosso polvere nera, turchese galvanici, rosso scuro sangue.
+- `gunTip` serve solo alla fiammata: i colpi partono da `gunMuzzle`, che non va toccato quando si cambia il disegno.
