@@ -228,3 +228,14 @@ Disegnate da `heroImg` (tela 64x68, piedi a y=62, 22 unità di altezza senza cap
 - **Stati**: monconi con osso e stampella, bende, protesi, sangue accumulato (`S.gore`).
 
 **Criterio per gli ambienti**: materiali semplici, contrasto basso, un solo tubo d'ottone in alto. I materiali stanno in `MKS`, i pavimenti in `MOF`, i muri in `MOW`.
+
+## 8. Il mondo reagisce
+
+Tutto solo estetico (blocco `IL MONDO REAGISCE` in `lm.html`): niente danni, rumore o collisioni.
+
+- **Luce**: ombra morbida sotto ogni personaggio, filo di luce sul bordo verso la fonte più vicina, polvere nel cono, nebbia bassa. I proiettili nemici restano visibili anche nel buio.
+- **Animali** (`MRC`, massimo 9 per stanza): fuggono dalla luce, i corvi si alzano agli spari.
+- **Ambiente**: erba, ragnatele, catene e fiamme si muovono al passaggio e alle esplosioni.
+- **Sangue**: resta, si scurisce, lascia impronte. I corpi vengono assorbiti dal pavimento in circa 20 secondi.
+- **Sanità sotto 45**: occhi nei muri, statue spostate, ombra in ritardo.
+- **Effetti bassi**: spegne filo di luce, luce colorata, polvere nel cono e nebbia.
