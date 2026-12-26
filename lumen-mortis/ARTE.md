@@ -261,3 +261,11 @@ Tutto solo estetico (blocco `IL MONDO REAGISCE` in `lm.html`): niente danni, rum
 - Colore e buio sono una sola passata (`mkTint`). Non aggiungere altre passate a schermo intero.
 - Le luci usano un'immagine già pronta (`mkLamp`), mai un gradiente nuovo a ogni fotogramma.
 - L'acqua grande (`r.wat`) si comporta come le pozzanghere: rallenta e spegne il fuoco.
+
+## 12. Oggetti ambientali: ogni piano ha i suoi
+
+- Un oggetto usato su più piani ha una versione per piano: barile (`BR_b0..5`), torcia (`TO_0..3,5`), baule (`CH_1..5`, Prigioni = `DO_chest`), sfiato (`mkVent`), sbarre delle porte (`DBAR`), arredi degli eventi (una fila da 72 px per piano in `speciali.png`). L'indice è quello di `THEMES`.
+- Il mimico travestito usa sempre `mkBrl`, cioè lo stesso barile del piano: non deve mai distinguersi.
+- Statue, rocce e piante usano la scala di colori della pietra, della carne o del legno del loro piano, senza bianchi puri. Il chiaro acceso resta a fuoco, oro e pericoli.
+- Vestito del piano: muschio (Cimitero, Foresta), alghe e balani (Abisso), fuliggine e braci (Fornace), carne (Carne), polvere (Prigioni). Alla base, una riga di detriti nel colore del pavimento.
+- Misure e collisioni non cambiano mai.
