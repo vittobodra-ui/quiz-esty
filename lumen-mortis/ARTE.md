@@ -192,7 +192,7 @@ Pavimenti, muri e luci sono generati nel codice e usano palette proprie (`MKR` i
 
 | Piano | Organo | Accento | Pavimento | Muro | Dettaglio vivo | Scene |
 |---|---|---|---|---|---|---|
-| 1 Prigioni | costole | blu | lastre e ruggine | pietra, sbarre, archi | catene che oscillano | gabbia toracica, pozzo |
+| 1 Prigioni | gabbia di pietra e ferro | blu ferro | pietra nera, allagata, passerelle di ferro, pietra con grate | celle ad arco, ferro e sbarre, blocchi | catene che oscillano | vasca, pozzo delle catene |
 | 2 Cimitero dei Re | memoria | verde spento | pietre e muschio | ossa e teschi | statue che si girano se non illuminate | sigillo del re, navata |
 | 3 Foresta Corrotta | nervi | viola | radici e muschio | corteccia | radici che fuggono dalla luce | nodo nervoso, cerchio di funghi |
 | 4 Abisso Sommerso | polmoni | verde acqua | lastre e alghe | coralli, oblò | acqua che sale e scende, alghe | rosone sommerso, serpe |
