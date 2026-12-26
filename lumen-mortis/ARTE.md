@@ -269,3 +269,9 @@ Tutto solo estetico (blocco `IL MONDO REAGISCE` in `lm.html`): niente danni, rum
 - Statue, rocce e piante usano la scala di colori della pietra, della carne o del legno del loro piano, senza bianchi puri. Il chiaro acceso resta a fuoco, oro e pericoli.
 - Vestito del piano: muschio (Cimitero, Foresta), alghe e balani (Abisso), fuliggine e braci (Fornace), carne (Carne), polvere (Prigioni). Alla base, una riga di detriti nel colore del pavimento.
 - Misure e collisioni non cambiano mai.
+
+## 13. Simboli a terra
+
+- In `speciali.png`, sotto le sei file degli arredi: cerchio rituale (184x104) e sua luce accanto, uno per piano; poi sei tappeti (140x70). Indice di `THEMES`.
+- La luce (`r.rite`, in `mkUnder`) respira piano, cresce quando il giocatore si avvicina e si spegne a evento finito. Solo aspetto.
+- I cerchi della Carne (`CR_circle`) hanno le stesse misure e la stessa area sensibile di prima.
