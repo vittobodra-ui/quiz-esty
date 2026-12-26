@@ -254,3 +254,10 @@ Tutto solo estetico (blocco `IL MONDO REAGISCE` in `lm.html`): niente danni, rum
 - Ogni pezzo montato si vede: canna (forma), tamburo (al centro), munizioni (fiala luminosa e bocca colorata), congegno (sopra o sul fianco). I sette telai hanno una sagoma propria e mostrano gli stessi pezzi.
 - Colori delle munizioni (`GLIQ`): arancio incendiari, osso ossa, rosso polvere nera, turchese galvanici, rosso scuro sangue.
 - `gunTip` serve solo alla fiammata: i colpi partono da `gunMuzzle`, che non va toccato quando si cambia il disegno.
+
+## 11. Prestazioni
+
+- Le decorazioni disegnate a pixel (erba, radici, ragnatele, acqua, catene) vanno in `mkUnder` o `mrUnder`: finiscono su un livello ridisegnato 15 volte al secondo (`mkDecor`). Lì dentro si disegna con `ux`, non con `cx`.
+- Colore e buio sono una sola passata (`mkTint`). Non aggiungere altre passate a schermo intero.
+- Le luci usano un'immagine già pronta (`mkLamp`), mai un gradiente nuovo a ogni fotogramma.
+- L'acqua grande (`r.wat`) si comporta come le pozzanghere: rallenta e spegne il fuoco.
