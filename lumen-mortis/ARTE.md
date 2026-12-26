@@ -12,11 +12,11 @@ La cattedrale sepolta è un **corpo-macchina ancora vivo**:
 
 Ogni creatura è una parte di questo corpo: carne cresciuta sul metallo, metallo cresciuto nella carne. Niente è pulito, niente è allegro.
 
-## 1. Palette comune (36 colori, massimo 40)
+## 1. Palette comune (39 colori, massimo 40)
 
 ![Palette](docs/palette.png)
 
-Si usano **solo** questi colori. I 4 posti liberi (fino a 40) si aggiungono solo con una modifica a questa guida.
+Si usano **solo** questi colori. Resta 1 posto libero (fino a 40): si aggiunge solo con una modifica a questa guida.
 
 | Gruppo | Colori | Uso |
 |---|---|---|
@@ -27,6 +27,7 @@ Si usano **solo** questi colori. I 4 posti liberi (fino a 40) si aggiungono solo
 | Ottone | `#2e2010` `#5a3f1c` `#8a6428` `#c49b4b` `#ecd08a` | meccanismi, armi, gioielli, luce di lanterna |
 | Carne | `#6b3b36` `#9a5a4c` `#c98a72` | pelle viva e muscoli |
 | Ferro | `#2c2c33` `#4a4a52` `#76747a` | acciaio, piombo, armature |
+| Toni profondi | `#384a60` `#39422a` `#7c3f20` | ombra dell'acciaio blu, ombra della muffa, ruggine |
 | Accenti | `#6f7a4a` `#6c8fb0` `#7f9a3c` `#3fc7c0` `#ff7a1a` `#ffd27a` `#d65a7a` | un solo accento per piano (vedi sotto) |
 
 **Accento per piano**: ogni piano aggiunge un solo colore d'accento, usato per poche cose (occhi, cristalli, fiamme, liquidi). Mai più del 10% dei pixel di uno sprite.
@@ -90,18 +91,9 @@ Misurato sugli sprite **come appaiono nel gioco** (luci spente), confrontati con
 | 17 | Sciacallo del barile | `mimj.png` | 4 | pixel doppi (densità dimezzata); alcuni colori fuori palette (27%) |
 | 18 | Predone orco | `orchi.png` | 4 | contorno in parte nero puro (21%); testa grande, proporzioni chibi |
 | 19 | Berserker orco | `orchi.png` | 4 | contorno in parte nero puro (28%); testa grande, proporzioni chibi |
-| 20 | Giocatore · Ladro di tombe | `atlas.png (giocatore)` | 3 | luce piatta, senza direzione; testa circa 1/3 dell'altezza (chibi) |
-| 21 | Giocatore · Penitente | `atlas.png (giocatore)` | 3 | alcuni colori fuori palette (19%); testa circa 1/3 dell'altezza (chibi) |
 | 22 | Guerriero di cenere | `atlas.png` | 3 | contorno in parte nero puro (33%); campiture nere pure (19% dei pixel) |
 | 23 | Coacervo (boss) | `coacervo*.png` | 3 | 143 colori: sfumature morbide, non pixel art |
 | 24 | Cavaliere di ruggine | `kspada.png` | 3 | qualche pixel di contorno nero puro (18%); elmo enorme, corpo corto |
-| 25 | Giocatore · Cacciatore di streghe | `atlas.png (giocatore)` | 2 | testa e cappello circa 1/3 dell'altezza (chibi) |
-| 26 | Giocatore · Cavaliere decaduto | `atlas.png (giocatore)` | 2 | elmo circa 1/3 dell'altezza (chibi) |
-| 27 | Giocatore · Chierico apostata | `atlas.png (giocatore)` | 2 | testa circa 1/3 dell'altezza (chibi) |
-| 28 | Giocatore · Eretico | `atlas.png (giocatore)` | 2 | testa e corna circa 1/3 dell'altezza (chibi) |
-| 29 | Giocatore · Macchinista | `atlas.png (giocatore)` | 2 | testa circa 1/3 dell'altezza (chibi) |
-| 30 | Giocatore · Medico della peste | `atlas.png (giocatore)` | 2 | testa e cappello circa 1/3 dell'altezza (chibi) |
-| 31 | Giocatore · Mercenario | `atlas.png (giocatore)` | 2 | testa e cappello circa 1/3 dell'altezza (chibi) |
 | 32 | Pipistrello di corteccia | `fpipis.png` | 2 | luce da destra o dal basso |
 | 33 | Occhio | `occhio.png` | 2 | alcuni colori fuori palette (17%); occhio tondo da cartone |
 | 34 | Re Ragno (boss) | `reragno.png` | 2 | contorno in parte nero puro (27%) |
@@ -212,3 +204,25 @@ Pavimenti, muri e luci sono generati nel codice e usano palette proprie (`MKR` i
 - I pericoli restano gli elementi più accesi della stanza. Le decorazioni vive non fanno danno e non bloccano.
 
 Codice: blocco `MONDO VIVO` in `lm.html` (`MK` = piani, `MKR` = palette, `mkTex` = materiali, `mkScene` = scene).
+
+## 7. Le nove classi
+
+![Tavola delle classi](docs/tavola_eroi.png)
+
+Disegnate da `heroImg` (tela 64x68, piedi a y=62, 22 unità di altezza senza cappello, testa di 7 pixel). I materiali sono in `RM`, l'assegnazione per classe in `HMAT`.
+
+| Classe | Dominante | Simbolo |
+|---|---|---|
+| Mercenario | viola | tricorno piumato, moschetto in spalla |
+| Ladro di tombe | verde muffa | pala e sacco |
+| Chierico apostata | osso | aureola spezzata |
+| Medico della peste | nero | becco e fiale |
+| Cacciatore di streghe | cuoio | cappello alto, paletti, sciarpa |
+| Macchinista | ottone | caldaia sulla schiena, braccio meccanico |
+| Penitente | carne | gabbia, catene, palla al piede |
+| Eretico | rosso | grandi corna |
+| Cavaliere decaduto | acciaio blu | pennacchio e spallacci |
+
+- **Lanterna**: uguale per tutti (`drawLamp`), la fiamma segue la sanità.
+- **Skin** (`heroMat`): 0 Originale, 1 Reliquia (osso e oro), 2 Consunto (stoffa marcia e ruggine). Solo estetiche.
+- **Stati**: monconi con osso e stampella, bende, protesi, sangue accumulato (`S.gore`).
