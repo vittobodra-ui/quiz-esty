@@ -239,3 +239,11 @@ Tutto solo estetico (blocco `IL MONDO REAGISCE` in `lm.html`): niente danni, rum
 - **Sangue**: resta, si scurisce, lascia impronte. I corpi vengono assorbiti dal pavimento in circa 20 secondi.
 - **Sanità sotto 45**: occhi nei muri, statue spostate, ombra in ritardo.
 - **Effetti bassi**: spegne filo di luce, luce colorata, polvere nel cono e nebbia.
+
+## 9. Oggetti
+
+- **Icone** (`icons28.png`, 28x28; `icons.png` è la stessa a pixel doppi per i menu): solo palette comune, contorno scuro, niente semitrasparenze. Un'immagine diversa per ogni protesi, per il Cuore e per l'Occhio del Guardiano.
+- **A terra** (`mrItem`): ombra morbida, alone tenue nel colore del tipo, luccichio raro.
+- **Arredi** (`atlas.png`, `speciali.png`): colori e luce del piano in cui stanno. Gli ostacoli scuri restano più scuri del pavimento.
+- **Il barile** è un'unica immagine: il mimico nascosto usa la stessa, non separarle.
+- **Schizzi e frammenti** (`mrSplat`): mai quadrati pieni.
