@@ -193,11 +193,11 @@ Pavimenti, muri e luci sono generati nel codice e usano palette proprie (`MKR` i
 | Piano | Organo | Accento | Pavimento | Muro | Dettaglio vivo | Scene |
 |---|---|---|---|---|---|---|
 | 1 Prigioni | gabbia di pietra e ferro | blu ferro | pietra nera, allagata, passerelle di ferro, pietra con grate | celle ad arco, ferro e sbarre, blocchi | catene che oscillano | vasca, pozzo delle catene |
-| 2 Cimitero dei Re | memoria | verde spento | pietre e muschio | ossa e teschi | statue che si girano se non illuminate | sigillo del re, navata |
-| 3 Foresta Corrotta | nervi | viola | radici e muschio | corteccia | radici che fuggono dalla luce | nodo nervoso, cerchio di funghi |
-| 4 Abisso Sommerso | polmoni | verde acqua | lastre e alghe | coralli, oblò | acqua che sale e scende, alghe | rosone sommerso, serpe |
-| 5 Fornace | cuore | arancio | basalto e piastre | ferro rivettato | pistoni a ritmo di battito | ingranaggio, grata |
-| 6 Carne Maledetta | stomaco | rosso livido | carne e vene | muscolo e denti | pareti che respirano, occhi | occhio nel pavimento, gola |
+| 2 Cimitero dei Re | memoria | verde spento | pietra e muschio, terra con ossa, lastre, terra con tombe | loculi, cancellata, pietra con edera | statue che si girano se non illuminate | sigillo del re, navata |
+| 3 Foresta Corrotta | nervi | viola | terra, muschio, radici, palude | tronchi, rovi, terra e radici | radici che fuggono dalla luce | nodo nervoso, cerchio di funghi |
+| 4 Abisso Sommerso | polmoni | verde acqua | pietra e alghe, sabbia con ossa, assi di relitto, pietra allagata | oblò, scogli, scafo di nave | acqua che sale e scende, alghe | rosone sommerso, serpe |
+| 5 Fornace | cuore | arancio | basalto, piastre di ferro, grate sulla brace, mattoni | bocche di forno, mattoni e tubi, ferro e manometri | pistoni a ritmo di battito | ingranaggio, grata |
+| 6 Carne Maledetta | stomaco | rosso livido | carne, pelle, pietra invasa, muscolo | vene, muscolo e denti, pietra invasa | pareti che respirano, occhi | occhio nel pavimento, gola |
 
 - In ogni piano: tubi d'ottone, vetrate rotte nel colore della luce, torce ambra.
 - I muri sono sempre più chiari del pavimento, con ombra di contatto.
@@ -226,3 +226,5 @@ Disegnate da `heroImg` (tela 64x68, piedi a y=62, 22 unità di altezza senza cap
 - **Lanterna**: uguale per tutti (`drawLamp`), la fiamma segue la sanità.
 - **Skin** (`heroMat`): 0 Originale, 1 Reliquia (osso e oro), 2 Consunto (stoffa marcia e ruggine). Solo estetiche.
 - **Stati**: monconi con osso e stampella, bende, protesi, sangue accumulato (`S.gore`).
+
+**Criterio per gli ambienti**: materiali semplici, contrasto basso, un solo tubo d'ottone in alto. I materiali stanno in `MKS`, i pavimenti in `MOF`, i muri in `MOW`.
