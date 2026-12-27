@@ -1454,7 +1454,7 @@ const s=r.scene,c=[W/2,H/2+3];if(s===12)light(c[0],c[1],50,.4,M.acc);if(s===31)l
 const mkMc=document.createElement('canvas');mkMc.width=VW;mkMc.height=VH;const mkMg=mkMc.getContext('2d');
 function mkTint(r,camX,camY){const M=r.th&&MK[r.th.n];if(!M||MKLOW)return false;mkG.globalCompositeOperation='source-over';mkG.fillStyle=M.amb;mkG.fillRect(0,0,160,90);mkG.globalCompositeOperation='lighter';const n0=mkQ.length;mkQ.push({x:P.x,y:P.y,r:46,a:.7,c:MKW});for(const d1 of[34,72])mkQ.push({x:P.x+Math.cos(P.lookA)*d1,y:P.y+Math.sin(P.lookA)*d1,r:36+d1*.4,a:.75,c:MKW});mkPut(.72,1.15,camX,camY);mkMg.drawImage(mkC,0,0,VW,VH);mkMg.drawImage(lc,0,0);cx.save();cx.globalCompositeOperation='multiply';cx.drawImage(mkMc,camX,camY,VW,VH);cx.restore();mkQ.length=n0;return true}
 function mkBloom(r,camX,camY){mkL0=mkQ.filter(q=>q.a>.25);if(MKLOW||!(r.th&&MK[r.th.n])){mkQ=[];return}mkG.globalCompositeOperation='source-over';mkG.fillStyle='#000';mkG.fillRect(0,0,160,90);mkG.globalCompositeOperation='lighter';mkPut(.3,1.25,camX,camY);cx.save();cx.globalCompositeOperation='lighter';cx.imageSmoothingEnabled=true;cx.globalAlpha=.62;cx.drawImage(mkC,camX,camY,VW,VH);cx.restore();mkQ=[]}
-function mkDoors(r){if(locked()||!(r.th&&MK[r.th.n])||!S.grid||r.x===undefined)return;const f=(n,x,y,w,h)=>{if(!n)return;for(let i=0;i<3;i++){cx.fillStyle='rgba(3,2,6,.55)';cx.fillRect(x+i,y+i,w-i*2,h-i*2)}};f(nb(r,0,-1),W/2-9,0,18,T);f(nb(r,0,1),W/2-9,H-T,18,T);f(nb(r,-1,0),0,H/2-9,T,18);f(nb(r,1,0),W-T,H/2-9,T,18)}
+
 function fxToggle(){MKLOW=!MKLOW;mkSlow=MKLOW?0:-60;try{localStorage.setItem('lmFx',MKLOW?'0':'1')}catch(e){}}
 /* occhi delle statue: brillano solo se non le guardi */
 function mkOver(r){if(!r.life)return;for(const o of r.life)if(o.k==='stat'&&!o.lit&&o.w>.5){const a=.5+.4*Math.sin(S.t*2+o.x);cx.globalAlpha=a;const h=o.h;if(h===0){mkPx(o.x-1.5,o.y-15.5,1,1,'#a0ffb8');mkPx(o.x+.5,o.y-15.5,1,1,'#a0ffb8')}else mkPx(o.x+h*1.5+(h>0?-.5:-.5),o.y-15.5,1,1,'#a0ffb8');cx.globalAlpha=1}}
@@ -3113,11 +3113,22 @@ if(t===2){E('#1c070c',0,1,15,9);E('#5e1c27',0,0,14,8);E('#84303a',-1,-1,12,6);E(
 const C=t===3?['#1e140a','#5a4018','#8a6428','#c49b4b','#4a160c','#c2521a']:['#101018','#2c2c33','#4a4a52','#76747a','#060608','#0f1016'];
 B(C[0],-15,-9,30,18);B(C[1],-14,-8,28,16);B(C[2],-14,-8,28,2);B(C[3],-14,-8,28,1);B(C[4],-11,-5,22,10);B(C[5],-11,-1,22,4);for(let b=-9;b<=8;b+=5){B(C[0],b+2,-5,1,10);B(C[2],b,-5,2,10);B(C[3],b,-5,1,10)}
 for(const x of[-13,11])for(const y of[-5,5])B(C[3],x,y,2,1);if(t===0){B('#6a3a22',-14,3,4,2);B('#6a3a22',6,-6,5,1);B('#30361e',9,6,5,2)}}
-function drawDoors(){const r=S.room,lk=locked();
-const door=(nr,x,y,w,h,vert)=>{if(!nr)return;const tc=nr.type==='boss'?'#7a0c14':nr.type==='treasure'?'#8a6a2a':'#2a1f26';
-const wat=r.th&&r.th.water;cx.fillStyle=wat?'#000':tc;cx.fillRect(x-2,y-2,w+4,h+4);cx.fillStyle='#000';cx.fillRect(x,y,w,h);
-if(lk&&!wat){const q=DBAR[thIx(r.th)];for(let i=1;i<(vert?h:w);i+=3){cx.fillStyle=q[0];vert?cx.fillRect(x,y+i,w,1.5):cx.fillRect(x+i,y,1.5,h);cx.fillStyle=q[1];vert?cx.fillRect(x,y+i,w,.5):cx.fillRect(x+i,y,.5,h)}}};
-door(nb(r,0,-1),W/2-8,0,16,T,false);if(false){const R=ATL[lk?'AB_wdoorc':'AB_wdooro'][0];cx.drawImage(ART,R[0],R[1],R[2],R[3],Math.round(W/2-R[2]/4),T-R[3]/2+1,R[2]/2,R[3]/2)}door(nb(r,0,1),W/2-8,H-T,16,T,false);door(nb(r,-1,0),0,H/2-8,T,16,true);door(nb(r,1,0),W-T,H/2-8,T,16,true)}
+function drawDoors(){const r=S.room,lk=locked(),wat=r.th&&r.th.water,L=16;
+/* passaggio disegnato SOTTO al personaggio: pavimento della stanza che sfuma nel buio. a,b = verso l'esterno */
+const door=(nr,a,b)=>{if(!nr)return;const v=!!b,fr=nr.type==='boss'?['#c22a30','#5a0a12']:nr.type==='treasure'?['#d8a640','#6a4414']:wat?['#4f8f8c','#123234']:['#7a6a62','#2a2026'];
+const x=v?W/2-L/2:a<0?0:W-T,y=v?(b<0?0:H-T):H/2-L/2,w=v?L:T,h=v?T:L,R=(c,X,Y,q,k)=>{cx.fillStyle=c;cx.fillRect(X,Y,q,k)};
+/* l = lungo il passaggio (0 = soglia, T = fuori), c = di traverso */
+const B=(col,l,c,dl,dc)=>v?R(col,x+c,b<0?T-l-dl:H-T+l,dc,dl):R(col,a<0?T-l-dl:W-T+l,y+c,dl,dc);
+R('#07050a',x-(v?3:0),y-(v?0:3),w+(v?6:0),h+(v?0:6));
+const sx=v?x:a<0?T+3:W-T*2-3,sy=v?(b<0?T+3:H-T*2-3):y;cx.drawImage(r.bg,sx*2,sy*2,w*2,h*2,x,y,w,h);
+const n=8,dl=T/n;for(let i=0;i<n;i++)B(`rgba(4,3,7,${Math.min(1,.25+i*.19).toFixed(2)})`,i*dl,0,dl,L);
+for(const c of[0,L-1.5])B('rgba(4,3,7,.55)',0,c,T,1.5);
+for(const c of[-2,L]){B(fr[1],0,c,T,2);B(fr[0],0,c<0?-.5:L,T,.5);for(let i=1;i<4;i++)B('#07050a',i*T/4,c,.5,2);B(fr[1],-1,c-.5,3,3);B(fr[0],-1,c-.5,.5,3)}
+if(v&&b<0)for(const c of[0,1,2,3]){const q=4-c;B(fr[1],T-3-c,0,1,q);B(fr[1],T-3-c,L-q,1,q)}
+if(v&&b<0){B(fr[1],T-2,-2,2,L+4);B(fr[0],T-2.5,4,.5,L-8)}
+if(lk&&!wat){const q=DBAR[thIx(r.th)];for(let c=1;c<L-1;c+=3){B(q[0],1,c,T-3,1.5);B(q[1],1,c,T-3,.5)}B(q[0],4,0,1.5,L);B(q[0],T-6,0,1.5,L)}};
+door(nb(r,0,-1),0,-1);door(nb(r,0,1),0,1);door(nb(r,-1,0),-1,0);door(nb(r,1,0),1,0)}
+
 function bolt(x1,y1,x2,y2,c){let x=x1,y=y1;const n=Math.max(4,Math.round(Math.hypot(x2-x1,y2-y1)/8));for(let i=1;i<=n;i++){const t=i/n,e=i===n?0:1,a=x1+(x2-x1)*t+rnd(-4,4)*e,b=y1+(y2-y1)*t+rnd(-4,4)*e;pxL(x+.5,y+.5,a+.5,b+.5,'#8a4a14',.5);pxL(x,y,a,b,c,i%2?1:.5);if(e&&Math.random()<.35)pxL(a,b,a+rnd(-6,6),b+rnd(-6,6),'#ffa02a',.5);x=a;y=b}}
 function draw(){
 if(!S){idle();return}
@@ -3178,7 +3189,7 @@ for(const e of r.en)if(e.t==='guard')light(e.x,e.y+6,e.beamOn?90:55,.8,[90,240,2
 if(r.weye)light(r.weye.x,r.weye.y+26,30,.35+.5*r.weye.op);for(const g of r.glows||[])light(g.x,g.y,12+Math.sin(S.t*2+g.s)*3,.45,MKO);
 for(const g of r.rituals||[])if(g.glow>.05)light(g.x,g.y,Math.max(g.R[2],g.R[3])/3,.75*g.glow);
 for(const p of r.obs)if(p.lt||p.burn>0)light(p.x,p.y-p.R[3]/4,(p.lt?46:28)+Math.sin(S.t*9+p.x)*2,.85,MKO);
-mkRoomLights(r,light);cx.imageSmoothingEnabled=true;if(!mkTint(r,camX,camY))cx.drawImage(lc,camX,camY,VW,VH);cx.imageSmoothingEnabled=false;glwDark();mkBloom(r,camX,camY);mkDoors(r);mkOver(r);mrOver(r);if(r.th&&r.th.water){cx.fillStyle='rgba(0,36,56,.12)';cx.fillRect(camX,camY,VW,VH)}
+mkRoomLights(r,light);cx.imageSmoothingEnabled=true;if(!mkTint(r,camX,camY))cx.drawImage(lc,camX,camY,VW,VH);cx.imageSmoothingEnabled=false;glwDark();mkBloom(r,camX,camY);mkOver(r);mrOver(r);if(r.th&&r.th.water){cx.fillStyle='rgba(0,36,56,.12)';cx.fillRect(camX,camY,VW,VH)}
 if(mad){const a=(35-P.san)/35*.45*(.7+.3*Math.sin(S.t*3));const g=cx.createRadialGradient(camX+VW/2,camY+VH/2,40,camX+VW/2,camY+VH/2,200);g.addColorStop(0,'rgba(120,0,10,0)');g.addColorStop(1,`rgba(120,0,10,${a})`);cx.fillStyle=g;cx.fillRect(camX,camY,VW,VH)}
 if(S.flash>0){cx.fillStyle=`rgba(160,10,20,${S.flash*.8})`;cx.fillRect(camX,camY,VW,VH)}
 drawKickUI();
