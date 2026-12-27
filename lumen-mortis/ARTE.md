@@ -275,3 +275,9 @@ Tutto solo estetico (blocco `IL MONDO REAGISCE` in `lm.html`): niente danni, rum
 - In `speciali.png`, sotto le sei file degli arredi: cerchio rituale (184x104) e sua luce accanto, uno per piano; poi sei tappeti (140x70). Indice di `THEMES`.
 - La luce (`r.rite`, in `mkUnder`) respira piano, cresce quando il giocatore si avvicina e si spegne a evento finito. Solo aspetto.
 - I cerchi della Carne (`CR_circle`) hanno le stesse misure e la stessa area sensibile di prima.
+
+## 14. Luce propria degli oggetti
+
+- `art/bagliori.png` ha le stesse misure e gli stessi riquadri di `atlas.png`, ma contiene solo i punti che si accendono (crepe, orbite, braci, coralli) nel colore `acc` del piano. Se si sposta o si ridisegna uno sprite nell'atlante, va rifatto anche il suo bagliore.
+- `glwDraw` disegna la luce sotto il buio, `glwDark` la ripassa sopra il buio. Intensita' bassa da lontano, piena accanto; un oggetto scheggiato o rotto resta spento.
+- Casse, vasi, barili, bauli e oro non hanno luce: sono cose comuni, e il barile non deve tradire il mimico.
