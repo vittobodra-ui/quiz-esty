@@ -281,3 +281,9 @@ Tutto solo estetico (blocco `IL MONDO REAGISCE` in `lm.html`): niente danni, rum
 - `art/bagliori.png` ha le stesse misure e gli stessi riquadri di `atlas.png`, ma contiene solo i punti che si accendono (crepe, orbite, braci, coralli) nel colore `acc` del piano. Se si sposta o si ridisegna uno sprite nell'atlante, va rifatto anche il suo bagliore.
 - `glwDraw` disegna la luce sotto il buio, `glwDark` la ripassa sopra il buio. Intensita' bassa da lontano, piena accanto; un oggetto scheggiato o rotto resta spento.
 - Casse, vasi, barili, bauli e oro non hanno luce: sono cose comuni, e il barile non deve tradire il mimico.
+
+## 15. L'Informe (boss dell'Abisso, fase 2)
+
+- `shoggoth.png`: celle 199x126, fila 0 `idle`, fila 1 `furia` (sotto meta' vita: squarcio con occhio gigante). `shoggoth_g.png` ha le stesse celle e contiene solo la luce di occhi e crepe, disegnata sopra il buio da `infGlow`.
+- L'iride e' disegnata dal codice (`infEye`): segue il giocatore, si spalanca durante lo sguardo, sbatte ogni tanto.
+- La trasformazione (`e.furT`) e' solo aspetto: tempi, danni e vita non cambiano.
