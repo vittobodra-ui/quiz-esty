@@ -287,3 +287,11 @@ Tutto solo estetico (blocco `IL MONDO REAGISCE` in `lm.html`): niente danni, rum
 - `shoggoth.png`: celle 199x126, fila 0 `idle`, fila 1 `furia` (sotto meta' vita: squarcio con occhio gigante). `shoggoth_g.png` ha le stesse celle e contiene solo la luce di occhi e crepe, disegnata sopra il buio da `infGlow`.
 - L'iride e' disegnata dal codice (`infEye`): segue il giocatore, si spalanca durante lo sguardo, sbatte ogni tanto.
 - La trasformazione (`e.furT`) e' solo aspetto: tempi, danni e vita non cambiano.
+
+## 16. Abiti: reliquie e sinergie addosso
+
+- `heroFit()` legge `S.items`, `S.rsyn` e `S.G.syn` e riempie `HF`; gli id delle sinergie hanno prefisso `s_` (reliquie) e `w_` (arma). `HF` nullo = personaggio base (scelta della classe).
+- Pezzi fermi: `fitBack` (schiena), `fitBoot`, `fitBody` (torso, collo, cintura), `fitTop` (spalle), `fitHat`, `fitFace`; avambraccio in `armImg`. Pezzi animati: `heroFx` (z=0 dietro, z=1 davanti).
+- Un solo copricapo alla volta: vince l'ultimo trovato (`HATS`). Corna, maschere e cappuccio della classe restano riconoscibili.
+- Una reliquia nuova deve avere qui il suo disegno. Solo aspetto: nessun effetto su misure, colpi o statistiche.
+- Ritratto in pausa: `meCard`.
