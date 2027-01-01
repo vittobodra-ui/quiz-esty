@@ -89,7 +89,7 @@ function creaSuoni(AC, OUT, leggero) {
   }
   const anello = (n, dest) => { const s = AC.createBufferSource(), g = AC.createGain(); s.buffer = buf(n); s.loop = true; g.gain.value = 0; s.connect(g); g.connect(dest); s.start(0, Math.random() * s.buffer.duration); return { s, g }; }, va = (q, v, t = .06) => q.setTargetAtTime(v, AC.currentTime, t);
   const spegni = a => { if (!a) return; va(a.g.gain, 0, .05); const s = a.s; setTimeout(() => { try { s.stop(); a.g.disconnect(); } catch (e) { } }, 400); };
-  const TIPO = { cinquina: 'cinquina', sport: 'sport', moto: 'moto', scooter: 'scooter', ape: 'ape', furgone: 'diesel', suv: 'diesel', bus: 'grosso', rumenta: 'grosso', tram: 'tram' };
+  const TIPO = { cinquina: 'cinquina', sport: 'sport', moto: 'moto', scooter: 'scooter', ape: 'ape', furgone: 'diesel', suv: 'diesel', bolide: 'sport', lunga: 'sport', cascina: 'diesel', bus: 'grosso', rumenta: 'grosso', tram: 'tram' };
   // il mio motore: due strati, regime basso e alto, che si danno il cambio
   let io = null; const mf = AC.createBiquadFilter(), mg = AC.createGain(); mf.type = 'lowpass'; mf.frequency.value = 900; mg.gain.value = 0; mf.connect(mg); mg.connect(OUT);
   function motore(a, giri, gas, vv, stacco) { const k = a ? TIPO[a.tipo] || 'auto' : null; if (io?.k != k) { if (io) { spegni(io.l); spegni(io.h); } io = k && { k, l: anello(k == 'tram' ? 'mot:tram' : 'mot:' + k + 'l', mf), h: k == 'tram' ? null : anello('mot:' + k + 'h', mf) }; } if (!io) return va(mg.gain, 0, .05); if (k == 'tram') { va(io.l.s.playbackRate, .35 + vv * .085); va(io.l.g.gain, cl(.12 + vv * .05, 0, .8)); va(mf.frequency, 700 + vv * 90); va(mg.gain, .5); return; }

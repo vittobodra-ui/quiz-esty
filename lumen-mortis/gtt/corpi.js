@@ -10,7 +10,7 @@ vec4 leggi(float c){return texelFetch(tOs,ivec2(int(c+.5),int(aRiga+.5)),0);}
 mat4 osso(float b){vec4 a=leggi(b*3.),c=leggi(b*3.+1.),d=leggi(b*3.+2.);return mat4(a.x,c.x,d.x,0.,a.y,c.y,d.y,0.,a.z,c.z,d.z,0.,a.w,c.w,d.w,1.);}
 vec3 forma(vec3 p,inout vec3 n){vec4 m=leggi(51.),e=leggi(52.),v=leggi(53.),so=leggi(54.);
 if(aPar<.5){float k=smoothstep(1.13,.93,p.y);p.xz+=so.xy*k*.20;p.xz*=1.+k*(.045+so.w*.03*(1.+sin(atan(p.x,p.z)*3.+so.z*3.)));}
-else if(aPar>2.5&&aPar<3.5){float k=smoothstep(.80,.55,p.y)*smoothstep(.10,.25,p.y);p.z+=k*so.w*.0075*sin(p.y*34.+so.z*4.+sign(p.x)*1.5);}
+else if(aPar<1.5){if(leggi(34.).w<.07){float s=p.x<0.?-1.:1.;vec2 d=vec2(.352274,-.935897),q=vec2(p.x*s-.178,p.y-1.415);float l=dot(q,d);vec2 r=q-d*l;float k=mix(.90,.70,smoothstep(-.02,.16,l));q=d*l+r*k;p.x=(.178+q.x)*s;p.y=1.415+q.y;p.z*=mix(.92,.72,smoothstep(-.02,.16,l));}}else if(aPar>2.5&&aPar<3.5){float k=smoothstep(.80,.55,p.y)*smoothstep(.10,.25,p.y);p.z+=k*so.w*.0075*sin(p.y*34.+so.z*4.+sign(p.x)*1.5);}
 else if(aPar>6.5){float k=smoothstep(1.66,1.42,p.y);p.x+=so.x*k*1.15;p.z+=(p.z<0.?min(so.y,.012):so.y*.35)*k*1.25;p.y+=abs(so.y)*k*.22;p.x+=k*so.w*.007*sin(p.y*40.+so.z*5.);}if(aPar>7.5)p+=normalize(n)*.008;if(aPar>4.5&&aPar<5.5){float ax=abs(p.x),lb=smoothstep(1.578,1.590,p.y),fr=smoothstep(.03,.075,p.z);
 p.y-=v.x*fr*(1.-smoothstep(1.6009,1.6035,p.y))*smoothstep(1.525,1.556,p.y)*(.0105*mix(1.,1.-smoothstep(.009,.0235,ax),lb));p.y+=v.x*.0022*fr*smoothstep(1.602,1.606,p.y)*(1.-smoothstep(1.612,1.624,p.y))*(1.-smoothstep(.012,.028,ax));
 float co=exp(-pow((ax-.024)/.010,2.)-pow((p.y-1.602)/.012,2.))*fr;p.y+=.0042*v.y*co;p.x+=sign(p.x)*.0022*v.y*co;float ci=exp(-pow((p.y-1.697)/.010,2.))*fr;p.y+=ci*(v.z>0.?.0050*v.z:.0052*v.z*(1.-smoothstep(.006,.036,ax)));}
