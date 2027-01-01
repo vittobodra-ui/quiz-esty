@@ -65,7 +65,7 @@ const sulPonte = (x, z) => dVia(x, z, PONTE) < 12;
 let inAcqua2 = null;
 const inAcquaC = (x, z) => dentro(x, z, FIUME) && !sulPonte(x, z) && !(MOLO.on && sulMolo(x, z));
 function inAcqua(x, z) { return x > 680 && inAcqua2 ? inAcqua2(x, z) : inAcquaC(x, z); }
-const viaVicina = (x, z) => { if (dentro(x, z, CAST.reale)) return 'Piazzetta Reale'; if (dentro(x, z, CAST.piazza)) return 'Piazza Castello'; if (MOLO.on && moloQ(x, z) < -1) return 'Murazzi del Po'; if (dentro(x, z, PIAZZA)) return VIE[1].nome; if (dentro(x, z, PIAZZA_GM)) return 'Piazza Gran Madre di Dio'; let m = 40, n = ''; for (const v of VIE) { const d = dVia(x, z, v) - v.w / 2; if (d < m) { m = d; n = v.nome; } } return n || 'Torino'; };
+const viaVicina = (x, z) => { if (dentro(x, z, CAST.reale)) return 'Piazzetta Reale'; if (dentro(x, z, CAST.piazza)) return 'Piazza Castello'; if (inSanCarlo(x, z)) return 'Piazza San Carlo'; { const q = x < -900 && (luogoPN(x, z) || luogoPS(x, z)); if (q) return q; } if (MOLO.on && moloQ(x, z) < -1) return 'Murazzi del Po'; if (dentro(x, z, PIAZZA)) return VIE[1].nome; if (dentro(x, z, PIAZZA_GM)) return 'Piazza Gran Madre di Dio'; let m = 40, n = ''; for (const v of VIE) { const d = dVia(x, z, v) - v.w / 2; if (d < m) { m = d; n = v.nome; } } return n || 'Torino'; };
 
 const SEME = 1687215573; let _s = 7; const rnd = () => (_s = (_s * 16807) % 2147483647) / 2147483647;
 const pick = a => a[rnd() * a.length | 0];
@@ -188,7 +188,7 @@ function creaMondo(scene) { let castelloAPosto;
     else if (v.w >= 13) { for (let s = 14; s < L - 14; s += 8) lin(at(s, 0), at(s + 4, 0), .18, bianco); if (L > 70) for (const [s, d] of [[L - 30, 1], [30, -1]]) { const o = d * v.w * .2, P3 = (k, z) => { const p = at(s + d * k, o + z); return [p[0], 0, p[1]]; }; if (VIE.some(w => w != v && dVia(...at(s, o), w) < w.w / 2 + 3)) continue; lin(at(s, o), at(s + d * 2.4, o), .2, bianco); b.tri(P3(2.3, -.5), P3(2.3, .5), P3(4, 0), [0, 0], [1, 0], [0, 1], bianco); } }
     if (L > 45 && v.tipo != 'x') for (const s of [15, L - 18]) if (!VIE.some(o => o != v && dVia(...at(s, 0), o) < o.w / 2 + 2)) for (let o = -v.w / 2 + 1; o < v.w / 2 - 1; o += 1.1) lin(at(s, o), at(s + 3, o), .55, bianco);
   }
-  castelloAPosto = () => castelloSuolo({ poli, nastro, strato, orienta });
+  castelloAPosto = () => { castelloSuolo({ poli, nastro, strato, orienta }); sanCarloSuolo({ poli, nastro, strato }); portaNuovaSuolo({ poli, nastro, strato }); portaSusaSuolo({ poli, nastro, strato }); };
   // strisce blu dei parcheggi, stop, tombini e caditoie
   const blu = hex(0x4f7fb5), gh = hex(0x3c3a39), gh2 = hex(0x63605c); let kt = 0; for (const v of VIE) { if (v.tipo == 'x') continue; for (let i = 1; i < v.p.length; i++) { const [a, c] = [v.p[i - 1], v.p[i]], L = Math.hypot(c[0] - a[0], c[1] - a[1]), u = [(c[0] - a[0]) / L, (c[1] - a[1]) / L], at = (s, o) => [a[0] + u[0] * s - u[1] * o, a[1] + u[1] * s + u[0] * o], incr = p => VIE.some(o => o != v && dVia(...p, o) < o.w / 2 + 5); if (v.tipo != 'p' && v.tipo != 'x' && !/^Ponte/.test(v.nome)) for (const s of [-1, 1]) { const o = s * (v.w / 2 - 2.05); for (let q = 20; q < L - 24; q += 5.4) { if (incr(at(q, o)) || incr(at(q + 5.4, o))) continue; lin(at(q, o), at(q + 5.4, o), .1, blu); lin(at(q, o), at(q, s * (v.w / 2 - .5)), .1, blu); } } for (let q = 13; q < L - 8; q += 24) { const o = ((kt++ * 7) % 5 - 2) * v.w * .09, [x, z] = at(q, o), g = (r, k) => { for (let j = 1; j < 9; j++) b.tri([x, 0, z], [x + Math.cos(j * Math.PI / 4) * r, 0, z + Math.sin(j * Math.PI / 4) * r], [x + Math.cos((j - 1) * Math.PI / 4) * r, 0, z + Math.sin((j - 1) * Math.PI / 4) * r], [0, 0], [0, 0], [0, 0], k); }; g(.44, gh); if (!LEGGERO) { g(.36, gh2); g(.2, gh); } for (const s of [-1, 1]) { const e = s * (v.w / 2 - .75); lin(at(q + 6, e), at(q + 6.7, e), .4, gh); } } } }
   strato(b, null); castelloAPosto();
@@ -220,7 +220,7 @@ function creaMondo(scene) { let castelloAPosto;
     for (let i = 1; i < v.p.length; i++) { const a = v.p[i - 1], c = v.p[i], L = Math.hypot(c[0] - a[0], c[1] - a[1]), u = [(c[0] - a[0]) / L, (c[1] - a[1]) / L]; for (const s of [-1, 1]) for (let q = 0; q < L;) { const w = giro[0], o = s * (v.w / 2 + 2.6), x = a[0] + u[0] * (q + w / 2) - u[1] * o, z = a[1] + u[1] * (q + w / 2) + u[0] * o; const est = x > P(900, 0)[0] && z > P(0, 500)[1]; if (prova(x, z, [u[1] * s, -u[0] * s], w, giro[1], por ? 4 : (est ? 2 : 3) + (rnd() * 3 | 0), por ? crema : pick(COL), por)) q += w; else q += 3; } }
   }
   if (typeof costruisciColli == 'function') costruisciColli({ palazzo, cb, COL, TETTI, crema, scene, posti });
-  const lamC = []; castelloPalazzi({ palazzo, posti, crema, COL, lam2: lamC }); const blocchi = finePalazzi();
+  const lamC = []; castelloPalazzi({ palazzo, posti, crema, COL, lam2: lamC }); sanCarloPalazzi({ palazzo, posti, prova, crema, COL, lam2: lamC }); const blocchi = finePalazzi();
   const mo = new THREE.Mesh(ombre.geo(), new THREE.MeshBasicMaterial({ color: 0x1d2548, transparent: true, opacity: .36, depthWrite: false, side: THREE.DoubleSide, stencilWrite: true, stencilRef: 1, stencilFunc: THREE.NotEqualStencilFunc, stencilZPass: THREE.ReplaceStencilOp })); mo.renderOrder = -1; mo.frustumCulled = false; scene.add(mo);
 
   // ---- monumenti
@@ -252,7 +252,7 @@ function creaMondo(scene) { let castelloAPosto;
   for (const q of PARCHI) { const xs = q.map(p => p[0]), zs = q.map(p => p[1]), x0 = Math.min(...xs), z0 = Math.min(...zs), W = Math.max(...xs) - x0, H = Math.max(...zs) - z0; for (let i = 0; i < W * H / 330; i++) { const x = x0 + rnd() * W, z = z0 + rnd() * H; if (dentro(x, z, q) && ok(x, z)) alb.push([x, z, .85 + rnd() * .6, rnd() * 6]); } }
   for (const s of [-1, 1]) for (let q = 30; q < PM.L; q += 28) lam2.push(piazzaPt(q, s * 17)); for (const s of [-1, 1]) for (let q = 12; q < pL; q += 24) lam2.push([pa[0] + pu[0] * q - pu[1] * s * 11.6, pa[1] + pu[1] * q + pu[0] * s * 11.6]);
   for (const [x, z, s] of alb) ombra(Array.from({ length: 8 }, (_, i) => [x - okx * 3.4 * s + Math.cos(i * .785) * 2.3 * s, z - okz * 3.4 * s + Math.sin(i * .785) * 2.3 * s]), 4.6 * s);
-  lam2.push(...lamC); castelloMonumenti(scene, ombra); mo.geometry.dispose(); mo.geometry = ombre.geo();
+  lam2.push(...lamC); castelloMonumenti(scene, ombra); sanCarloMonumenti(scene, ombra); portaNuovaMonumenti(scene, ombra); portaSusaMonumenti(scene, ombra); mo.geometry.dispose(); mo.geometry = ombre.geo();
   const TORET = [piazzaPt(150, -36), piazzaPt(300, 36), P(910, 640), P(739, 295.4), P(442.7, 574.6), P(1120, 480), P(1105, 145), P(395, 185)];
   ist(unisci([[new THREE.BoxGeometry(.6, 1.15, .45), 0x1f6b45, 0, .57, 0], [new THREE.CylinderGeometry(.32, .36, .2, 10), 0x1a5a3a, 0, 1.22, 0], [new THREE.BoxGeometry(.3, .32, .4), 0x2a8156, 0, .88, .34], [new THREE.BoxGeometry(.55, .08, .1), 0x2a8156, 0, 1.03, .32], [new THREE.CylinderGeometry(.34, .28, .22, 10), 0x1a5a3a, 0, .11, .6]]), TORET.map(p => [...p, 1.25, 0]));
 
