@@ -1,0 +1,4 @@
+three.js r160 - licenza MIT - https://threejs.org
+Caratteri Anton e Barlow Condensed - SIL Open Font License 1.1 - https://openfontlicense.org
+Movimenti: mocap.cs.cmu.edu (Carnegie Mellon University)
+Mappa: (c) OpenStreetMap contributors, ODbL

@@ -3,31 +3,39 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Lumen Mortis</title>
+<title>Lumen Mortis e Gran Theft Torino</title>
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#07050a">
 <link rel="icon" href="icon192.png">
 <link rel="apple-touch-icon" href="icon192.png">
 <style>
+@font-face{font-family:Anton;src:url(gtt/anton-400.woff2) format("woff2")}
 *{box-sizing:border-box;margin:0}
 html,body{height:100%;background:radial-gradient(circle at 50% 35%,#3a0c14,#07050a 70%);color:#e9dcc4;font-family:Georgia,'Times New Roman',serif}
 body{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2.2vh;padding:max(16px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) max(16px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left));text-align:center}
-img.logo{width:min(22vh,120px);image-rendering:pixelated}
-h1{font-family:'UnifrakturMaguntia','Old English Text MT',Georgia,serif;font-weight:400;font-size:clamp(38px,9vh,76px);line-height:1;text-shadow:0 0 22px #a3121c}
-.games{display:flex;gap:16px;flex-wrap:wrap;justify-content:center}
-a.g{display:block;width:min(42vw,300px);padding:16px 18px;border:1px solid #c49b4b;background:#1a0a0edd;color:#e9dcc4;text-decoration:none;border-radius:6px}
-a.g:active,a.g:hover,a.g:focus{background:#3a1218;outline:2px solid #ffd27a}
-a.g b{display:block;font-size:clamp(20px,4.5vh,28px);color:#ffd27a}
-a.g span{display:block;font-size:clamp(13px,2.6vh,16px);color:#cdbfa6;margin-top:4px}
+h1{font-weight:400;font-size:clamp(22px,5.5vh,36px);line-height:1.1}
+.games{display:flex;gap:16px;justify-content:center;width:100%}
+a.g{display:flex;flex-direction:column;flex:1 1 0;min-width:0;max-width:min(420px,84vh);border:1px solid #c49b4b;background:#1a0a0e;color:#e9dcc4;text-decoration:none;border-radius:6px;overflow:hidden}
+a.g:active,a.g:hover,a.g:focus{outline:3px solid #ffd27a}
+a.g img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+a.lm img{image-rendering:pixelated}
+a.g div{padding:10px 14px 12px}
+a.g b{display:block;font-weight:400;font-size:clamp(22px,6vh,34px);line-height:1.15}
+a.lm b{font-family:'UnifrakturMaguntia','Old English Text MT',Georgia,serif;color:#ff5a5f}
+a.gt{border-color:#3d5a86;background:#12233f;color:#dfe8f5}
+a.gt b{font-family:Anton,Impact,sans-serif;color:#ffc928}
+a.g span{display:block;font-size:clamp(13px,3.2vh,16px);margin-top:2px}
+a.gt span{font-family:system-ui,sans-serif}
+@media(orientation:portrait){.games{flex-direction:column;align-items:center}a.g{flex:none;width:100%;max-width:min(420px,56vh)}}
 #st{font-size:14px;color:#c49b4b;min-height:1.4em}
 #how{font-size:13px;color:#9a8c78;max-width:560px}
 </style>
 </head>
 <body>
-<img class="logo" src="icon192.png" alt="">
-<h1>Lumen Mortis</h1>
+<h1>Scegli il gioco</h1>
 <div class="games">
- <a class="g" href="lm.html"><b>Lumen Mortis</b><span>Gioca</span></a>
+ <a class="g lm" href="lm.html"><img src="scelta_lm.jpg" alt=""><div><b>Lumen Mortis</b><span>Roguelike gotico a vapore</span></div></a>
+ <a class="g gt" href="gtt/index.html"><img src="scelta_gtt.jpg" alt=""><div><b>Gran Theft Torino</b><span>Torino in 3D, a mondo aperto</span></div></a>
 </div>
 <div id="st"></div>
 <div id="how"></div>
@@ -35,7 +43,7 @@ a.g span{display:block;font-size:clamp(13px,2.6vh,16px);color:#cdbfa6;margin-top
 {const st=document.getElementById('st'),how=document.getElementById('how');
 const standalone=matchMedia('(display-mode: fullscreen)').matches||matchMedia('(display-mode: standalone)').matches;
 if(!standalone)how.textContent='Per averlo come app: menu di Chrome (⋮) → "Aggiungi a schermata Home" o "Installa app".';
-async function check(){try{const files=await (await fetch('files.json')).json();const c=await caches.open('lumen-v52');let n=0;for(const f of files)if(await c.match(f))n++;
+async function check(){try{const files=await (await fetch('files.json')).json();const c=await caches.open('lumen-v53');let n=0;for(const f of files)if(await c.match(f))n++;
  if(n>=files.length){st.textContent='✓ Pronto per giocare offline';return}st.textContent='Download per l\'uso offline: '+Math.round(100*n/files.length)+'%';setTimeout(check,1000)}catch(e){st.textContent=''}}
 if('serviceWorker'in navigator&&(location.protocol==='https:'||location.hostname==='localhost')){navigator.serviceWorker.addEventListener('controllerchange',()=>{if(!window.__rl){window.__rl=1;location.reload()}});navigator.serviceWorker.register('sw.js').then(()=>check()).catch(()=>{st.textContent=''})}
 /* controller: frecce/levetta scelgono, A/B aprono */
