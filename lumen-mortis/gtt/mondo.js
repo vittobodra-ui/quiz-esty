@@ -77,6 +77,9 @@ function addBox(x, z, hw, hd, t) { // t = asse lungo hw
   for (let i = Math.floor((x - r) / CEL); i <= Math.floor((x + r) / CEL); i++) for (let j = Math.floor((z - r) / CEL); j <= Math.floor((z + r) / CEL); j++) { const k = gk(i, j); GR.has(k) ? GR.get(k).push(b) : GR.set(k, [b]); }
   return b;
 }
+// pianta tonda: n rettangoli ruotati
+const tondo = (x, z, r, t, n = 4) => { const a0 = Math.atan2(t[1], t[0]), p = Math.PI / n / 2; for (let i = 0; i < n; i++) { const a = a0 + i * Math.PI / n; addBox(x, z, r * Math.cos(p), r * Math.sin(p) * 1.02, [Math.cos(a), Math.sin(a)]); } };
+let ALTRI_URTI = null; // tronchi dei boschi in collina, caricati a tessere
 // spinge fuori un cerchio; ritorna la normale o null
 function urta(o, r) {
   let hit = null;
@@ -92,7 +95,7 @@ function urta(o, r) {
       const nx = ea * b.tx - ec * b.tz, nz = ea * b.tz + ec * b.tx; o.x += nx * push; o.z += nz * push; hit = [nx, nz];
     }
   }
-  return hit;
+  return ALTRI_URTI && ALTRI_URTI(o, r) || hit;
 }
 const pieno = (x, z) => { const l = GR.get(gk(Math.floor(x / CEL), Math.floor(z / CEL))); if (l) for (const b of l) { const dx = x - b.x, dz = z - b.z; if (Math.abs(dx * b.tx + dz * b.tz) < b.hw && Math.abs(-dx * b.tz + dz * b.tx) < b.hd) return true; } return false; };
 
@@ -278,6 +281,18 @@ function creaGrafo() {
     ts.sort((a, b) => a - b); let pr = null; for (const t of ts) { const n = nodo(s.a[0] + dx * t, s.a[1] + dz * t); if (pr !== null && n != pr && !N[pr].e.some(e => e.b == n)) { N[pr].e.push({ a: pr, b: n, w: s.v.w }); N[n].e.push({ a: n, b: pr, w: s.v.w }); E.push(N[pr].e[N[pr].e.length - 1]); } pr = n; }
   }
   return { N, E };
+}
+// dove due incroci vicini sono stati fusi il percorso può tagliare un palazzo: lo si riporta sulla mezzeria della via
+function mezzeria(G, vie) {
+  const cam = v => { const s = [0]; for (let i = 1; i < v.p.length; i++) s.push(s[i - 1] + Math.hypot(v.p[i][0] - v.p[i - 1][0], v.p[i][1] - v.p[i - 1][1])); return s; };
+  const proj = (v, s, x, z) => { let b = [1e9, 0]; for (let i = 1; i < v.p.length; i++) { const a = v.p[i - 1], c = v.p[i], dx = c[0] - a[0], dz = c[1] - a[1], L2 = dx * dx + dz * dz || 1, t = Math.max(0, Math.min(1, ((x - a[0]) * dx + (z - a[1]) * dz) / L2)), d = Math.hypot(x - a[0] - dx * t, z - a[1] - dz * t); if (d < b[0]) b = [d, s[i - 1] + Math.sqrt(L2) * t]; } return b; };
+  const su = (v, s, q) => { let i = 1; while (i < s.length - 1 && s[i] < q) i++; const t = (q - s[i - 1]) / (s[i] - s[i - 1] || 1); return [v.p[i - 1][0] + (v.p[i][0] - v.p[i - 1][0]) * t, v.p[i - 1][1] + (v.p[i][1] - v.p[i - 1][1]) * t]; };
+  const male = (A, B, w) => { const L = Math.hypot(B.x - A.x, B.z - A.z), ux = (B.x - A.x) / L, uz = (B.z - A.z) / L, o = w * .2; let n = 0; for (let q = 0; q < L; q++) { const x = A.x + ux * q - uz * o, z = A.z + uz * q + ux * o; if (pieno(x - uz * .9, z + ux * .9) || pieno(x + uz * .9, z - ux * .9)) return true; if (vie.every(v => dVia(x, z, v) > v.w / 2 + .6)) n++; } return n > 6; };
+  const n0 = G.N.length; for (let i = 0; i < n0; i++) for (const e of [...G.N[i].e]) { if (e.b < i || e.b >= n0) continue; const A = G.N[i], B = G.N[e.b]; if (!vie.some(v => dVia(A.x, A.z, v) < 30) || !(male(A, B, e.w) || male(B, A, e.w))) continue;
+    let m = null; for (const v of vie) { const s = cam(v), a = proj(v, s, A.x, A.z), b = proj(v, s, B.x, B.z), d = a[0] + b[0]; if (Math.abs(a[1] - b[1]) > 20 && (!m || d < m.d)) m = { v, s, a: a[1], b: b[1], d }; } if (!m || m.d > 40) continue;
+    const g = Math.sign(m.b - m.a), D = Math.abs(m.b - m.a), t = [Math.min(14, D / 3), D - Math.min(14, D / 3)]; for (const q of m.s) { const k = (q - m.a) * g; if (k > t[0] + 8 && k < t[1] - 8) t.push(k); } t.sort((a, b) => a - b);
+    G.N[i].e = G.N[i].e.filter(q => q.b != e.b); G.N[e.b].e = G.N[e.b].e.filter(q => q.b != i); G.E = G.E.filter(q => !(q.a == i && q.b == e.b || q.a == e.b && q.b == i)); let pr = i; const lega = n => { const k = { a: pr, b: n, w: e.w }; G.N[pr].e.push(k); G.N[n].e.push({ a: n, b: pr, w: e.w }); G.E.push(k); pr = n; }; for (const k of t) { const p = su(m.v, m.s, m.a + g * k); G.N.push({ x: p[0], z: p[1], e: [] }); lega(G.N.length - 1); } lega(e.b); }
+  return G;
 }
 // ---- campo di flusso: porta polizia e navigatore a destinazione aggirando i palazzi
 const FC = 5; let FW = 0, FH = 0;
