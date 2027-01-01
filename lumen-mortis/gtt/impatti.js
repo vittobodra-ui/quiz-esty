@@ -70,7 +70,7 @@ function creaImpatti(A) {
   const LEG = [[0, 1], [2, 3], [0, 2], [1, 3], [0, 3], [1, 2], [4, 2], [4, 3], [2, 5], [5, 7], [3, 6], [6, 8], [0, 9], [9, 11], [1, 10], [10, 12]].map(([a, b]) => [a, b, Math.hypot(...P0[a].map((q, i) => q - P0[b][i]))]), MIN = [[4, 0, .66], [4, 1, .66], [9, 10, .13], [11, 12, .13], [11, 0, .38], [12, 1, .38], [7, 2, .2], [8, 3, .2], [9, 2, .34], [10, 3, .34], [7, 0, .13], [8, 1, .13], [5, 0, .22], [6, 1, .22]];
   const MAXR = lieve ? 5 : 11, vivi = [], hF = 1 / 90;
   function cadi(p) {
-    p.alz = null; if (vivi.length >= MAXR) { let o = vivi.find(q => q.rag.fermo) || (p == IO ? vivi.find(q => q != IO) : null); if (!o) return; fine(o, true); }
+    p.alz = null; for (let i = vivi.length - 1; i >= 0; i--) if (!vivi[i].rag || vivi[i] == p && !p.rag) vivi.splice(i, 1); if (vivi.length >= MAXR) { let o = vivi.find(q => q.rag.fermo) || (p == IO ? vivi.find(q => q != IO) : null); if (!o) return; fine(o, true); }
     const s = p.alt || 1, c = Math.cos(p.h), q = Math.sin(p.h), g = segnaQ(p.x, p.z) + (p.y || 0), v = p.urtoV, vv = v ? Math.hypot(v.vx, v.vz) : 0, k = vv > 15 ? 15 / vv : 1, alto = v && SPEC[v.tipo] && SPEC[v.tipo].prof[SPEC[v.tipo].prof.length - 2][1] > 1.15, f = Math.sin(p.fa || 0) * Math.min(1, (p.v || 0) / 3), pt = [];
     P0.forEach(([x, y, z], i) => { if (i > 8) z += (i % 2 ? 1 : -1) * f * (i > 10 ? .3 : .16) * -1; const X = p.x + (x * c + z * q) * s, Z = p.z + (-x * q + z * c) * s; let vx = p.vx || 0, vy = p.vy || 0, vz = p.vz || 0; if (v) { const w = alto ? .92 : y < .6 ? 1 : y < 1 ? .8 : .28; vx = v.vx * k * w; vz = v.vz * k * w; vy = alto ? 1 : y < 1 ? Math.min(3.4, vv * .2) : .6; } else { const w = .75 + y * .22; vx *= w; vz *= w; } const j = () => (Math.random() - .5) * .9; pt.push({ x: X, y: g + y * s, z: Z, px: X - (vx + j()) * hF, py: g + y * s - (vy + j() * .5) * hF, pz: Z - (vz + j()) * hF }); });
     p.rag = { pt, s, t: 0, acc: 0, fermo: false, q: 0, mat: null, su: 0, v0: v }; p.vx = p.vz = p.vy = 0; p.y = 0; p.urtoV = null; p.ragM = null; vivi.push(p);
@@ -113,7 +113,7 @@ function creaImpatti(A) {
   function corpi(dt) {
     for (let i = inPiedi.length - 1; i >= 0; i--) { const p = inPiedi[i]; if (!p.rag?.alz || p.dentro || p != IO && !PE.includes(p)) { p.alz = null; if (p.rag?.alz) p.rag = null; inPiedi.splice(i, 1); continue; } if (p.urtoV || p.hp <= 0 || p.nasc || Math.hypot(p.vx || 0, p.vz || 0) > 2.4) { p.alz = p.rag = null; p.cad = Math.max(p.cad, p.hp <= 0 ? 9 : 1.4); p.y = 0; inPiedi.splice(i, 1); continue; } if (alzaPasso(p, dt)) inPiedi.splice(i, 1); }
     for (const p of PE) if (!(p.cad > 0)) p.ragO = false; else if (!p.rag && !p.dentro && !p.ragO && (p.urtoV || Math.hypot(p.vx || 0, p.vz || 0, (p.vy || 0) * .5) > 2.4)) cadi(p);
-    for (let i = vivi.length - 1; i >= 0; i--) { const p = vivi[i]; if (p != IO && !PE.includes(p)) { vivi.splice(i, 1); p.rag = null; continue; } if (!(p.cad > 0) || p.dentro) { p.rag = null; p.ragO = false; vivi.splice(i, 1); continue; } simula(p, dt); if (!p.rag.fermo && p.rag.t < 7) p.cad = Math.max(p.cad, 1); if (p.cad < .8 && !rialza(p)) fine(p); }
+    for (let i = vivi.length - 1; i >= 0; i--) { const p = vivi[i]; if (!p.rag || p.alz) { vivi.splice(i, 1); continue; } if (p != IO && !PE.includes(p)) { vivi.splice(i, 1); p.rag = null; continue; } if (!(p.cad > 0) || p.dentro) { p.rag = null; p.ragO = false; vivi.splice(i, 1); continue; } simula(p, dt); if (!p.rag.fermo && p.rag.t < 7) p.cad = Math.max(p.cad, 1); if (p.cad < .8 && !rialza(p)) fine(p); }
   }
 
   let tG = 0;
