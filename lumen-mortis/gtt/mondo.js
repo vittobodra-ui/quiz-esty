@@ -97,7 +97,7 @@ function urta(o, r) {
   }
   return ALTRI_URTI && ALTRI_URTI(o, r) || hit;
 }
-const pieno = (x, z) => { const l = GR.get(gk(Math.floor(x / CEL), Math.floor(z / CEL))); if (l) for (const b of l) { const dx = x - b.x, dz = z - b.z; if (Math.abs(dx * b.tx + dz * b.tz) < b.hw && Math.abs(-dx * b.tz + dz * b.tx) < b.hd) return true; } return false; };
+const pieno = (x, z) => { const l = GR.get(gk(Math.floor(x / CEL), Math.floor(z / CEL))); if (l) for (const b of l) { if (b.basso) continue; const dx = x - b.x, dz = z - b.z; if (Math.abs(dx * b.tx + dz * b.tz) < b.hw && Math.abs(-dx * b.tz + dz * b.tx) < b.hd) return true; } return false; };
 
 // ---- luce "cotta" nei colori: niente luci dinamiche sulla città
 const SOLE = new THREE.Vector3(-.62, .56, .55).normalize();
