@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Da lanciare dopo ogni modifica a un gioco: python3 lumen-mortis/aggiorna.py
+"""Da lanciare dopo ogni modifica a Lumen Mortis: python3 lumen-mortis/aggiorna.py
 Rifà l'elenco dei file offline (sw.js, files.json) e alza la versione, così i telefoni scaricano solo ciò che è cambiato."""
 import re, json, hashlib, pathlib
 D = pathlib.Path(__file__).parent
-fissi = ['./', 'index.html', 'lm.html', 'manifest.webmanifest', 'icon192.png', 'icon512.png']
-giochi = [p.relative_to(D).as_posix() for c in ('art', 'gtt') for p in sorted((D / c).iterdir()) if p.suffix != '.txt'] + sorted(p.name for p in D.glob('scelta_*.jpg'))
+fissi = ['./', 'index.html', 'lm.html', 'manifest.webmanifest', 'icon192.png', 'icon512.png', 'gtt/index.html']
+giochi = [p.relative_to(D).as_posix() for p in sorted((D / 'art').iterdir()) if p.suffix != '.txt']
 H = {f: hashlib.sha256((D / f).read_bytes()).hexdigest()[:10] for f in giochi}
 sw = (D / 'sw.js').read_text()
 vecchi = json.loads(re.search(r'const H=(\{.*?\});', sw)[1])

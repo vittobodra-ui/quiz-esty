@@ -10,8 +10,8 @@ App per esercitarsi al concorso da **Funzionario dei Servizi Bibliotecari**, con
 
 Per rigenerare l'app: `cd sorgenti && python3 build.py data index.html` (il file esce in `sorgenti/build/`).
 
-## Giochi (`lumen-mortis/`)
+## Lumen Mortis (`lumen-mortis/`)
 
-Una sola app installabile, offline, con la scelta tra due giochi: **Lumen Mortis** (`lm.html`) e **Gran Theft Torino** (`gtt/`).
+App installabile e offline. Dopo ogni modifica: `python3 lumen-mortis/aggiorna.py`.
 
-Dopo ogni modifica a uno dei due giochi: `python3 lumen-mortis/aggiorna.py`. Non rigenerare a mano `index.html`, `sw.js` o `files.json`: si perderebbe l'altro gioco.
+Gran Theft Torino sta nel suo repository: https://github.com/vittobodra-ui/GTT (`lumen-mortis/gtt/` contiene solo il rimando al nuovo indirizzo).
